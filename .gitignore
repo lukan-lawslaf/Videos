@@ -1,0 +1,18 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
