@@ -1,3 +1,10 @@
+# Dependencies & build
+node_modules
+dist
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
 # OS & editor files
 .DS_Store
 Thumbs.db
@@ -9,8 +16,7 @@ Thumbs.db
 .env.*
 !.env.example
 
-# Dependencies & caches
-node_modules/
+# Python / local caches
 .venv/
 venv/
 __pycache__/
