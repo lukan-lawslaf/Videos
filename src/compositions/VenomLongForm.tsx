@@ -31,6 +31,7 @@ export const VenomLongForm: React.FC<VenomVideoProps> = (props) => {
   const bodyFrames = Math.max(1, durationInFrames - plan.closingFrames);
   const progressPct = Math.min(100, Math.max(0, (frame / bodyFrames) * 100));
   const inClosing = frame >= bodyFrames;
+  const inIntro = frame < Math.round((props.brand?.introSkipRailSec ?? 0) * fps);
 
   return (
     <AbsoluteFill style={{ backgroundColor: art.ground }}>
@@ -62,12 +63,13 @@ export const VenomLongForm: React.FC<VenomVideoProps> = (props) => {
             art={art}
             isShort={false}
             subtitle={props.brand?.closingSubtitle}
+            closingStyle={props.brand?.closingStyle}
           />
         </TransitionSeries.Sequence>
       </TransitionSeries>
 
       {/* Top documentary chapter & progress hairline */}
-      {!inClosing ? (
+      {!inClosing && !inIntro ? (
         <div
           style={{
             position: "absolute",
@@ -104,7 +106,7 @@ export const VenomLongForm: React.FC<VenomVideoProps> = (props) => {
         </Sequence>
       ) : null}
 
-      {props.showCaptions !== false && !inClosing ? (
+      {props.showCaptions !== false ? (
         <CaptionsOverlay captions={props.captions} art={art} isShort={false} />
       ) : null}
 

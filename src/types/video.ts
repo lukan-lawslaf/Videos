@@ -30,6 +30,20 @@ export type SceneKind =
 
 export type ThreeMode = "artifactMonolith" | "orbitalGlobe" | "depthPlanes";
 
+export type AzorianOverlayVariant =
+  | "sosusRings"
+  | "depthGauge"
+  | "missileTubes"
+  | "hullSplit"
+  | "routeMap"
+  | "radarSweep"
+  | "radioWaveform"
+  | "redactionPulse"
+  | "filmHandoff1992"
+  | "tensionMeter"
+  | "bargeSubmerge"
+  | "memorialPlate";
+
 export interface SceneLayerAsset {
   /** Path relative to public/ (passed to staticFile) or absolute URL */
   src: string;
@@ -37,6 +51,7 @@ export interface SceneLayerAsset {
   /** Depth parallax multiplier (-1 to 1) */
   depth?: number;
   opacity?: number;
+  fitMode?: "cover" | "contain";
 }
 
 export interface SceneSpec {
@@ -55,10 +70,14 @@ export interface SceneSpec {
   /** Primary visual media under public/ */
   mediaSrc?: string;
   mediaIsGif?: boolean;
+  fitMode?: "cover" | "contain";
+  objectPosition?: string;
   /** Multi-layer PNG/SVG cutout stack for nanoLayers scenes */
   layers?: SceneLayerAsset[];
   /** 3D stage configuration for threeStage scenes */
   threeMode?: ThreeMode;
+  /** Optional bespoke animated documentary overlay */
+  overlayVariant?: AzorianOverlayVariant;
   /** Embedded MP4 clip (e.g. HyperFrames render) under public/ */
   videoSrc?: string;
   /** Optional transition into the next scene */
@@ -82,6 +101,10 @@ export interface CaptionEntry {
 export interface AudioMixSpec {
   narrationSrc?: string;
   narrationVolume?: number;
+  narrationOffsetSec?: number;
+  closingNarrationSrc?: string;
+  closingNarrationOffsetSec?: number;
+  closingNarrationVolume?: number;
   musicSrc?: string;
   /** Base music gain before ducking (typically 0.14 - 0.22) */
   musicBaseVolume?: number;
@@ -95,7 +118,10 @@ export interface VenomBrandConfig {
   /** Frame delay after hook starts before showing brief VENOM opening sting */
   introOffsetSec?: number;
   introDurationSec?: number;
+  /** Hide top chapter rail during initial intro bumper (sec) */
+  introSkipRailSec?: number;
   closingDurationSec?: number;
+  closingStyle?: "default" | "teamVenom";
   /** Shorts loop bridge line or 16:9 next-episode teaser */
   closingSubtitle?: string;
 }

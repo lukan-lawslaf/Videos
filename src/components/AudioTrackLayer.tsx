@@ -54,10 +54,21 @@ export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
   return (
     <>
       {audio.narrationSrc ? (
-        <Audio
-          src={resolveMediaSrc(audio.narrationSrc)}
-          volume={audio.narrationVolume ?? 1.0}
-        />
+        <Sequence from={Math.max(0, Math.round((audio.narrationOffsetSec ?? 0) * fps))} layout="none">
+          <Audio
+            src={resolveMediaSrc(audio.narrationSrc)}
+            volume={audio.narrationVolume ?? 1.0}
+          />
+        </Sequence>
+      ) : null}
+
+      {audio.closingNarrationSrc ? (
+        <Sequence from={Math.max(0, Math.round((audio.closingNarrationOffsetSec ?? 0) * fps))} layout="none">
+          <Audio
+            src={resolveMediaSrc(audio.closingNarrationSrc)}
+            volume={audio.closingNarrationVolume ?? 1.0}
+          />
+        </Sequence>
       ) : null}
 
       {audio.musicSrc ? (

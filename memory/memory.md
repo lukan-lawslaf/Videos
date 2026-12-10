@@ -20,11 +20,21 @@
 
 ## Completed Runs & Key Learnings
 
-*(No videos published yet — ready for Run #1!)*
+### Run #1 — `project-azorian` (*VIDEO #1*, 2026-12-10)
+- **Pillar:** Dark History & True Mysteries
+- **Title:** *How the CIA Tried to Steal a Sunken Soviet Nuclear Sub* (`16:9`, `364.7s`, `-14.04 LUFS`, `-1.15 dBTP`)
+- **YouTube:** `https://youtu.be/60G3j4I-APM` (`public`)
+- **User Review & Harness Improvements Needed for Next Run:**
+  - **Pacing & Story Arc:** First cut felt too fast (~59 rapid cuts, dense info dump in intro) — slow delivery slightly, let story beats breathe, and build mystery in the hook before explaining the whole premise.
+  - **Intro & Closing Standard:** Open with a ~3s numbered series title card (`VIDEO #1`, `#2`, etc.) and close on a textured archival `PRODUCED BY TEAM VENOM` End-Screen frame with a spoken Like & Subscribe CTA.
+  - **Realistic Metallic Assets:** Avoid pale flat vector overlays for hero machinery (use 3D PBR weathered textures or Nano Banana photorealistic renders).
+  - **No Broken `threeStage` Wireframes + Full Scene Coverage QC:** `threeStage` (`depthPlanes`/`artifactMonolith`) produced unlit dark wireframe boxes that slipped past 6-timestamp Pass 2 sampling; Pass 2 `@checker` must inspect at least one frame from every distinct scene kind/template plus Epilogue/Closing.
 
 ---
 
 ## Recurring Pitfalls to Avoid
+
+- YouTube Data API `snippet.description` rejects descriptions over `5,000` characters (`invalidDescription`); keep `description.txt` compact (`<= 4,500` chars) while preserving all CC BY / CC0 / PD credits and URLs.
 
 - Do not invoke Node/npm/Remotion or outbound API scripts inside the sandbox (`BypassSandbox: true` required for `/home/lawslaf/.local/node` and HTTPS calls).
 - Remotion's bundled `chrome-headless-shell` on WSL Ubuntu requires `libnspr4` and `libnss3` (`sudo apt-get update && sudo apt-get install -y libnspr4 libnss3`) for local `remotion render` / `remotion still`; verify with `ldd` or use hosted HyperFrames `render_video` if headless deps aren't installed yet.

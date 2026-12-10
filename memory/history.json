@@ -3,6 +3,24 @@
     "name": "VENOM",
     "id": "UCRquK6Xy6VqLQuX5SJ2yzRg"
   },
-  "last_updated": "2026-12-10T16:30:00Z",
-  "runs": []
+  "last_updated": "2026-12-10T19:42:00Z",
+  "runs": [
+    {
+      "run_number": 1,
+      "slug": "project-azorian",
+      "date": "2026-12-10",
+      "pillar": "Dark History & True Mysteries",
+      "title": "How the CIA Tried to Steal a Sunken Soviet Nuclear Sub",
+      "format": "16:9",
+      "duration_sec": 364.7,
+      "youtube_id": "60G3j4I-APM",
+      "youtube_url": "https://youtu.be/60G3j4I-APM",
+      "privacy": "public",
+      "qa_scores": {
+        "pass1": 5,
+        "pass2": 5
+      },
+      "notes": "VIDEO #1. Added 3s numbered intro, 3D PBR weathered steel claw, removed broken threeStage wireframe scenes, added PRODUCED BY TEAM VENOM closing frame with spoken Like & Subscribe CTA. Compacted description to 4,226 chars for YouTube API 5,000-char limit."
+    }
+  ]
 }

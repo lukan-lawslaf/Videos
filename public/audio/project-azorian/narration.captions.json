@@ -1,0 +1,5987 @@
+[
+  {
+    "text": "Three",
+    "startMs": 0,
+    "endMs": 336,
+    "timestampMs": 168,
+    "confidence": null
+  },
+  {
+    "text": " miles",
+    "startMs": 336,
+    "endMs": 671,
+    "timestampMs": 504,
+    "confidence": null
+  },
+  {
+    "text": " beneath",
+    "startMs": 671,
+    "endMs": 1119,
+    "timestampMs": 895,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 1119,
+    "endMs": 1343,
+    "timestampMs": 1231,
+    "confidence": null
+  },
+  {
+    "text": " Pacific",
+    "startMs": 1343,
+    "endMs": 1790,
+    "timestampMs": 1566,
+    "confidence": null
+  },
+  {
+    "text": " Ocean,",
+    "startMs": 1790,
+    "endMs": 2371,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 2371,
+    "endMs": 2483,
+    "timestampMs": 2427,
+    "confidence": null
+  },
+  {
+    "text": " giant",
+    "startMs": 2483,
+    "endMs": 2819,
+    "timestampMs": 2651,
+    "confidence": null
+  },
+  {
+    "text": " steel",
+    "startMs": 2819,
+    "endMs": 3155,
+    "timestampMs": 2987,
+    "confidence": null
+  },
+  {
+    "text": " claw",
+    "startMs": 3155,
+    "endMs": 3434,
+    "timestampMs": 3294,
+    "confidence": null
+  },
+  {
+    "text": " snapped,",
+    "startMs": 3434,
+    "endMs": 3882,
+    "timestampMs": 3658,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 3882,
+    "endMs": 4106,
+    "timestampMs": 3994,
+    "confidence": null
+  },
+  {
+    "text": " two-thirds",
+    "startMs": 4106,
+    "endMs": 4914,
+    "timestampMs": 4510,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 4914,
+    "endMs": 5082,
+    "timestampMs": 4998,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 5082,
+    "endMs": 5193,
+    "timestampMs": 5138,
+    "confidence": null
+  },
+  {
+    "text": " stolen",
+    "startMs": 5193,
+    "endMs": 5585,
+    "timestampMs": 5389,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 5585,
+    "endMs": 5977,
+    "timestampMs": 5781,
+    "confidence": null
+  },
+  {
+    "text": " submarine",
+    "startMs": 5977,
+    "endMs": 6536,
+    "timestampMs": 6256,
+    "confidence": null
+  },
+  {
+    "text": " vanished",
+    "startMs": 6536,
+    "endMs": 7040,
+    "timestampMs": 6788,
+    "confidence": null
+  },
+  {
+    "text": " back",
+    "startMs": 7040,
+    "endMs": 7320,
+    "timestampMs": 7180,
+    "confidence": null
+  },
+  {
+    "text": " into",
+    "startMs": 7320,
+    "endMs": 7599,
+    "timestampMs": 7460,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 7599,
+    "endMs": 7823,
+    "timestampMs": 7711,
+    "confidence": null
+  },
+  {
+    "text": " dark.",
+    "startMs": 7823,
+    "endMs": 8277,
+    "timestampMs": 8050,
+    "confidence": null
+  },
+  {
+    "text": " What",
+    "startMs": 8277,
+    "endMs": 8556,
+    "timestampMs": 8416,
+    "confidence": null
+  },
+  {
+    "text": " broke",
+    "startMs": 8556,
+    "endMs": 8892,
+    "timestampMs": 8724,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 8892,
+    "endMs": 9060,
+    "timestampMs": 8976,
+    "confidence": null
+  },
+  {
+    "text": " those",
+    "startMs": 9060,
+    "endMs": 9396,
+    "timestampMs": 9228,
+    "confidence": null
+  },
+  {
+    "text": " black",
+    "startMs": 9396,
+    "endMs": 9731,
+    "timestampMs": 9564,
+    "confidence": null
+  },
+  {
+    "text": " waters",
+    "startMs": 9731,
+    "endMs": 10330,
+    "timestampMs": 10030,
+    "confidence": null
+  },
+  {
+    "text": " wasn't",
+    "startMs": 10330,
+    "endMs": 10666,
+    "timestampMs": 10498,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 10666,
+    "endMs": 10778,
+    "timestampMs": 10722,
+    "confidence": null
+  },
+  {
+    "text": " mining",
+    "startMs": 10778,
+    "endMs": 11419,
+    "timestampMs": 11098,
+    "confidence": null
+  },
+  {
+    "text": " rig.",
+    "startMs": 11419,
+    "endMs": 11643,
+    "timestampMs": 11531,
+    "confidence": null
+  },
+  {
+    "text": " It",
+    "startMs": 11643,
+    "endMs": 11811,
+    "timestampMs": 11727,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 11811,
+    "endMs": 12035,
+    "timestampMs": 11923,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 12035,
+    "endMs": 12258,
+    "timestampMs": 12146,
+    "confidence": null
+  },
+  {
+    "text": " climax",
+    "startMs": 12258,
+    "endMs": 12650,
+    "timestampMs": 12454,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 12650,
+    "endMs": 12818,
+    "timestampMs": 12734,
+    "confidence": null
+  },
+  {
+    "text": " Project",
+    "startMs": 12818,
+    "endMs": 13266,
+    "timestampMs": 13042,
+    "confidence": null
+  },
+  {
+    "text": " Azorian—the",
+    "startMs": 13266,
+    "endMs": 14209,
+    "timestampMs": 13738,
+    "confidence": null
+  },
+  {
+    "text": " most",
+    "startMs": 14209,
+    "endMs": 14489,
+    "timestampMs": 14349,
+    "confidence": null
+  },
+  {
+    "text": " audacious",
+    "startMs": 14489,
+    "endMs": 15048,
+    "timestampMs": 14768,
+    "confidence": null
+  },
+  {
+    "text": " covert",
+    "startMs": 15048,
+    "endMs": 15440,
+    "timestampMs": 15244,
+    "confidence": null
+  },
+  {
+    "text": " heist",
+    "startMs": 15440,
+    "endMs": 15776,
+    "timestampMs": 15608,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 15776,
+    "endMs": 15944,
+    "timestampMs": 15860,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 15944,
+    "endMs": 16418,
+    "timestampMs": 16181,
+    "confidence": null
+  },
+  {
+    "text": " Cold",
+    "startMs": 16418,
+    "endMs": 16698,
+    "timestampMs": 16558,
+    "confidence": null
+  },
+  {
+    "text": " War.",
+    "startMs": 16698,
+    "endMs": 16921,
+    "timestampMs": 16810,
+    "confidence": null
+  },
+  {
+    "text": " Costing",
+    "startMs": 16921,
+    "endMs": 17369,
+    "timestampMs": 17145,
+    "confidence": null
+  },
+  {
+    "text": " roughly",
+    "startMs": 17369,
+    "endMs": 17817,
+    "timestampMs": 17593,
+    "confidence": null
+  },
+  {
+    "text": " 800",
+    "startMs": 17817,
+    "endMs": 18040,
+    "timestampMs": 17928,
+    "confidence": null
+  },
+  {
+    "text": " million",
+    "startMs": 18040,
+    "endMs": 18488,
+    "timestampMs": 18264,
+    "confidence": null
+  },
+  {
+    "text": " 1970s",
+    "startMs": 18488,
+    "endMs": 18824,
+    "timestampMs": 18656,
+    "confidence": null
+  },
+  {
+    "text": " dollars—over",
+    "startMs": 18824,
+    "endMs": 19495,
+    "timestampMs": 19160,
+    "confidence": null
+  },
+  {
+    "text": " 4",
+    "startMs": 19495,
+    "endMs": 19911,
+    "timestampMs": 19703,
+    "confidence": null
+  },
+  {
+    "text": " billion",
+    "startMs": 19911,
+    "endMs": 20358,
+    "timestampMs": 20134,
+    "confidence": null
+  },
+  {
+    "text": " today—the",
+    "startMs": 20358,
+    "endMs": 20862,
+    "timestampMs": 20610,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 20862,
+    "endMs": 21086,
+    "timestampMs": 20974,
+    "confidence": null
+  },
+  {
+    "text": " convinced",
+    "startMs": 21086,
+    "endMs": 21894,
+    "timestampMs": 21490,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 21894,
+    "endMs": 22117,
+    "timestampMs": 22006,
+    "confidence": null
+  },
+  {
+    "text": " world",
+    "startMs": 22117,
+    "endMs": 22453,
+    "timestampMs": 22285,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 22453,
+    "endMs": 22733,
+    "timestampMs": 22593,
+    "confidence": null
+  },
+  {
+    "text": " billionaire",
+    "startMs": 22733,
+    "endMs": 23404,
+    "timestampMs": 23068,
+    "confidence": null
+  },
+  {
+    "text": " Howard",
+    "startMs": 23404,
+    "endMs": 23796,
+    "timestampMs": 23600,
+    "confidence": null
+  },
+  {
+    "text": " Hughes",
+    "startMs": 23796,
+    "endMs": 24188,
+    "timestampMs": 23992,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 24188,
+    "endMs": 24411,
+    "timestampMs": 24300,
+    "confidence": null
+  },
+  {
+    "text": " mining",
+    "startMs": 24411,
+    "endMs": 24803,
+    "timestampMs": 24607,
+    "confidence": null
+  },
+  {
+    "text": " rocks",
+    "startMs": 24803,
+    "endMs": 25139,
+    "timestampMs": 24971,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 25139,
+    "endMs": 25418,
+    "timestampMs": 25278,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 25418,
+    "endMs": 25642,
+    "timestampMs": 25530,
+    "confidence": null
+  },
+  {
+    "text": " seabed,",
+    "startMs": 25642,
+    "endMs": 26284,
+    "timestampMs": 25963,
+    "confidence": null
+  },
+  {
+    "text": " all",
+    "startMs": 26284,
+    "endMs": 26507,
+    "timestampMs": 26396,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 26507,
+    "endMs": 26675,
+    "timestampMs": 26591,
+    "confidence": null
+  },
+  {
+    "text": " steal",
+    "startMs": 26675,
+    "endMs": 27011,
+    "timestampMs": 26843,
+    "confidence": null
+  },
+  {
+    "text": " Moscow's",
+    "startMs": 27011,
+    "endMs": 27459,
+    "timestampMs": 27235,
+    "confidence": null
+  },
+  {
+    "text": " sunken",
+    "startMs": 27459,
+    "endMs": 27850,
+    "timestampMs": 27654,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 27850,
+    "endMs": 28298,
+    "timestampMs": 28074,
+    "confidence": null
+  },
+  {
+    "text": " secrets",
+    "startMs": 28298,
+    "endMs": 28907,
+    "timestampMs": 28602,
+    "confidence": null
+  },
+  {
+    "text": " under",
+    "startMs": 28907,
+    "endMs": 29243,
+    "timestampMs": 29075,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 29243,
+    "endMs": 29635,
+    "timestampMs": 29439,
+    "confidence": null
+  },
+  {
+    "text": " eyes.",
+    "startMs": 29635,
+    "endMs": 29915,
+    "timestampMs": 29775,
+    "confidence": null
+  },
+  {
+    "text": " And",
+    "startMs": 29995,
+    "endMs": 30236,
+    "timestampMs": 30116,
+    "confidence": null
+  },
+  {
+    "text": " when",
+    "startMs": 30236,
+    "endMs": 30537,
+    "timestampMs": 30386,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 30537,
+    "endMs": 30657,
+    "timestampMs": 30597,
+    "confidence": null
+  },
+  {
+    "text": " reporter",
+    "startMs": 30657,
+    "endMs": 31200,
+    "timestampMs": 30928,
+    "confidence": null
+  },
+  {
+    "text": " exposed",
+    "startMs": 31200,
+    "endMs": 31682,
+    "timestampMs": 31441,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 31682,
+    "endMs": 32172,
+    "timestampMs": 31927,
+    "confidence": null
+  },
+  {
+    "text": " cover,",
+    "startMs": 32172,
+    "endMs": 32533,
+    "timestampMs": 32352,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 32533,
+    "endMs": 32774,
+    "timestampMs": 32654,
+    "confidence": null
+  },
+  {
+    "text": " agency",
+    "startMs": 32774,
+    "endMs": 33196,
+    "timestampMs": 32985,
+    "confidence": null
+  },
+  {
+    "text": " invented",
+    "startMs": 33196,
+    "endMs": 33738,
+    "timestampMs": 33467,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 33738,
+    "endMs": 33859,
+    "timestampMs": 33798,
+    "confidence": null
+  },
+  {
+    "text": " four-word",
+    "startMs": 33859,
+    "endMs": 34747,
+    "timestampMs": 34303,
+    "confidence": null
+  },
+  {
+    "text": " shield",
+    "startMs": 34747,
+    "endMs": 35168,
+    "timestampMs": 34958,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 35168,
+    "endMs": 35470,
+    "timestampMs": 35319,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 35470,
+    "endMs": 35831,
+    "timestampMs": 35650,
+    "confidence": null
+  },
+  {
+    "text": " locks",
+    "startMs": 35831,
+    "endMs": 36193,
+    "timestampMs": 36012,
+    "confidence": null
+  },
+  {
+    "text": " government",
+    "startMs": 36193,
+    "endMs": 37064,
+    "timestampMs": 36628,
+    "confidence": null
+  },
+  {
+    "text": " vaults",
+    "startMs": 37064,
+    "endMs": 37486,
+    "timestampMs": 37275,
+    "confidence": null
+  },
+  {
+    "text": " today.",
+    "startMs": 37486,
+    "endMs": 38092,
+    "timestampMs": 37789,
+    "confidence": null
+  },
+  {
+    "text": " On",
+    "startMs": 38092,
+    "endMs": 38273,
+    "timestampMs": 38182,
+    "confidence": null
+  },
+  {
+    "text": " March",
+    "startMs": 38273,
+    "endMs": 38634,
+    "timestampMs": 38454,
+    "confidence": null
+  },
+  {
+    "text": " 8,",
+    "startMs": 38634,
+    "endMs": 38755,
+    "timestampMs": 38694,
+    "confidence": null
+  },
+  {
+    "text": " 1968,",
+    "startMs": 38755,
+    "endMs": 39056,
+    "timestampMs": 38906,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 39056,
+    "endMs": 39547,
+    "timestampMs": 39302,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 39547,
+    "endMs": 39969,
+    "timestampMs": 39758,
+    "confidence": null
+  },
+  {
+    "text": " ballistic",
+    "startMs": 39969,
+    "endMs": 40571,
+    "timestampMs": 40270,
+    "confidence": null
+  },
+  {
+    "text": " missile",
+    "startMs": 40571,
+    "endMs": 41053,
+    "timestampMs": 40812,
+    "confidence": null
+  },
+  {
+    "text": " submarine",
+    "startMs": 41053,
+    "endMs": 41656,
+    "timestampMs": 41354,
+    "confidence": null
+  },
+  {
+    "text": " K-129",
+    "startMs": 41656,
+    "endMs": 41957,
+    "timestampMs": 41806,
+    "confidence": null
+  },
+  {
+    "text": " disappeared",
+    "startMs": 41957,
+    "endMs": 42930,
+    "timestampMs": 42444,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 42930,
+    "endMs": 43111,
+    "timestampMs": 43020,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 43111,
+    "endMs": 43352,
+    "timestampMs": 43232,
+    "confidence": null
+  },
+  {
+    "text": " North",
+    "startMs": 43352,
+    "endMs": 43713,
+    "timestampMs": 43532,
+    "confidence": null
+  },
+  {
+    "text": " Pacific,",
+    "startMs": 43713,
+    "endMs": 44195,
+    "timestampMs": 43954,
+    "confidence": null
+  },
+  {
+    "text": " taking",
+    "startMs": 44195,
+    "endMs": 44866,
+    "timestampMs": 44530,
+    "confidence": null
+  },
+  {
+    "text": " 98",
+    "startMs": 44866,
+    "endMs": 45047,
+    "timestampMs": 44956,
+    "confidence": null
+  },
+  {
+    "text": " crewmen",
+    "startMs": 45047,
+    "endMs": 45529,
+    "timestampMs": 45288,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 45529,
+    "endMs": 46024,
+    "timestampMs": 45776,
+    "confidence": null
+  },
+  {
+    "text": " three",
+    "startMs": 46024,
+    "endMs": 46385,
+    "timestampMs": 46204,
+    "confidence": null
+  },
+  {
+    "text": " R-21",
+    "startMs": 46385,
+    "endMs": 46626,
+    "timestampMs": 46506,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 46626,
+    "endMs": 47108,
+    "timestampMs": 46867,
+    "confidence": null
+  },
+  {
+    "text": " missiles",
+    "startMs": 47108,
+    "endMs": 47651,
+    "timestampMs": 47380,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 47651,
+    "endMs": 47831,
+    "timestampMs": 47741,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 47831,
+    "endMs": 48072,
+    "timestampMs": 47952,
+    "confidence": null
+  },
+  {
+    "text": " abyss.",
+    "startMs": 48072,
+    "endMs": 48434,
+    "timestampMs": 48253,
+    "confidence": null
+  },
+  {
+    "text": " For",
+    "startMs": 48434,
+    "endMs": 48925,
+    "timestampMs": 48680,
+    "confidence": null
+  },
+  {
+    "text": " months,",
+    "startMs": 48925,
+    "endMs": 49347,
+    "timestampMs": 49136,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 49347,
+    "endMs": 49838,
+    "timestampMs": 49592,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 49838,
+    "endMs": 50260,
+    "timestampMs": 50049,
+    "confidence": null
+  },
+  {
+    "text": " Pacific",
+    "startMs": 50260,
+    "endMs": 50742,
+    "timestampMs": 50501,
+    "confidence": null
+  },
+  {
+    "text": " Fleet",
+    "startMs": 50742,
+    "endMs": 51103,
+    "timestampMs": 50922,
+    "confidence": null
+  },
+  {
+    "text": " scoured",
+    "startMs": 51103,
+    "endMs": 51585,
+    "timestampMs": 51344,
+    "confidence": null
+  },
+  {
+    "text": " thousands",
+    "startMs": 51585,
+    "endMs": 52188,
+    "timestampMs": 51886,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 52188,
+    "endMs": 52368,
+    "timestampMs": 52278,
+    "confidence": null
+  },
+  {
+    "text": " miles",
+    "startMs": 52368,
+    "endMs": 52730,
+    "timestampMs": 52549,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 52730,
+    "endMs": 52911,
+    "timestampMs": 52820,
+    "confidence": null
+  },
+  {
+    "text": " open",
+    "startMs": 52911,
+    "endMs": 53581,
+    "timestampMs": 53246,
+    "confidence": null
+  },
+  {
+    "text": " sea",
+    "startMs": 53581,
+    "endMs": 53822,
+    "timestampMs": 53702,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 53822,
+    "endMs": 54063,
+    "timestampMs": 53942,
+    "confidence": null
+  },
+  {
+    "text": " found",
+    "startMs": 54063,
+    "endMs": 54667,
+    "timestampMs": 54365,
+    "confidence": null
+  },
+  {
+    "text": " nothing.",
+    "startMs": 54667,
+    "endMs": 55149,
+    "timestampMs": 54908,
+    "confidence": null
+  },
+  {
+    "text": " Washington,",
+    "startMs": 55149,
+    "endMs": 56031,
+    "timestampMs": 55590,
+    "confidence": null
+  },
+  {
+    "text": " however,",
+    "startMs": 56031,
+    "endMs": 56696,
+    "timestampMs": 56364,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 56696,
+    "endMs": 56937,
+    "timestampMs": 56816,
+    "confidence": null
+  },
+  {
+    "text": " listening.",
+    "startMs": 56937,
+    "endMs": 57540,
+    "timestampMs": 57238,
+    "confidence": null
+  },
+  {
+    "text": " Deep-ocean",
+    "startMs": 57540,
+    "endMs": 58142,
+    "timestampMs": 57841,
+    "confidence": null
+  },
+  {
+    "text": " U.S.",
+    "startMs": 58142,
+    "endMs": 58323,
+    "timestampMs": 58232,
+    "confidence": null
+  },
+  {
+    "text": " SOSUS",
+    "startMs": 58323,
+    "endMs": 58685,
+    "timestampMs": 58504,
+    "confidence": null
+  },
+  {
+    "text": " hydrophones",
+    "startMs": 58685,
+    "endMs": 59737,
+    "timestampMs": 59211,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 59737,
+    "endMs": 59978,
+    "timestampMs": 59858,
+    "confidence": null
+  },
+  {
+    "text": " Air",
+    "startMs": 59978,
+    "endMs": 60219,
+    "timestampMs": 60098,
+    "confidence": null
+  },
+  {
+    "text": " Force",
+    "startMs": 60219,
+    "endMs": 60581,
+    "timestampMs": 60400,
+    "confidence": null
+  },
+  {
+    "text": " sensors",
+    "startMs": 60581,
+    "endMs": 61063,
+    "timestampMs": 60822,
+    "confidence": null
+  },
+  {
+    "text": " triangulated",
+    "startMs": 61063,
+    "endMs": 61846,
+    "timestampMs": 61454,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 61846,
+    "endMs": 61967,
+    "timestampMs": 61906,
+    "confidence": null
+  },
+  {
+    "text": " sharp",
+    "startMs": 61967,
+    "endMs": 62578,
+    "timestampMs": 62272,
+    "confidence": null
+  },
+  {
+    "text": " acoustic",
+    "startMs": 62578,
+    "endMs": 63120,
+    "timestampMs": 62849,
+    "confidence": null
+  },
+  {
+    "text": " implosion",
+    "startMs": 63120,
+    "endMs": 63722,
+    "timestampMs": 63421,
+    "confidence": null
+  },
+  {
+    "text": " roughly",
+    "startMs": 63722,
+    "endMs": 64204,
+    "timestampMs": 63963,
+    "confidence": null
+  },
+  {
+    "text": " 1,560",
+    "startMs": 64204,
+    "endMs": 64506,
+    "timestampMs": 64355,
+    "confidence": null
+  },
+  {
+    "text": " nautical",
+    "startMs": 64506,
+    "endMs": 65048,
+    "timestampMs": 64777,
+    "confidence": null
+  },
+  {
+    "text": " miles",
+    "startMs": 65048,
+    "endMs": 65409,
+    "timestampMs": 65228,
+    "confidence": null
+  },
+  {
+    "text": " northwest",
+    "startMs": 65409,
+    "endMs": 66012,
+    "timestampMs": 65710,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 66012,
+    "endMs": 66193,
+    "timestampMs": 66102,
+    "confidence": null
+  },
+  {
+    "text": " Oahu.",
+    "startMs": 66193,
+    "endMs": 66494,
+    "timestampMs": 66344,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 66574,
+    "endMs": 66753,
+    "timestampMs": 66664,
+    "confidence": null
+  },
+  {
+    "text": " August",
+    "startMs": 66753,
+    "endMs": 67170,
+    "timestampMs": 66962,
+    "confidence": null
+  },
+  {
+    "text": " 1968,",
+    "startMs": 67170,
+    "endMs": 67468,
+    "timestampMs": 67319,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 67468,
+    "endMs": 67706,
+    "timestampMs": 67587,
+    "confidence": null
+  },
+  {
+    "text": " modified",
+    "startMs": 67706,
+    "endMs": 68242,
+    "timestampMs": 67974,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 68242,
+    "endMs": 68969,
+    "timestampMs": 68606,
+    "confidence": null
+  },
+  {
+    "text": " submarine",
+    "startMs": 68969,
+    "endMs": 69565,
+    "timestampMs": 69267,
+    "confidence": null
+  },
+  {
+    "text": " USS",
+    "startMs": 69565,
+    "endMs": 69803,
+    "timestampMs": 69684,
+    "confidence": null
+  },
+  {
+    "text": " Halibut",
+    "startMs": 69803,
+    "endMs": 70280,
+    "timestampMs": 70042,
+    "confidence": null
+  },
+  {
+    "text": " crept",
+    "startMs": 70280,
+    "endMs": 70637,
+    "timestampMs": 70458,
+    "confidence": null
+  },
+  {
+    "text": " over",
+    "startMs": 70637,
+    "endMs": 70935,
+    "timestampMs": 70786,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 70935,
+    "endMs": 71423,
+    "timestampMs": 71179,
+    "confidence": null
+  },
+  {
+    "text": " site",
+    "startMs": 71423,
+    "endMs": 71721,
+    "timestampMs": 71572,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 71721,
+    "endMs": 71960,
+    "timestampMs": 71840,
+    "confidence": null
+  },
+  {
+    "text": " lowered",
+    "startMs": 71960,
+    "endMs": 72785,
+    "timestampMs": 72372,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 72785,
+    "endMs": 72904,
+    "timestampMs": 72844,
+    "confidence": null
+  },
+  {
+    "text": " deep-towed",
+    "startMs": 72904,
+    "endMs": 73500,
+    "timestampMs": 73202,
+    "confidence": null
+  },
+  {
+    "text": " camera",
+    "startMs": 73500,
+    "endMs": 73917,
+    "timestampMs": 73708,
+    "confidence": null
+  },
+  {
+    "text": " sled",
+    "startMs": 73917,
+    "endMs": 74215,
+    "timestampMs": 74066,
+    "confidence": null
+  },
+  {
+    "text": " down",
+    "startMs": 74215,
+    "endMs": 74512,
+    "timestampMs": 74364,
+    "confidence": null
+  },
+  {
+    "text": " 16,500",
+    "startMs": 74512,
+    "endMs": 74870,
+    "timestampMs": 74691,
+    "confidence": null
+  },
+  {
+    "text": " feet—roughly",
+    "startMs": 74870,
+    "endMs": 75585,
+    "timestampMs": 75228,
+    "confidence": null
+  },
+  {
+    "text": " 5,000",
+    "startMs": 75585,
+    "endMs": 75883,
+    "timestampMs": 75734,
+    "confidence": null
+  },
+  {
+    "text": " meters",
+    "startMs": 75883,
+    "endMs": 76300,
+    "timestampMs": 76092,
+    "confidence": null
+  },
+  {
+    "text": " below",
+    "startMs": 76300,
+    "endMs": 76907,
+    "timestampMs": 76604,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 76907,
+    "endMs": 77145,
+    "timestampMs": 77026,
+    "confidence": null
+  },
+  {
+    "text": " waves.",
+    "startMs": 77145,
+    "endMs": 77503,
+    "timestampMs": 77324,
+    "confidence": null
+  },
+  {
+    "text": " Photographs",
+    "startMs": 77503,
+    "endMs": 78217,
+    "timestampMs": 77860,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 78217,
+    "endMs": 78515,
+    "timestampMs": 78366,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 78515,
+    "endMs": 78754,
+    "timestampMs": 78634,
+    "confidence": null
+  },
+  {
+    "text": " seabed",
+    "startMs": 78754,
+    "endMs": 79410,
+    "timestampMs": 79082,
+    "confidence": null
+  },
+  {
+    "text": " revealed",
+    "startMs": 79410,
+    "endMs": 79946,
+    "timestampMs": 79678,
+    "confidence": null
+  },
+  {
+    "text": " K-129",
+    "startMs": 79946,
+    "endMs": 80244,
+    "timestampMs": 80095,
+    "confidence": null
+  },
+  {
+    "text": " broken,",
+    "startMs": 80244,
+    "endMs": 80913,
+    "timestampMs": 80578,
+    "confidence": null
+  },
+  {
+    "text": " yet",
+    "startMs": 80913,
+    "endMs": 81151,
+    "timestampMs": 81032,
+    "confidence": null
+  },
+  {
+    "text": " intact",
+    "startMs": 81151,
+    "endMs": 81568,
+    "timestampMs": 81360,
+    "confidence": null
+  },
+  {
+    "text": " enough",
+    "startMs": 81568,
+    "endMs": 81985,
+    "timestampMs": 81776,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 81985,
+    "endMs": 82164,
+    "timestampMs": 82074,
+    "confidence": null
+  },
+  {
+    "text": " tempt",
+    "startMs": 82164,
+    "endMs": 82522,
+    "timestampMs": 82343,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 82522,
+    "endMs": 83010,
+    "timestampMs": 82766,
+    "confidence": null
+  },
+  {
+    "text": " planners",
+    "startMs": 83010,
+    "endMs": 83546,
+    "timestampMs": 83278,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 83546,
+    "endMs": 83844,
+    "timestampMs": 83695,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 83844,
+    "endMs": 84315,
+    "timestampMs": 84080,
+    "confidence": null
+  },
+  {
+    "text": " ultimate",
+    "startMs": 84315,
+    "endMs": 84851,
+    "timestampMs": 84583,
+    "confidence": null
+  },
+  {
+    "text": " Cold",
+    "startMs": 84851,
+    "endMs": 85149,
+    "timestampMs": 85000,
+    "confidence": null
+  },
+  {
+    "text": " War",
+    "startMs": 85149,
+    "endMs": 85387,
+    "timestampMs": 85268,
+    "confidence": null
+  },
+  {
+    "text": " prize:",
+    "startMs": 85387,
+    "endMs": 86064,
+    "timestampMs": 85726,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 86064,
+    "endMs": 86481,
+    "timestampMs": 86272,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 86481,
+    "endMs": 86957,
+    "timestampMs": 86719,
+    "confidence": null
+  },
+  {
+    "text": " warhead",
+    "startMs": 86957,
+    "endMs": 87434,
+    "timestampMs": 87196,
+    "confidence": null
+  },
+  {
+    "text": " engineering",
+    "startMs": 87434,
+    "endMs": 88398,
+    "timestampMs": 87916,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 88398,
+    "endMs": 88637,
+    "timestampMs": 88518,
+    "confidence": null
+  },
+  {
+    "text": " top-secret",
+    "startMs": 88637,
+    "endMs": 89232,
+    "timestampMs": 88934,
+    "confidence": null
+  },
+  {
+    "text": " cryptographic",
+    "startMs": 89232,
+    "endMs": 90326,
+    "timestampMs": 89779,
+    "confidence": null
+  },
+  {
+    "text": " codebooks.",
+    "startMs": 90326,
+    "endMs": 90922,
+    "timestampMs": 90624,
+    "confidence": null
+  },
+  {
+    "text": " Raising",
+    "startMs": 90922,
+    "endMs": 91399,
+    "timestampMs": 91160,
+    "confidence": null
+  },
+  {
+    "text": " thousands",
+    "startMs": 91399,
+    "endMs": 92196,
+    "timestampMs": 91798,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 92196,
+    "endMs": 92375,
+    "timestampMs": 92286,
+    "confidence": null
+  },
+  {
+    "text": " tons",
+    "startMs": 92375,
+    "endMs": 92673,
+    "timestampMs": 92524,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 92673,
+    "endMs": 92852,
+    "timestampMs": 92762,
+    "confidence": null
+  },
+  {
+    "text": " warship",
+    "startMs": 92852,
+    "endMs": 93328,
+    "timestampMs": 93090,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 93328,
+    "endMs": 93626,
+    "timestampMs": 93477,
+    "confidence": null
+  },
+  {
+    "text": " over",
+    "startMs": 93626,
+    "endMs": 93924,
+    "timestampMs": 93775,
+    "confidence": null
+  },
+  {
+    "text": " three",
+    "startMs": 93924,
+    "endMs": 94499,
+    "timestampMs": 94212,
+    "confidence": null
+  },
+  {
+    "text": " miles",
+    "startMs": 94499,
+    "endMs": 94857,
+    "timestampMs": 94678,
+    "confidence": null
+  },
+  {
+    "text": " down",
+    "startMs": 94857,
+    "endMs": 95155,
+    "timestampMs": 95006,
+    "confidence": null
+  },
+  {
+    "text": " had",
+    "startMs": 95155,
+    "endMs": 95393,
+    "timestampMs": 95274,
+    "confidence": null
+  },
+  {
+    "text": " never",
+    "startMs": 95393,
+    "endMs": 95998,
+    "timestampMs": 95696,
+    "confidence": null
+  },
+  {
+    "text": " been",
+    "startMs": 95998,
+    "endMs": 96296,
+    "timestampMs": 96147,
+    "confidence": null
+  },
+  {
+    "text": " attempted.",
+    "startMs": 96296,
+    "endMs": 96892,
+    "timestampMs": 96594,
+    "confidence": null
+  },
+  {
+    "text": " With",
+    "startMs": 96972,
+    "endMs": 97225,
+    "timestampMs": 97098,
+    "confidence": null
+  },
+  {
+    "text": " approval",
+    "startMs": 97225,
+    "endMs": 97681,
+    "timestampMs": 97453,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 97681,
+    "endMs": 97934,
+    "timestampMs": 97808,
+    "confidence": null
+  },
+  {
+    "text": " President",
+    "startMs": 97934,
+    "endMs": 98441,
+    "timestampMs": 98188,
+    "confidence": null
+  },
+  {
+    "text": " Richard",
+    "startMs": 98441,
+    "endMs": 98846,
+    "timestampMs": 98644,
+    "confidence": null
+  },
+  {
+    "text": " Nixon",
+    "startMs": 98846,
+    "endMs": 99374,
+    "timestampMs": 99110,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 99374,
+    "endMs": 99577,
+    "timestampMs": 99476,
+    "confidence": null
+  },
+  {
+    "text": " Henry",
+    "startMs": 99577,
+    "endMs": 99881,
+    "timestampMs": 99729,
+    "confidence": null
+  },
+  {
+    "text": " Kissinger,",
+    "startMs": 99881,
+    "endMs": 100752,
+    "timestampMs": 100316,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 100752,
+    "endMs": 100954,
+    "timestampMs": 100853,
+    "confidence": null
+  },
+  {
+    "text": " science",
+    "startMs": 100954,
+    "endMs": 101360,
+    "timestampMs": 101157,
+    "confidence": null
+  },
+  {
+    "text": " chief",
+    "startMs": 101360,
+    "endMs": 101663,
+    "timestampMs": 101512,
+    "confidence": null
+  },
+  {
+    "text": " Carl",
+    "startMs": 101663,
+    "endMs": 101917,
+    "timestampMs": 101790,
+    "confidence": null
+  },
+  {
+    "text": " Duckett",
+    "startMs": 101917,
+    "endMs": 102322,
+    "timestampMs": 102120,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 102322,
+    "endMs": 102894,
+    "timestampMs": 102608,
+    "confidence": null
+  },
+  {
+    "text": " Special",
+    "startMs": 102894,
+    "endMs": 103299,
+    "timestampMs": 103096,
+    "confidence": null
+  },
+  {
+    "text": " Projects",
+    "startMs": 103299,
+    "endMs": 103755,
+    "timestampMs": 103527,
+    "confidence": null
+  },
+  {
+    "text": " director",
+    "startMs": 103755,
+    "endMs": 104211,
+    "timestampMs": 103983,
+    "confidence": null
+  },
+  {
+    "text": " John",
+    "startMs": 104211,
+    "endMs": 104464,
+    "timestampMs": 104338,
+    "confidence": null
+  },
+  {
+    "text": " Parangosky",
+    "startMs": 104464,
+    "endMs": 105021,
+    "timestampMs": 104742,
+    "confidence": null
+  },
+  {
+    "text": " launched",
+    "startMs": 105021,
+    "endMs": 105766,
+    "timestampMs": 105394,
+    "confidence": null
+  },
+  {
+    "text": " an",
+    "startMs": 105766,
+    "endMs": 105918,
+    "timestampMs": 105842,
+    "confidence": null
+  },
+  {
+    "text": " ultra-classified",
+    "startMs": 105918,
+    "endMs": 106728,
+    "timestampMs": 106323,
+    "confidence": null
+  },
+  {
+    "text": " mission",
+    "startMs": 106728,
+    "endMs": 107133,
+    "timestampMs": 106930,
+    "confidence": null
+  },
+  {
+    "text": " codenamed",
+    "startMs": 107133,
+    "endMs": 107640,
+    "timestampMs": 107386,
+    "confidence": null
+  },
+  {
+    "text": " Project",
+    "startMs": 107640,
+    "endMs": 108045,
+    "timestampMs": 107842,
+    "confidence": null
+  },
+  {
+    "text": " Azorian—later",
+    "startMs": 108045,
+    "endMs": 108703,
+    "timestampMs": 108374,
+    "confidence": null
+  },
+  {
+    "text": " mislabeled",
+    "startMs": 108703,
+    "endMs": 109470,
+    "timestampMs": 109086,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 109470,
+    "endMs": 109622,
+    "timestampMs": 109546,
+    "confidence": null
+  },
+  {
+    "text": " press",
+    "startMs": 109622,
+    "endMs": 109926,
+    "timestampMs": 109774,
+    "confidence": null
+  },
+  {
+    "text": " leaks",
+    "startMs": 109926,
+    "endMs": 110230,
+    "timestampMs": 110078,
+    "confidence": null
+  },
+  {
+    "text": " under",
+    "startMs": 110230,
+    "endMs": 110534,
+    "timestampMs": 110382,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 110534,
+    "endMs": 110635,
+    "timestampMs": 110584,
+    "confidence": null
+  },
+  {
+    "text": " security",
+    "startMs": 110635,
+    "endMs": 111091,
+    "timestampMs": 110863,
+    "confidence": null
+  },
+  {
+    "text": " compartment",
+    "startMs": 111091,
+    "endMs": 111699,
+    "timestampMs": 111395,
+    "confidence": null
+  },
+  {
+    "text": " name,",
+    "startMs": 111699,
+    "endMs": 111952,
+    "timestampMs": 111826,
+    "confidence": null
+  },
+  {
+    "text": " Project",
+    "startMs": 111952,
+    "endMs": 112678,
+    "timestampMs": 112315,
+    "confidence": null
+  },
+  {
+    "text": " Jennifer.",
+    "startMs": 112678,
+    "endMs": 113133,
+    "timestampMs": 112906,
+    "confidence": null
+  },
+  {
+    "text": " To",
+    "startMs": 113133,
+    "endMs": 113285,
+    "timestampMs": 113209,
+    "confidence": null
+  },
+  {
+    "text": " explain",
+    "startMs": 113285,
+    "endMs": 113939,
+    "timestampMs": 113612,
+    "confidence": null
+  },
+  {
+    "text": " why",
+    "startMs": 113939,
+    "endMs": 114141,
+    "timestampMs": 114040,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 114141,
+    "endMs": 114243,
+    "timestampMs": 114192,
+    "confidence": null
+  },
+  {
+    "text": " colossal",
+    "startMs": 114243,
+    "endMs": 114698,
+    "timestampMs": 114470,
+    "confidence": null
+  },
+  {
+    "text": " salvage",
+    "startMs": 114698,
+    "endMs": 115104,
+    "timestampMs": 114901,
+    "confidence": null
+  },
+  {
+    "text": " vessel",
+    "startMs": 115104,
+    "endMs": 115458,
+    "timestampMs": 115281,
+    "confidence": null
+  },
+  {
+    "text": " would",
+    "startMs": 115458,
+    "endMs": 115762,
+    "timestampMs": 115610,
+    "confidence": null
+  },
+  {
+    "text": " park",
+    "startMs": 115762,
+    "endMs": 116015,
+    "timestampMs": 115888,
+    "confidence": null
+  },
+  {
+    "text": " motionless",
+    "startMs": 116015,
+    "endMs": 116572,
+    "timestampMs": 116294,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 116572,
+    "endMs": 116724,
+    "timestampMs": 116648,
+    "confidence": null
+  },
+  {
+    "text": " mid-Pacific",
+    "startMs": 116724,
+    "endMs": 117281,
+    "timestampMs": 117002,
+    "confidence": null
+  },
+  {
+    "text": " waters,",
+    "startMs": 117281,
+    "endMs": 117636,
+    "timestampMs": 117458,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 117636,
+    "endMs": 117838,
+    "timestampMs": 117737,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 117838,
+    "endMs": 118041,
+    "timestampMs": 117940,
+    "confidence": null
+  },
+  {
+    "text": " recruited",
+    "startMs": 118041,
+    "endMs": 118889,
+    "timestampMs": 118465,
+    "confidence": null
+  },
+  {
+    "text": " Howard",
+    "startMs": 118889,
+    "endMs": 119243,
+    "timestampMs": 119066,
+    "confidence": null
+  },
+  {
+    "text": " Hughes,",
+    "startMs": 119243,
+    "endMs": 119598,
+    "timestampMs": 119420,
+    "confidence": null
+  },
+  {
+    "text": " his",
+    "startMs": 119598,
+    "endMs": 119800,
+    "timestampMs": 119699,
+    "confidence": null
+  },
+  {
+    "text": " Summa",
+    "startMs": 119800,
+    "endMs": 120104,
+    "timestampMs": 119952,
+    "confidence": null
+  },
+  {
+    "text": " Corporation,",
+    "startMs": 120104,
+    "endMs": 120966,
+    "timestampMs": 120535,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 120966,
+    "endMs": 121169,
+    "timestampMs": 121068,
+    "confidence": null
+  },
+  {
+    "text": " Global",
+    "startMs": 121169,
+    "endMs": 121819,
+    "timestampMs": 121494,
+    "confidence": null
+  },
+  {
+    "text": " Marine",
+    "startMs": 121819,
+    "endMs": 122173,
+    "timestampMs": 121996,
+    "confidence": null
+  },
+  {
+    "text": " Development.",
+    "startMs": 122173,
+    "endMs": 122781,
+    "timestampMs": 122477,
+    "confidence": null
+  },
+  {
+    "text": " Their",
+    "startMs": 122781,
+    "endMs": 123335,
+    "timestampMs": 123058,
+    "confidence": null
+  },
+  {
+    "text": " cover",
+    "startMs": 123335,
+    "endMs": 123638,
+    "timestampMs": 123486,
+    "confidence": null
+  },
+  {
+    "text": " story",
+    "startMs": 123638,
+    "endMs": 123942,
+    "timestampMs": 123790,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 123942,
+    "endMs": 124145,
+    "timestampMs": 124044,
+    "confidence": null
+  },
+  {
+    "text": " commercial",
+    "startMs": 124145,
+    "endMs": 124702,
+    "timestampMs": 124424,
+    "confidence": null
+  },
+  {
+    "text": " oceanography:",
+    "startMs": 124702,
+    "endMs": 125360,
+    "timestampMs": 125031,
+    "confidence": null
+  },
+  {
+    "text": " harvesting",
+    "startMs": 125360,
+    "endMs": 126213,
+    "timestampMs": 125786,
+    "confidence": null
+  },
+  {
+    "text": " manganese",
+    "startMs": 126213,
+    "endMs": 126720,
+    "timestampMs": 126466,
+    "confidence": null
+  },
+  {
+    "text": " nodules",
+    "startMs": 126720,
+    "endMs": 127125,
+    "timestampMs": 126922,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 127125,
+    "endMs": 127378,
+    "timestampMs": 127252,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 127378,
+    "endMs": 127580,
+    "timestampMs": 127479,
+    "confidence": null
+  },
+  {
+    "text": " ocean",
+    "startMs": 127580,
+    "endMs": 127884,
+    "timestampMs": 127732,
+    "confidence": null
+  },
+  {
+    "text": " floor.",
+    "startMs": 127884,
+    "endMs": 128188,
+    "timestampMs": 128036,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 128268,
+    "endMs": 128455,
+    "timestampMs": 128362,
+    "confidence": null
+  },
+  {
+    "text": " Pennsylvania,",
+    "startMs": 128455,
+    "endMs": 129524,
+    "timestampMs": 128990,
+    "confidence": null
+  },
+  {
+    "text": " Sun",
+    "startMs": 129524,
+    "endMs": 129773,
+    "timestampMs": 129648,
+    "confidence": null
+  },
+  {
+    "text": " Shipbuilding",
+    "startMs": 129773,
+    "endMs": 130581,
+    "timestampMs": 130177,
+    "confidence": null
+  },
+  {
+    "text": " built",
+    "startMs": 130581,
+    "endMs": 130955,
+    "timestampMs": 130768,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 130955,
+    "endMs": 131203,
+    "timestampMs": 131079,
+    "confidence": null
+  },
+  {
+    "text": " 618-foot",
+    "startMs": 131203,
+    "endMs": 131701,
+    "timestampMs": 131452,
+    "confidence": null
+  },
+  {
+    "text": " Hughes",
+    "startMs": 131701,
+    "endMs": 132136,
+    "timestampMs": 131918,
+    "confidence": null
+  },
+  {
+    "text": " Glomar",
+    "startMs": 132136,
+    "endMs": 132572,
+    "timestampMs": 132354,
+    "confidence": null
+  },
+  {
+    "text": " Explorer—a",
+    "startMs": 132572,
+    "endMs": 133194,
+    "timestampMs": 132883,
+    "confidence": null
+  },
+  {
+    "text": " 50,500-ton",
+    "startMs": 133194,
+    "endMs": 134060,
+    "timestampMs": 133627,
+    "confidence": null
+  },
+  {
+    "text": " ship",
+    "startMs": 134060,
+    "endMs": 134371,
+    "timestampMs": 134216,
+    "confidence": null
+  },
+  {
+    "text": " concealing",
+    "startMs": 134371,
+    "endMs": 135290,
+    "timestampMs": 134830,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 135290,
+    "endMs": 135414,
+    "timestampMs": 135352,
+    "confidence": null
+  },
+  {
+    "text": " vast",
+    "startMs": 135414,
+    "endMs": 135725,
+    "timestampMs": 135570,
+    "confidence": null
+  },
+  {
+    "text": " secret",
+    "startMs": 135725,
+    "endMs": 136416,
+    "timestampMs": 136070,
+    "confidence": null
+  },
+  {
+    "text": " cathedral",
+    "startMs": 136416,
+    "endMs": 137038,
+    "timestampMs": 136727,
+    "confidence": null
+  },
+  {
+    "text": " inside",
+    "startMs": 137038,
+    "endMs": 137474,
+    "timestampMs": 137256,
+    "confidence": null
+  },
+  {
+    "text": " its",
+    "startMs": 137474,
+    "endMs": 137723,
+    "timestampMs": 137598,
+    "confidence": null
+  },
+  {
+    "text": " hull:",
+    "startMs": 137723,
+    "endMs": 138034,
+    "timestampMs": 137878,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 138034,
+    "endMs": 138158,
+    "timestampMs": 138096,
+    "confidence": null
+  },
+  {
+    "text": " 199-by-74-foot",
+    "startMs": 138158,
+    "endMs": 139151,
+    "timestampMs": 138654,
+    "confidence": null
+  },
+  {
+    "text": " moon",
+    "startMs": 139151,
+    "endMs": 139462,
+    "timestampMs": 139306,
+    "confidence": null
+  },
+  {
+    "text": " pool",
+    "startMs": 139462,
+    "endMs": 139773,
+    "timestampMs": 139618,
+    "confidence": null
+  },
+  {
+    "text": " sealed",
+    "startMs": 139773,
+    "endMs": 140208,
+    "timestampMs": 139990,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 140208,
+    "endMs": 140395,
+    "timestampMs": 140302,
+    "confidence": null
+  },
+  {
+    "text": " giant",
+    "startMs": 140395,
+    "endMs": 140768,
+    "timestampMs": 140582,
+    "confidence": null
+  },
+  {
+    "text": " sliding",
+    "startMs": 140768,
+    "endMs": 141266,
+    "timestampMs": 141017,
+    "confidence": null
+  },
+  {
+    "text": " bottom",
+    "startMs": 141266,
+    "endMs": 141701,
+    "timestampMs": 141484,
+    "confidence": null
+  },
+  {
+    "text": " doors.",
+    "startMs": 141701,
+    "endMs": 142299,
+    "timestampMs": 142000,
+    "confidence": null
+  },
+  {
+    "text": " Even",
+    "startMs": 142299,
+    "endMs": 142610,
+    "timestampMs": 142454,
+    "confidence": null
+  },
+  {
+    "text": " loading",
+    "startMs": 142610,
+    "endMs": 143107,
+    "timestampMs": 142858,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 143107,
+    "endMs": 143356,
+    "timestampMs": 143232,
+    "confidence": null
+  },
+  {
+    "text": " grapple",
+    "startMs": 143356,
+    "endMs": 143854,
+    "timestampMs": 143605,
+    "confidence": null
+  },
+  {
+    "text": " required",
+    "startMs": 143854,
+    "endMs": 144587,
+    "timestampMs": 144220,
+    "confidence": null
+  },
+  {
+    "text": " maritime",
+    "startMs": 144587,
+    "endMs": 145147,
+    "timestampMs": 144867,
+    "confidence": null
+  },
+  {
+    "text": " theater.",
+    "startMs": 145147,
+    "endMs": 145644,
+    "timestampMs": 145396,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 145644,
+    "endMs": 145769,
+    "timestampMs": 145706,
+    "confidence": null
+  },
+  {
+    "text": " 324-foot",
+    "startMs": 145769,
+    "endMs": 146266,
+    "timestampMs": 146018,
+    "confidence": null
+  },
+  {
+    "text": " covered",
+    "startMs": 146266,
+    "endMs": 147013,
+    "timestampMs": 146640,
+    "confidence": null
+  },
+  {
+    "text": " submersible",
+    "startMs": 147013,
+    "endMs": 147760,
+    "timestampMs": 147386,
+    "confidence": null
+  },
+  {
+    "text": " barge",
+    "startMs": 147760,
+    "endMs": 148133,
+    "timestampMs": 147946,
+    "confidence": null
+  },
+  {
+    "text": " called",
+    "startMs": 148133,
+    "endMs": 148568,
+    "timestampMs": 148350,
+    "confidence": null
+  },
+  {
+    "text": " HMB-1",
+    "startMs": 148568,
+    "endMs": 148879,
+    "timestampMs": 148724,
+    "confidence": null
+  },
+  {
+    "text": " sank",
+    "startMs": 148879,
+    "endMs": 149190,
+    "timestampMs": 149034,
+    "confidence": null
+  },
+  {
+    "text": " quietly",
+    "startMs": 149190,
+    "endMs": 149914,
+    "timestampMs": 149552,
+    "confidence": null
+  },
+  {
+    "text": " off",
+    "startMs": 149914,
+    "endMs": 150163,
+    "timestampMs": 150038,
+    "confidence": null
+  },
+  {
+    "text": " California",
+    "startMs": 150163,
+    "endMs": 150848,
+    "timestampMs": 150506,
+    "confidence": null
+  },
+  {
+    "text": " so",
+    "startMs": 150848,
+    "endMs": 151277,
+    "timestampMs": 151062,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 151277,
+    "endMs": 151526,
+    "timestampMs": 151402,
+    "confidence": null
+  },
+  {
+    "text": " 2,000-ton",
+    "startMs": 151526,
+    "endMs": 152024,
+    "timestampMs": 151775,
+    "confidence": null
+  },
+  {
+    "text": " mechanical",
+    "startMs": 152024,
+    "endMs": 152708,
+    "timestampMs": 152366,
+    "confidence": null
+  },
+  {
+    "text": " claw—nicknamed",
+    "startMs": 152708,
+    "endMs": 154141,
+    "timestampMs": 153424,
+    "confidence": null
+  },
+  {
+    "text": " Clementine—could",
+    "startMs": 154141,
+    "endMs": 155136,
+    "timestampMs": 154638,
+    "confidence": null
+  },
+  {
+    "text": " float",
+    "startMs": 155136,
+    "endMs": 155509,
+    "timestampMs": 155322,
+    "confidence": null
+  },
+  {
+    "text": " beneath",
+    "startMs": 155509,
+    "endMs": 156007,
+    "timestampMs": 155758,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 156007,
+    "endMs": 156256,
+    "timestampMs": 156132,
+    "confidence": null
+  },
+  {
+    "text": " Explorer",
+    "startMs": 156256,
+    "endMs": 157084,
+    "timestampMs": 156670,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 157084,
+    "endMs": 157333,
+    "timestampMs": 157208,
+    "confidence": null
+  },
+  {
+    "text": " lock",
+    "startMs": 157333,
+    "endMs": 157644,
+    "timestampMs": 157488,
+    "confidence": null
+  },
+  {
+    "text": " inside",
+    "startMs": 157644,
+    "endMs": 158334,
+    "timestampMs": 157989,
+    "confidence": null
+  },
+  {
+    "text": " unseen.",
+    "startMs": 158334,
+    "endMs": 158770,
+    "timestampMs": 158552,
+    "confidence": null
+  },
+  {
+    "text": " Above",
+    "startMs": 158770,
+    "endMs": 159143,
+    "timestampMs": 158956,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 159143,
+    "endMs": 159647,
+    "timestampMs": 159395,
+    "confidence": null
+  },
+  {
+    "text": " moon",
+    "startMs": 159647,
+    "endMs": 159958,
+    "timestampMs": 159802,
+    "confidence": null
+  },
+  {
+    "text": " pool",
+    "startMs": 159958,
+    "endMs": 160269,
+    "timestampMs": 160114,
+    "confidence": null
+  },
+  {
+    "text": " rose",
+    "startMs": 160269,
+    "endMs": 160580,
+    "timestampMs": 160424,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 160580,
+    "endMs": 160704,
+    "timestampMs": 160642,
+    "confidence": null
+  },
+  {
+    "text": " heavy",
+    "startMs": 160704,
+    "endMs": 161327,
+    "timestampMs": 161016,
+    "confidence": null
+  },
+  {
+    "text": " derrick",
+    "startMs": 161327,
+    "endMs": 161824,
+    "timestampMs": 161576,
+    "confidence": null
+  },
+  {
+    "text": " engineered",
+    "startMs": 161824,
+    "endMs": 162763,
+    "timestampMs": 162294,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 162763,
+    "endMs": 162950,
+    "timestampMs": 162856,
+    "confidence": null
+  },
+  {
+    "text": " screw",
+    "startMs": 162950,
+    "endMs": 163323,
+    "timestampMs": 163136,
+    "confidence": null
+  },
+  {
+    "text": " together",
+    "startMs": 163323,
+    "endMs": 163883,
+    "timestampMs": 163603,
+    "confidence": null
+  },
+  {
+    "text": " 60-foot",
+    "startMs": 163883,
+    "endMs": 164318,
+    "timestampMs": 164100,
+    "confidence": null
+  },
+  {
+    "text": " joints",
+    "startMs": 164318,
+    "endMs": 164754,
+    "timestampMs": 164536,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 164754,
+    "endMs": 164940,
+    "timestampMs": 164847,
+    "confidence": null
+  },
+  {
+    "text": " high-strength",
+    "startMs": 164940,
+    "endMs": 165749,
+    "timestampMs": 165344,
+    "confidence": null
+  },
+  {
+    "text": " steel",
+    "startMs": 165749,
+    "endMs": 166122,
+    "timestampMs": 165936,
+    "confidence": null
+  },
+  {
+    "text": " pipe",
+    "startMs": 166122,
+    "endMs": 166433,
+    "timestampMs": 166278,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 166433,
+    "endMs": 166682,
+    "timestampMs": 166558,
+    "confidence": null
+  },
+  {
+    "text": " lower",
+    "startMs": 166682,
+    "endMs": 167055,
+    "timestampMs": 166868,
+    "confidence": null
+  },
+  {
+    "text": " Clementine",
+    "startMs": 167055,
+    "endMs": 168040,
+    "timestampMs": 167548,
+    "confidence": null
+  },
+  {
+    "text": " straight",
+    "startMs": 168040,
+    "endMs": 168793,
+    "timestampMs": 168416,
+    "confidence": null
+  },
+  {
+    "text": " into",
+    "startMs": 168793,
+    "endMs": 169104,
+    "timestampMs": 168948,
+    "confidence": null
+  },
+  {
+    "text": " crushing",
+    "startMs": 169104,
+    "endMs": 169664,
+    "timestampMs": 169384,
+    "confidence": null
+  },
+  {
+    "text": " darkness.",
+    "startMs": 169664,
+    "endMs": 170224,
+    "timestampMs": 169944,
+    "confidence": null
+  },
+  {
+    "text": " On",
+    "startMs": 170304,
+    "endMs": 170476,
+    "timestampMs": 170390,
+    "confidence": null
+  },
+  {
+    "text": " June",
+    "startMs": 170476,
+    "endMs": 170761,
+    "timestampMs": 170618,
+    "confidence": null
+  },
+  {
+    "text": " 20,",
+    "startMs": 170761,
+    "endMs": 170933,
+    "timestampMs": 170847,
+    "confidence": null
+  },
+  {
+    "text": " 1974,",
+    "startMs": 170933,
+    "endMs": 171219,
+    "timestampMs": 171076,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 171219,
+    "endMs": 171732,
+    "timestampMs": 171476,
+    "confidence": null
+  },
+  {
+    "text": " Glomar",
+    "startMs": 171732,
+    "endMs": 172133,
+    "timestampMs": 171932,
+    "confidence": null
+  },
+  {
+    "text": " Explorer",
+    "startMs": 172133,
+    "endMs": 172647,
+    "timestampMs": 172390,
+    "confidence": null
+  },
+  {
+    "text": " departed",
+    "startMs": 172647,
+    "endMs": 173407,
+    "timestampMs": 173027,
+    "confidence": null
+  },
+  {
+    "text": " Long",
+    "startMs": 173407,
+    "endMs": 173693,
+    "timestampMs": 173550,
+    "confidence": null
+  },
+  {
+    "text": " Beach,",
+    "startMs": 173693,
+    "endMs": 174036,
+    "timestampMs": 173864,
+    "confidence": null
+  },
+  {
+    "text": " arriving",
+    "startMs": 174036,
+    "endMs": 174551,
+    "timestampMs": 174294,
+    "confidence": null
+  },
+  {
+    "text": " above",
+    "startMs": 174551,
+    "endMs": 174894,
+    "timestampMs": 174722,
+    "confidence": null
+  },
+  {
+    "text": " K-129",
+    "startMs": 174894,
+    "endMs": 175180,
+    "timestampMs": 175037,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 175180,
+    "endMs": 175601,
+    "timestampMs": 175390,
+    "confidence": null
+  },
+  {
+    "text": " July",
+    "startMs": 175601,
+    "endMs": 175887,
+    "timestampMs": 175744,
+    "confidence": null
+  },
+  {
+    "text": " 4.",
+    "startMs": 175887,
+    "endMs": 176001,
+    "timestampMs": 175944,
+    "confidence": null
+  },
+  {
+    "text": " For",
+    "startMs": 176001,
+    "endMs": 176230,
+    "timestampMs": 176116,
+    "confidence": null
+  },
+  {
+    "text": " days,",
+    "startMs": 176230,
+    "endMs": 176516,
+    "timestampMs": 176373,
+    "confidence": null
+  },
+  {
+    "text": " crews",
+    "startMs": 176516,
+    "endMs": 176859,
+    "timestampMs": 176688,
+    "confidence": null
+  },
+  {
+    "text": " threaded",
+    "startMs": 176859,
+    "endMs": 177373,
+    "timestampMs": 177116,
+    "confidence": null
+  },
+  {
+    "text": " miles",
+    "startMs": 177373,
+    "endMs": 177716,
+    "timestampMs": 177544,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 177716,
+    "endMs": 177888,
+    "timestampMs": 177802,
+    "confidence": null
+  },
+  {
+    "text": " drill",
+    "startMs": 177888,
+    "endMs": 178392,
+    "timestampMs": 178140,
+    "confidence": null
+  },
+  {
+    "text": " pipe",
+    "startMs": 178392,
+    "endMs": 178678,
+    "timestampMs": 178535,
+    "confidence": null
+  },
+  {
+    "text": " until",
+    "startMs": 178678,
+    "endMs": 179362,
+    "timestampMs": 179020,
+    "confidence": null
+  },
+  {
+    "text": " Clementine",
+    "startMs": 179362,
+    "endMs": 179991,
+    "timestampMs": 179676,
+    "confidence": null
+  },
+  {
+    "text": " straddled",
+    "startMs": 179991,
+    "endMs": 180563,
+    "timestampMs": 180277,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 180563,
+    "endMs": 180792,
+    "timestampMs": 180678,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 180792,
+    "endMs": 181555,
+    "timestampMs": 181174,
+    "confidence": null
+  },
+  {
+    "text": " hull.",
+    "startMs": 181555,
+    "endMs": 181841,
+    "timestampMs": 181698,
+    "confidence": null
+  },
+  {
+    "text": " Then,",
+    "startMs": 181841,
+    "endMs": 182127,
+    "timestampMs": 181984,
+    "confidence": null
+  },
+  {
+    "text": " uninvited",
+    "startMs": 182127,
+    "endMs": 182699,
+    "timestampMs": 182413,
+    "confidence": null
+  },
+  {
+    "text": " witnesses",
+    "startMs": 182699,
+    "endMs": 183270,
+    "timestampMs": 182984,
+    "confidence": null
+  },
+  {
+    "text": " appeared",
+    "startMs": 183270,
+    "endMs": 184028,
+    "timestampMs": 183649,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 184028,
+    "endMs": 184540,
+    "timestampMs": 184284,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 184540,
+    "endMs": 184769,
+    "timestampMs": 184654,
+    "confidence": null
+  },
+  {
+    "text": " horizon.",
+    "startMs": 184769,
+    "endMs": 185226,
+    "timestampMs": 184998,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 185226,
+    "endMs": 185455,
+    "timestampMs": 185340,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 185455,
+    "endMs": 185855,
+    "timestampMs": 185655,
+    "confidence": null
+  },
+  {
+    "text": " missile-range",
+    "startMs": 185855,
+    "endMs": 186599,
+    "timestampMs": 186227,
+    "confidence": null
+  },
+  {
+    "text": " ship",
+    "startMs": 186599,
+    "endMs": 187134,
+    "timestampMs": 186866,
+    "confidence": null
+  },
+  {
+    "text": " Chazhma",
+    "startMs": 187134,
+    "endMs": 187591,
+    "timestampMs": 187362,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 187591,
+    "endMs": 187820,
+    "timestampMs": 187706,
+    "confidence": null
+  },
+  {
+    "text": " ocean",
+    "startMs": 187820,
+    "endMs": 188163,
+    "timestampMs": 187992,
+    "confidence": null
+  },
+  {
+    "text": " tug",
+    "startMs": 188163,
+    "endMs": 188392,
+    "timestampMs": 188278,
+    "confidence": null
+  },
+  {
+    "text": " SB-10",
+    "startMs": 188392,
+    "endMs": 188678,
+    "timestampMs": 188535,
+    "confidence": null
+  },
+  {
+    "text": " closed",
+    "startMs": 188678,
+    "endMs": 189389,
+    "timestampMs": 189034,
+    "confidence": null
+  },
+  {
+    "text": " within",
+    "startMs": 189389,
+    "endMs": 189789,
+    "timestampMs": 189589,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 189789,
+    "endMs": 189903,
+    "timestampMs": 189846,
+    "confidence": null
+  },
+  {
+    "text": " mile,",
+    "startMs": 189903,
+    "endMs": 190189,
+    "timestampMs": 190046,
+    "confidence": null
+  },
+  {
+    "text": " circling",
+    "startMs": 190189,
+    "endMs": 190704,
+    "timestampMs": 190446,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 190704,
+    "endMs": 190932,
+    "timestampMs": 190818,
+    "confidence": null
+  },
+  {
+    "text": " American",
+    "startMs": 190932,
+    "endMs": 191798,
+    "timestampMs": 191365,
+    "confidence": null
+  },
+  {
+    "text": " vessel",
+    "startMs": 191798,
+    "endMs": 192199,
+    "timestampMs": 191998,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 192199,
+    "endMs": 192677,
+    "timestampMs": 192438,
+    "confidence": null
+  },
+  {
+    "text": " launching",
+    "startMs": 192677,
+    "endMs": 193248,
+    "timestampMs": 192962,
+    "confidence": null
+  },
+  {
+    "text": " helicopters",
+    "startMs": 193248,
+    "endMs": 193934,
+    "timestampMs": 193591,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 193934,
+    "endMs": 194396,
+    "timestampMs": 194165,
+    "confidence": null
+  },
+  {
+    "text": " photograph",
+    "startMs": 194396,
+    "endMs": 195025,
+    "timestampMs": 194710,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 195025,
+    "endMs": 195254,
+    "timestampMs": 195140,
+    "confidence": null
+  },
+  {
+    "text": " deck.",
+    "startMs": 195254,
+    "endMs": 195540,
+    "timestampMs": 195397,
+    "confidence": null
+  },
+  {
+    "text": " Over",
+    "startMs": 195540,
+    "endMs": 195826,
+    "timestampMs": 195683,
+    "confidence": null
+  },
+  {
+    "text": " open",
+    "startMs": 195826,
+    "endMs": 196111,
+    "timestampMs": 195968,
+    "confidence": null
+  },
+  {
+    "text": " marine",
+    "startMs": 196111,
+    "endMs": 196761,
+    "timestampMs": 196436,
+    "confidence": null
+  },
+  {
+    "text": " radio,",
+    "startMs": 196761,
+    "endMs": 197104,
+    "timestampMs": 196932,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 197104,
+    "endMs": 197333,
+    "timestampMs": 197218,
+    "confidence": null
+  },
+  {
+    "text": " Glomar",
+    "startMs": 197333,
+    "endMs": 197733,
+    "timestampMs": 197533,
+    "confidence": null
+  },
+  {
+    "text": " Explorer",
+    "startMs": 197733,
+    "endMs": 198607,
+    "timestampMs": 198170,
+    "confidence": null
+  },
+  {
+    "text": " crew",
+    "startMs": 198607,
+    "endMs": 198893,
+    "timestampMs": 198750,
+    "confidence": null
+  },
+  {
+    "text": " never",
+    "startMs": 198893,
+    "endMs": 199236,
+    "timestampMs": 199064,
+    "confidence": null
+  },
+  {
+    "text": " blinked,",
+    "startMs": 199236,
+    "endMs": 199693,
+    "timestampMs": 199464,
+    "confidence": null
+  },
+  {
+    "text": " claiming",
+    "startMs": 199693,
+    "endMs": 200208,
+    "timestampMs": 199950,
+    "confidence": null
+  },
+  {
+    "text": " routine",
+    "startMs": 200208,
+    "endMs": 201037,
+    "timestampMs": 200622,
+    "confidence": null
+  },
+  {
+    "text": " mining",
+    "startMs": 201037,
+    "endMs": 201437,
+    "timestampMs": 201237,
+    "confidence": null
+  },
+  {
+    "text": " trials—while",
+    "startMs": 201437,
+    "endMs": 202123,
+    "timestampMs": 201780,
+    "confidence": null
+  },
+  {
+    "text": " three",
+    "startMs": 202123,
+    "endMs": 202714,
+    "timestampMs": 202418,
+    "confidence": null
+  },
+  {
+    "text": " miles",
+    "startMs": 202714,
+    "endMs": 203057,
+    "timestampMs": 202886,
+    "confidence": null
+  },
+  {
+    "text": " beneath",
+    "startMs": 203057,
+    "endMs": 203514,
+    "timestampMs": 203286,
+    "confidence": null
+  },
+  {
+    "text": " their",
+    "startMs": 203514,
+    "endMs": 203857,
+    "timestampMs": 203686,
+    "confidence": null
+  },
+  {
+    "text": " keel,",
+    "startMs": 203857,
+    "endMs": 204143,
+    "timestampMs": 204000,
+    "confidence": null
+  },
+  {
+    "text": " steel",
+    "startMs": 204143,
+    "endMs": 204832,
+    "timestampMs": 204488,
+    "confidence": null
+  },
+  {
+    "text": " jaws",
+    "startMs": 204832,
+    "endMs": 205118,
+    "timestampMs": 204975,
+    "confidence": null
+  },
+  {
+    "text": " clamped",
+    "startMs": 205118,
+    "endMs": 205575,
+    "timestampMs": 205346,
+    "confidence": null
+  },
+  {
+    "text": " onto",
+    "startMs": 205575,
+    "endMs": 205861,
+    "timestampMs": 205718,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 205861,
+    "endMs": 205975,
+    "timestampMs": 205918,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 205975,
+    "endMs": 206375,
+    "timestampMs": 206175,
+    "confidence": null
+  },
+  {
+    "text": " missile",
+    "startMs": 206375,
+    "endMs": 206833,
+    "timestampMs": 206604,
+    "confidence": null
+  },
+  {
+    "text": " submarine.",
+    "startMs": 206833,
+    "endMs": 207405,
+    "timestampMs": 207119,
+    "confidence": null
+  },
+  {
+    "text": " On",
+    "startMs": 207485,
+    "endMs": 207653,
+    "timestampMs": 207569,
+    "confidence": null
+  },
+  {
+    "text": " August",
+    "startMs": 207653,
+    "endMs": 208046,
+    "timestampMs": 207850,
+    "confidence": null
+  },
+  {
+    "text": " 8,",
+    "startMs": 208046,
+    "endMs": 208158,
+    "timestampMs": 208102,
+    "confidence": null
+  },
+  {
+    "text": " 1974,",
+    "startMs": 208158,
+    "endMs": 208439,
+    "timestampMs": 208298,
+    "confidence": null
+  },
+  {
+    "text": " Clementine",
+    "startMs": 208439,
+    "endMs": 209306,
+    "timestampMs": 208872,
+    "confidence": null
+  },
+  {
+    "text": " gripped",
+    "startMs": 209306,
+    "endMs": 209755,
+    "timestampMs": 209530,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 209755,
+    "endMs": 210230,
+    "timestampMs": 209992,
+    "confidence": null
+  },
+  {
+    "text": " sub",
+    "startMs": 210230,
+    "endMs": 210454,
+    "timestampMs": 210342,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 210454,
+    "endMs": 210679,
+    "timestampMs": 210566,
+    "confidence": null
+  },
+  {
+    "text": " began",
+    "startMs": 210679,
+    "endMs": 211016,
+    "timestampMs": 210848,
+    "confidence": null
+  },
+  {
+    "text": " winching",
+    "startMs": 211016,
+    "endMs": 211521,
+    "timestampMs": 211268,
+    "confidence": null
+  },
+  {
+    "text": " K-129",
+    "startMs": 211521,
+    "endMs": 212153,
+    "timestampMs": 211837,
+    "confidence": null
+  },
+  {
+    "text": " skyward.",
+    "startMs": 212153,
+    "endMs": 212602,
+    "timestampMs": 212378,
+    "confidence": null
+  },
+  {
+    "text": " Thousands",
+    "startMs": 212602,
+    "endMs": 213164,
+    "timestampMs": 212883,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 213164,
+    "endMs": 213332,
+    "timestampMs": 213248,
+    "confidence": null
+  },
+  {
+    "text": " feet",
+    "startMs": 213332,
+    "endMs": 213613,
+    "timestampMs": 213472,
+    "confidence": null
+  },
+  {
+    "text": " up",
+    "startMs": 213613,
+    "endMs": 213781,
+    "timestampMs": 213697,
+    "confidence": null
+  },
+  {
+    "text": " into",
+    "startMs": 213781,
+    "endMs": 214062,
+    "timestampMs": 213922,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 214062,
+    "endMs": 214287,
+    "timestampMs": 214174,
+    "confidence": null
+  },
+  {
+    "text": " lift,",
+    "startMs": 214287,
+    "endMs": 214817,
+    "timestampMs": 214552,
+    "confidence": null
+  },
+  {
+    "text": " extreme",
+    "startMs": 214817,
+    "endMs": 215266,
+    "timestampMs": 215042,
+    "confidence": null
+  },
+  {
+    "text": " stress",
+    "startMs": 215266,
+    "endMs": 215659,
+    "timestampMs": 215462,
+    "confidence": null
+  },
+  {
+    "text": " hit",
+    "startMs": 215659,
+    "endMs": 215884,
+    "timestampMs": 215772,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 215884,
+    "endMs": 216108,
+    "timestampMs": 215996,
+    "confidence": null
+  },
+  {
+    "text": " grapple's",
+    "startMs": 216108,
+    "endMs": 216864,
+    "timestampMs": 216486,
+    "confidence": null
+  },
+  {
+    "text": " brittle",
+    "startMs": 216864,
+    "endMs": 217313,
+    "timestampMs": 217088,
+    "confidence": null
+  },
+  {
+    "text": " maraging",
+    "startMs": 217313,
+    "endMs": 217819,
+    "timestampMs": 217566,
+    "confidence": null
+  },
+  {
+    "text": " steel",
+    "startMs": 217819,
+    "endMs": 218156,
+    "timestampMs": 217988,
+    "confidence": null
+  },
+  {
+    "text": " tines.",
+    "startMs": 218156,
+    "endMs": 218492,
+    "timestampMs": 218324,
+    "confidence": null
+  },
+  {
+    "text": " Several",
+    "startMs": 218492,
+    "endMs": 218942,
+    "timestampMs": 218717,
+    "confidence": null
+  },
+  {
+    "text": " claw",
+    "startMs": 218942,
+    "endMs": 219222,
+    "timestampMs": 219082,
+    "confidence": null
+  },
+  {
+    "text": " arms",
+    "startMs": 219222,
+    "endMs": 219503,
+    "timestampMs": 219362,
+    "confidence": null
+  },
+  {
+    "text": " fractured.",
+    "startMs": 219503,
+    "endMs": 220246,
+    "timestampMs": 219874,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 220246,
+    "endMs": 220415,
+    "timestampMs": 220330,
+    "confidence": null
+  },
+  {
+    "text": " seconds,",
+    "startMs": 220415,
+    "endMs": 220864,
+    "timestampMs": 220640,
+    "confidence": null
+  },
+  {
+    "text": " roughly",
+    "startMs": 220864,
+    "endMs": 221313,
+    "timestampMs": 221088,
+    "confidence": null
+  },
+  {
+    "text": " two-thirds",
+    "startMs": 221313,
+    "endMs": 222119,
+    "timestampMs": 221716,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 222119,
+    "endMs": 222288,
+    "timestampMs": 222204,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 222288,
+    "endMs": 222512,
+    "timestampMs": 222400,
+    "confidence": null
+  },
+  {
+    "text": " captured",
+    "startMs": 222512,
+    "endMs": 223268,
+    "timestampMs": 222890,
+    "confidence": null
+  },
+  {
+    "text": " wreck—the",
+    "startMs": 223268,
+    "endMs": 223773,
+    "timestampMs": 223520,
+    "confidence": null
+  },
+  {
+    "text": " sail,",
+    "startMs": 223773,
+    "endMs": 224054,
+    "timestampMs": 223914,
+    "confidence": null
+  },
+  {
+    "text": " ballistic",
+    "startMs": 224054,
+    "endMs": 224615,
+    "timestampMs": 224334,
+    "confidence": null
+  },
+  {
+    "text": " missiles,",
+    "startMs": 224615,
+    "endMs": 225370,
+    "timestampMs": 224992,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 225370,
+    "endMs": 225595,
+    "timestampMs": 225482,
+    "confidence": null
+  },
+  {
+    "text": " main",
+    "startMs": 225595,
+    "endMs": 226124,
+    "timestampMs": 225860,
+    "confidence": null
+  },
+  {
+    "text": " communications",
+    "startMs": 226124,
+    "endMs": 227211,
+    "timestampMs": 226668,
+    "confidence": null
+  },
+  {
+    "text": " compartment—tore",
+    "startMs": 227211,
+    "endMs": 228110,
+    "timestampMs": 227660,
+    "confidence": null
+  },
+  {
+    "text": " loose",
+    "startMs": 228110,
+    "endMs": 228447,
+    "timestampMs": 228278,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 228447,
+    "endMs": 228992,
+    "timestampMs": 228720,
+    "confidence": null
+  },
+  {
+    "text": " plunged",
+    "startMs": 228992,
+    "endMs": 229441,
+    "timestampMs": 229216,
+    "confidence": null
+  },
+  {
+    "text": " back",
+    "startMs": 229441,
+    "endMs": 229972,
+    "timestampMs": 229706,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 229972,
+    "endMs": 230140,
+    "timestampMs": 230056,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 230140,
+    "endMs": 230365,
+    "timestampMs": 230252,
+    "confidence": null
+  },
+  {
+    "text": " Pacific",
+    "startMs": 230365,
+    "endMs": 230814,
+    "timestampMs": 230590,
+    "confidence": null
+  },
+  {
+    "text": " floor.",
+    "startMs": 230814,
+    "endMs": 231151,
+    "timestampMs": 230982,
+    "confidence": null
+  },
+  {
+    "text": " Only",
+    "startMs": 231151,
+    "endMs": 231432,
+    "timestampMs": 231292,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 231432,
+    "endMs": 231907,
+    "timestampMs": 231670,
+    "confidence": null
+  },
+  {
+    "text": " forward",
+    "startMs": 231907,
+    "endMs": 232356,
+    "timestampMs": 232132,
+    "confidence": null
+  },
+  {
+    "text": " 38-foot",
+    "startMs": 232356,
+    "endMs": 232749,
+    "timestampMs": 232552,
+    "confidence": null
+  },
+  {
+    "text": " bow",
+    "startMs": 232749,
+    "endMs": 232973,
+    "timestampMs": 232861,
+    "confidence": null
+  },
+  {
+    "text": " section",
+    "startMs": 232973,
+    "endMs": 233423,
+    "timestampMs": 233198,
+    "confidence": null
+  },
+  {
+    "text": " reached",
+    "startMs": 233423,
+    "endMs": 233872,
+    "timestampMs": 233648,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 233872,
+    "endMs": 234096,
+    "timestampMs": 233984,
+    "confidence": null
+  },
+  {
+    "text": " dry",
+    "startMs": 234096,
+    "endMs": 234321,
+    "timestampMs": 234208,
+    "confidence": null
+  },
+  {
+    "text": " moon",
+    "startMs": 234321,
+    "endMs": 234602,
+    "timestampMs": 234462,
+    "confidence": null
+  },
+  {
+    "text": " pool.",
+    "startMs": 234602,
+    "endMs": 234883,
+    "timestampMs": 234742,
+    "confidence": null
+  },
+  {
+    "text": " Historical",
+    "startMs": 234883,
+    "endMs": 235746,
+    "timestampMs": 235314,
+    "confidence": null
+  },
+  {
+    "text": " accounts",
+    "startMs": 235746,
+    "endMs": 236251,
+    "timestampMs": 235998,
+    "confidence": null
+  },
+  {
+    "text": " later",
+    "startMs": 236251,
+    "endMs": 236588,
+    "timestampMs": 236420,
+    "confidence": null
+  },
+  {
+    "text": " reported",
+    "startMs": 236588,
+    "endMs": 237094,
+    "timestampMs": 236841,
+    "confidence": null
+  },
+  {
+    "text": " two",
+    "startMs": 237094,
+    "endMs": 237318,
+    "timestampMs": 237206,
+    "confidence": null
+  },
+  {
+    "text": " nuclear-armed",
+    "startMs": 237318,
+    "endMs": 238048,
+    "timestampMs": 237683,
+    "confidence": null
+  },
+  {
+    "text": " torpedoes",
+    "startMs": 238048,
+    "endMs": 238610,
+    "timestampMs": 238329,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 238610,
+    "endMs": 239121,
+    "timestampMs": 238866,
+    "confidence": null
+  },
+  {
+    "text": " intelligence",
+    "startMs": 239121,
+    "endMs": 239851,
+    "timestampMs": 239486,
+    "confidence": null
+  },
+  {
+    "text": " hardware",
+    "startMs": 239851,
+    "endMs": 240356,
+    "timestampMs": 240104,
+    "confidence": null
+  },
+  {
+    "text": " inside,",
+    "startMs": 240356,
+    "endMs": 240999,
+    "timestampMs": 240678,
+    "confidence": null
+  },
+  {
+    "text": " though",
+    "startMs": 240999,
+    "endMs": 241392,
+    "timestampMs": 241196,
+    "confidence": null
+  },
+  {
+    "text": " declassified",
+    "startMs": 241392,
+    "endMs": 242122,
+    "timestampMs": 241757,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 242122,
+    "endMs": 242347,
+    "timestampMs": 242234,
+    "confidence": null
+  },
+  {
+    "text": " files",
+    "startMs": 242347,
+    "endMs": 242684,
+    "timestampMs": 242516,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 242684,
+    "endMs": 243021,
+    "timestampMs": 242852,
+    "confidence": null
+  },
+  {
+    "text": " redact",
+    "startMs": 243021,
+    "endMs": 243414,
+    "timestampMs": 243218,
+    "confidence": null
+  },
+  {
+    "text": " much",
+    "startMs": 243414,
+    "endMs": 243695,
+    "timestampMs": 243554,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 243695,
+    "endMs": 243863,
+    "timestampMs": 243779,
+    "confidence": null
+  },
+  {
+    "text": " what",
+    "startMs": 243863,
+    "endMs": 244144,
+    "timestampMs": 244004,
+    "confidence": null
+  },
+  {
+    "text": " analysts",
+    "startMs": 244144,
+    "endMs": 244649,
+    "timestampMs": 244396,
+    "confidence": null
+  },
+  {
+    "text": " recovered.",
+    "startMs": 244649,
+    "endMs": 245211,
+    "timestampMs": 244930,
+    "confidence": null
+  },
+  {
+    "text": " What",
+    "startMs": 245291,
+    "endMs": 245572,
+    "timestampMs": 245432,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 245572,
+    "endMs": 245797,
+    "timestampMs": 245684,
+    "confidence": null
+  },
+  {
+    "text": " agency",
+    "startMs": 245797,
+    "endMs": 246192,
+    "timestampMs": 245994,
+    "confidence": null
+  },
+  {
+    "text": " did",
+    "startMs": 246192,
+    "endMs": 246417,
+    "timestampMs": 246304,
+    "confidence": null
+  },
+  {
+    "text": " confirm",
+    "startMs": 246417,
+    "endMs": 247158,
+    "timestampMs": 246788,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 247158,
+    "endMs": 247383,
+    "timestampMs": 247270,
+    "confidence": null
+  },
+  {
+    "text": " deeply",
+    "startMs": 247383,
+    "endMs": 247778,
+    "timestampMs": 247580,
+    "confidence": null
+  },
+  {
+    "text": " human:",
+    "startMs": 247778,
+    "endMs": 248357,
+    "timestampMs": 248068,
+    "confidence": null
+  },
+  {
+    "text": " inside",
+    "startMs": 248357,
+    "endMs": 248752,
+    "timestampMs": 248554,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 248752,
+    "endMs": 248977,
+    "timestampMs": 248864,
+    "confidence": null
+  },
+  {
+    "text": " crushed",
+    "startMs": 248977,
+    "endMs": 249427,
+    "timestampMs": 249202,
+    "confidence": null
+  },
+  {
+    "text": " hull",
+    "startMs": 249427,
+    "endMs": 249942,
+    "timestampMs": 249684,
+    "confidence": null
+  },
+  {
+    "text": " lay",
+    "startMs": 249942,
+    "endMs": 250167,
+    "timestampMs": 250054,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 250167,
+    "endMs": 250393,
+    "timestampMs": 250280,
+    "confidence": null
+  },
+  {
+    "text": " remains",
+    "startMs": 250393,
+    "endMs": 250843,
+    "timestampMs": 250618,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 250843,
+    "endMs": 251012,
+    "timestampMs": 250928,
+    "confidence": null
+  },
+  {
+    "text": " six",
+    "startMs": 251012,
+    "endMs": 251237,
+    "timestampMs": 251124,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 251237,
+    "endMs": 251631,
+    "timestampMs": 251434,
+    "confidence": null
+  },
+  {
+    "text": " submariners.",
+    "startMs": 251631,
+    "endMs": 252668,
+    "timestampMs": 252150,
+    "confidence": null
+  },
+  {
+    "text": " On",
+    "startMs": 252668,
+    "endMs": 252837,
+    "timestampMs": 252752,
+    "confidence": null
+  },
+  {
+    "text": " September",
+    "startMs": 252837,
+    "endMs": 253400,
+    "timestampMs": 253118,
+    "confidence": null
+  },
+  {
+    "text": " 4,",
+    "startMs": 253400,
+    "endMs": 253513,
+    "timestampMs": 253456,
+    "confidence": null
+  },
+  {
+    "text": " 1974,",
+    "startMs": 253513,
+    "endMs": 254136,
+    "timestampMs": 253824,
+    "confidence": null
+  },
+  {
+    "text": " aboard",
+    "startMs": 254136,
+    "endMs": 254530,
+    "timestampMs": 254333,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 254530,
+    "endMs": 254756,
+    "timestampMs": 254643,
+    "confidence": null
+  },
+  {
+    "text": " spy",
+    "startMs": 254756,
+    "endMs": 254981,
+    "timestampMs": 254868,
+    "confidence": null
+  },
+  {
+    "text": " ship",
+    "startMs": 254981,
+    "endMs": 255512,
+    "timestampMs": 255246,
+    "confidence": null
+  },
+  {
+    "text": " sent",
+    "startMs": 255512,
+    "endMs": 255794,
+    "timestampMs": 255653,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 255794,
+    "endMs": 255963,
+    "timestampMs": 255878,
+    "confidence": null
+  },
+  {
+    "text": " plunder",
+    "startMs": 255963,
+    "endMs": 256413,
+    "timestampMs": 256188,
+    "confidence": null
+  },
+  {
+    "text": " their",
+    "startMs": 256413,
+    "endMs": 256751,
+    "timestampMs": 256582,
+    "confidence": null
+  },
+  {
+    "text": " submarine,",
+    "startMs": 256751,
+    "endMs": 257314,
+    "timestampMs": 257032,
+    "confidence": null
+  },
+  {
+    "text": " American",
+    "startMs": 257314,
+    "endMs": 258067,
+    "timestampMs": 257690,
+    "confidence": null
+  },
+  {
+    "text": " sailors",
+    "startMs": 258067,
+    "endMs": 258518,
+    "timestampMs": 258292,
+    "confidence": null
+  },
+  {
+    "text": " draped",
+    "startMs": 258518,
+    "endMs": 258912,
+    "timestampMs": 258715,
+    "confidence": null
+  },
+  {
+    "text": " six",
+    "startMs": 258912,
+    "endMs": 259137,
+    "timestampMs": 259024,
+    "confidence": null
+  },
+  {
+    "text": " weighted",
+    "startMs": 259137,
+    "endMs": 259644,
+    "timestampMs": 259390,
+    "confidence": null
+  },
+  {
+    "text": " coffins",
+    "startMs": 259644,
+    "endMs": 260095,
+    "timestampMs": 259870,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 260095,
+    "endMs": 260263,
+    "timestampMs": 260179,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 260263,
+    "endMs": 260658,
+    "timestampMs": 260460,
+    "confidence": null
+  },
+  {
+    "text": " naval",
+    "startMs": 260658,
+    "endMs": 260996,
+    "timestampMs": 260827,
+    "confidence": null
+  },
+  {
+    "text": " colors",
+    "startMs": 260996,
+    "endMs": 261390,
+    "timestampMs": 261193,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 261390,
+    "endMs": 261615,
+    "timestampMs": 261502,
+    "confidence": null
+  },
+  {
+    "text": " filmed",
+    "startMs": 261615,
+    "endMs": 262339,
+    "timestampMs": 261977,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 262339,
+    "endMs": 262451,
+    "timestampMs": 262395,
+    "confidence": null
+  },
+  {
+    "text": " formal",
+    "startMs": 262451,
+    "endMs": 262846,
+    "timestampMs": 262648,
+    "confidence": null
+  },
+  {
+    "text": " military",
+    "startMs": 262846,
+    "endMs": 263352,
+    "timestampMs": 263099,
+    "confidence": null
+  },
+  {
+    "text": " burial",
+    "startMs": 263352,
+    "endMs": 263747,
+    "timestampMs": 263550,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 263747,
+    "endMs": 263916,
+    "timestampMs": 263832,
+    "confidence": null
+  },
+  {
+    "text": " sea,",
+    "startMs": 263916,
+    "endMs": 264141,
+    "timestampMs": 264028,
+    "confidence": null
+  },
+  {
+    "text": " complete",
+    "startMs": 264141,
+    "endMs": 264896,
+    "timestampMs": 264518,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 264896,
+    "endMs": 265178,
+    "timestampMs": 265037,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 265178,
+    "endMs": 265403,
+    "timestampMs": 265290,
+    "confidence": null
+  },
+  {
+    "text": " Soviet",
+    "startMs": 265403,
+    "endMs": 265797,
+    "timestampMs": 265600,
+    "confidence": null
+  },
+  {
+    "text": " national",
+    "startMs": 265797,
+    "endMs": 266304,
+    "timestampMs": 266050,
+    "confidence": null
+  },
+  {
+    "text": " anthem.",
+    "startMs": 266304,
+    "endMs": 266948,
+    "timestampMs": 266626,
+    "confidence": null
+  },
+  {
+    "text": " Eighteen",
+    "startMs": 266948,
+    "endMs": 267455,
+    "timestampMs": 267202,
+    "confidence": null
+  },
+  {
+    "text": " years",
+    "startMs": 267455,
+    "endMs": 267793,
+    "timestampMs": 267624,
+    "confidence": null
+  },
+  {
+    "text": " later,",
+    "startMs": 267793,
+    "endMs": 268381,
+    "timestampMs": 268087,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 268381,
+    "endMs": 268550,
+    "timestampMs": 268466,
+    "confidence": null
+  },
+  {
+    "text": " 1992,",
+    "startMs": 268550,
+    "endMs": 268831,
+    "timestampMs": 268690,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 268831,
+    "endMs": 269056,
+    "timestampMs": 268944,
+    "confidence": null
+  },
+  {
+    "text": " Director",
+    "startMs": 269056,
+    "endMs": 269813,
+    "timestampMs": 269434,
+    "confidence": null
+  },
+  {
+    "text": " Robert",
+    "startMs": 269813,
+    "endMs": 270207,
+    "timestampMs": 270010,
+    "confidence": null
+  },
+  {
+    "text": " Gates",
+    "startMs": 270207,
+    "endMs": 270545,
+    "timestampMs": 270376,
+    "confidence": null
+  },
+  {
+    "text": " handed",
+    "startMs": 270545,
+    "endMs": 270939,
+    "timestampMs": 270742,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 270939,
+    "endMs": 271531,
+    "timestampMs": 271235,
+    "confidence": null
+  },
+  {
+    "text": " film",
+    "startMs": 271531,
+    "endMs": 271813,
+    "timestampMs": 271672,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 271813,
+    "endMs": 271982,
+    "timestampMs": 271898,
+    "confidence": null
+  },
+  {
+    "text": " Russian",
+    "startMs": 271982,
+    "endMs": 272432,
+    "timestampMs": 272207,
+    "confidence": null
+  },
+  {
+    "text": " President",
+    "startMs": 272432,
+    "endMs": 272995,
+    "timestampMs": 272714,
+    "confidence": null
+  },
+  {
+    "text": " Boris",
+    "startMs": 272995,
+    "endMs": 273333,
+    "timestampMs": 273164,
+    "confidence": null
+  },
+  {
+    "text": " Yeltsin.",
+    "startMs": 273333,
+    "endMs": 273784,
+    "timestampMs": 273558,
+    "confidence": null
+  },
+  {
+    "text": " Project",
+    "startMs": 273784,
+    "endMs": 274429,
+    "timestampMs": 274106,
+    "confidence": null
+  },
+  {
+    "text": " Azorian's",
+    "startMs": 274429,
+    "endMs": 274936,
+    "timestampMs": 274682,
+    "confidence": null
+  },
+  {
+    "text": " cover",
+    "startMs": 274936,
+    "endMs": 275274,
+    "timestampMs": 275105,
+    "confidence": null
+  },
+  {
+    "text": " didn't",
+    "startMs": 275274,
+    "endMs": 275807,
+    "timestampMs": 275540,
+    "confidence": null
+  },
+  {
+    "text": " shatter",
+    "startMs": 275807,
+    "endMs": 276258,
+    "timestampMs": 276032,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 276258,
+    "endMs": 276427,
+    "timestampMs": 276342,
+    "confidence": null
+  },
+  {
+    "text": " sea—it",
+    "startMs": 276427,
+    "endMs": 277015,
+    "timestampMs": 276721,
+    "confidence": null
+  },
+  {
+    "text": " unraveled",
+    "startMs": 277015,
+    "endMs": 277578,
+    "timestampMs": 277296,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 277578,
+    "endMs": 277747,
+    "timestampMs": 277662,
+    "confidence": null
+  },
+  {
+    "text": " Los",
+    "startMs": 277747,
+    "endMs": 277972,
+    "timestampMs": 277860,
+    "confidence": null
+  },
+  {
+    "text": " Angeles.",
+    "startMs": 277972,
+    "endMs": 278422,
+    "timestampMs": 278197,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 278502,
+    "endMs": 278611,
+    "timestampMs": 278556,
+    "confidence": null
+  },
+  {
+    "text": " 1974",
+    "startMs": 278611,
+    "endMs": 278883,
+    "timestampMs": 278747,
+    "confidence": null
+  },
+  {
+    "text": " burglary",
+    "startMs": 278883,
+    "endMs": 279372,
+    "timestampMs": 279128,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 279372,
+    "endMs": 279536,
+    "timestampMs": 279454,
+    "confidence": null
+  },
+  {
+    "text": " Howard",
+    "startMs": 279536,
+    "endMs": 279916,
+    "timestampMs": 279726,
+    "confidence": null
+  },
+  {
+    "text": " Hughes's",
+    "startMs": 279916,
+    "endMs": 280351,
+    "timestampMs": 280134,
+    "confidence": null
+  },
+  {
+    "text": " headquarters",
+    "startMs": 280351,
+    "endMs": 281058,
+    "timestampMs": 280704,
+    "confidence": null
+  },
+  {
+    "text": " leaked",
+    "startMs": 281058,
+    "endMs": 281439,
+    "timestampMs": 281248,
+    "confidence": null
+  },
+  {
+    "text": " internal",
+    "startMs": 281439,
+    "endMs": 282174,
+    "timestampMs": 281806,
+    "confidence": null
+  },
+  {
+    "text": " records,",
+    "startMs": 282174,
+    "endMs": 282609,
+    "timestampMs": 282392,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 282609,
+    "endMs": 282827,
+    "timestampMs": 282718,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 282827,
+    "endMs": 282990,
+    "timestampMs": 282908,
+    "confidence": null
+  },
+  {
+    "text": " early",
+    "startMs": 282990,
+    "endMs": 283316,
+    "timestampMs": 283153,
+    "confidence": null
+  },
+  {
+    "text": " 1975,",
+    "startMs": 283316,
+    "endMs": 283836,
+    "timestampMs": 283576,
+    "confidence": null
+  },
+  {
+    "text": " reporters",
+    "startMs": 283836,
+    "endMs": 284380,
+    "timestampMs": 284108,
+    "confidence": null
+  },
+  {
+    "text": " led",
+    "startMs": 284380,
+    "endMs": 284597,
+    "timestampMs": 284488,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 284597,
+    "endMs": 284760,
+    "timestampMs": 284678,
+    "confidence": null
+  },
+  {
+    "text": " Seymour",
+    "startMs": 284760,
+    "endMs": 285195,
+    "timestampMs": 284978,
+    "confidence": null
+  },
+  {
+    "text": " Hersh",
+    "startMs": 285195,
+    "endMs": 285786,
+    "timestampMs": 285490,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 285786,
+    "endMs": 285949,
+    "timestampMs": 285868,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 285949,
+    "endMs": 286167,
+    "timestampMs": 286058,
+    "confidence": null
+  },
+  {
+    "text": " New",
+    "startMs": 286167,
+    "endMs": 286384,
+    "timestampMs": 286276,
+    "confidence": null
+  },
+  {
+    "text": " York",
+    "startMs": 286384,
+    "endMs": 286656,
+    "timestampMs": 286520,
+    "confidence": null
+  },
+  {
+    "text": " Times",
+    "startMs": 286656,
+    "endMs": 286983,
+    "timestampMs": 286820,
+    "confidence": null
+  },
+  {
+    "text": " exposed",
+    "startMs": 286983,
+    "endMs": 287418,
+    "timestampMs": 287200,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 287418,
+    "endMs": 287635,
+    "timestampMs": 287526,
+    "confidence": null
+  },
+  {
+    "text": " salvage",
+    "startMs": 287635,
+    "endMs": 288070,
+    "timestampMs": 287852,
+    "confidence": null
+  },
+  {
+    "text": " mission",
+    "startMs": 288070,
+    "endMs": 288686,
+    "timestampMs": 288378,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 288686,
+    "endMs": 288903,
+    "timestampMs": 288794,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 288903,
+    "endMs": 289121,
+    "timestampMs": 289012,
+    "confidence": null
+  },
+  {
+    "text": " CIA's",
+    "startMs": 289121,
+    "endMs": 289393,
+    "timestampMs": 289257,
+    "confidence": null
+  },
+  {
+    "text": " efforts",
+    "startMs": 289393,
+    "endMs": 290057,
+    "timestampMs": 289725,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 290057,
+    "endMs": 290220,
+    "timestampMs": 290138,
+    "confidence": null
+  },
+  {
+    "text": " suppress",
+    "startMs": 290220,
+    "endMs": 290710,
+    "timestampMs": 290465,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 290710,
+    "endMs": 290927,
+    "timestampMs": 290818,
+    "confidence": null
+  },
+  {
+    "text": " story.",
+    "startMs": 290927,
+    "endMs": 291254,
+    "timestampMs": 291090,
+    "confidence": null
+  },
+  {
+    "text": " Journalist",
+    "startMs": 291254,
+    "endMs": 291852,
+    "timestampMs": 291553,
+    "confidence": null
+  },
+  {
+    "text": " Harriet",
+    "startMs": 291852,
+    "endMs": 292526,
+    "timestampMs": 292189,
+    "confidence": null
+  },
+  {
+    "text": " Ann",
+    "startMs": 292526,
+    "endMs": 292744,
+    "timestampMs": 292635,
+    "confidence": null
+  },
+  {
+    "text": " Phillippi",
+    "startMs": 292744,
+    "endMs": 293287,
+    "timestampMs": 293016,
+    "confidence": null
+  },
+  {
+    "text": " filed",
+    "startMs": 293287,
+    "endMs": 293614,
+    "timestampMs": 293450,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 293614,
+    "endMs": 293723,
+    "timestampMs": 293668,
+    "confidence": null
+  },
+  {
+    "text": " Freedom",
+    "startMs": 293723,
+    "endMs": 294158,
+    "timestampMs": 293940,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 294158,
+    "endMs": 294576,
+    "timestampMs": 294367,
+    "confidence": null
+  },
+  {
+    "text": " Information",
+    "startMs": 294576,
+    "endMs": 295228,
+    "timestampMs": 294902,
+    "confidence": null
+  },
+  {
+    "text": " Act",
+    "startMs": 295228,
+    "endMs": 295446,
+    "timestampMs": 295337,
+    "confidence": null
+  },
+  {
+    "text": " request",
+    "startMs": 295446,
+    "endMs": 295881,
+    "timestampMs": 295664,
+    "confidence": null
+  },
+  {
+    "text": " demanding",
+    "startMs": 295881,
+    "endMs": 296425,
+    "timestampMs": 296153,
+    "confidence": null
+  },
+  {
+    "text": " every",
+    "startMs": 296425,
+    "endMs": 296952,
+    "timestampMs": 296688,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 296952,
+    "endMs": 297170,
+    "timestampMs": 297061,
+    "confidence": null
+  },
+  {
+    "text": " document",
+    "startMs": 297170,
+    "endMs": 297659,
+    "timestampMs": 297414,
+    "confidence": null
+  },
+  {
+    "text": " linking",
+    "startMs": 297659,
+    "endMs": 298094,
+    "timestampMs": 297876,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 298094,
+    "endMs": 298312,
+    "timestampMs": 298203,
+    "confidence": null
+  },
+  {
+    "text": " agency",
+    "startMs": 298312,
+    "endMs": 298856,
+    "timestampMs": 298584,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 298856,
+    "endMs": 299019,
+    "timestampMs": 298938,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 299019,
+    "endMs": 299237,
+    "timestampMs": 299128,
+    "confidence": null
+  },
+  {
+    "text": " Glomar",
+    "startMs": 299237,
+    "endMs": 299618,
+    "timestampMs": 299428,
+    "confidence": null
+  },
+  {
+    "text": " Explorer",
+    "startMs": 299618,
+    "endMs": 300107,
+    "timestampMs": 299862,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 300107,
+    "endMs": 300324,
+    "timestampMs": 300216,
+    "confidence": null
+  },
+  {
+    "text": " media",
+    "startMs": 300324,
+    "endMs": 300651,
+    "timestampMs": 300488,
+    "confidence": null
+  },
+  {
+    "text": " briefings.",
+    "startMs": 300651,
+    "endMs": 301397,
+    "timestampMs": 301024,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 301397,
+    "endMs": 301615,
+    "timestampMs": 301506,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 301615,
+    "endMs": 301833,
+    "timestampMs": 301724,
+    "confidence": null
+  },
+  {
+    "text": " faced",
+    "startMs": 301833,
+    "endMs": 302409,
+    "timestampMs": 302121,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 302409,
+    "endMs": 302518,
+    "timestampMs": 302464,
+    "confidence": null
+  },
+  {
+    "text": " legal",
+    "startMs": 302518,
+    "endMs": 302844,
+    "timestampMs": 302681,
+    "confidence": null
+  },
+  {
+    "text": " trap:",
+    "startMs": 302844,
+    "endMs": 303116,
+    "timestampMs": 302980,
+    "confidence": null
+  },
+  {
+    "text": " admitting",
+    "startMs": 303116,
+    "endMs": 303660,
+    "timestampMs": 303388,
+    "confidence": null
+  },
+  {
+    "text": " records",
+    "startMs": 303660,
+    "endMs": 304344,
+    "timestampMs": 304002,
+    "confidence": null
+  },
+  {
+    "text": " existed",
+    "startMs": 304344,
+    "endMs": 304779,
+    "timestampMs": 304562,
+    "confidence": null
+  },
+  {
+    "text": " would",
+    "startMs": 304779,
+    "endMs": 305106,
+    "timestampMs": 304942,
+    "confidence": null
+  },
+  {
+    "text": " confirm",
+    "startMs": 305106,
+    "endMs": 305739,
+    "timestampMs": 305422,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 305739,
+    "endMs": 305957,
+    "timestampMs": 305848,
+    "confidence": null
+  },
+  {
+    "text": " operation,",
+    "startMs": 305957,
+    "endMs": 306501,
+    "timestampMs": 306229,
+    "confidence": null
+  },
+  {
+    "text": " while",
+    "startMs": 306501,
+    "endMs": 307077,
+    "timestampMs": 306789,
+    "confidence": null
+  },
+  {
+    "text": " denying",
+    "startMs": 307077,
+    "endMs": 307512,
+    "timestampMs": 307294,
+    "confidence": null
+  },
+  {
+    "text": " them",
+    "startMs": 307512,
+    "endMs": 307783,
+    "timestampMs": 307648,
+    "confidence": null
+  },
+  {
+    "text": " would",
+    "startMs": 307783,
+    "endMs": 308280,
+    "timestampMs": 308032,
+    "confidence": null
+  },
+  {
+    "text": " lie",
+    "startMs": 308280,
+    "endMs": 308497,
+    "timestampMs": 308388,
+    "confidence": null
+  },
+  {
+    "text": " or",
+    "startMs": 308497,
+    "endMs": 308660,
+    "timestampMs": 308578,
+    "confidence": null
+  },
+  {
+    "text": " expose",
+    "startMs": 308660,
+    "endMs": 309041,
+    "timestampMs": 308850,
+    "confidence": null
+  },
+  {
+    "text": " intelligence",
+    "startMs": 309041,
+    "endMs": 309748,
+    "timestampMs": 309394,
+    "confidence": null
+  },
+  {
+    "text": " blind",
+    "startMs": 309748,
+    "endMs": 310074,
+    "timestampMs": 309911,
+    "confidence": null
+  },
+  {
+    "text": " spots.",
+    "startMs": 310074,
+    "endMs": 310400,
+    "timestampMs": 310237,
+    "confidence": null
+  },
+  {
+    "text": " So",
+    "startMs": 310480,
+    "endMs": 310654,
+    "timestampMs": 310567,
+    "confidence": null
+  },
+  {
+    "text": " government",
+    "startMs": 310654,
+    "endMs": 311291,
+    "timestampMs": 310972,
+    "confidence": null
+  },
+  {
+    "text": " lawyers",
+    "startMs": 311291,
+    "endMs": 311754,
+    "timestampMs": 311522,
+    "confidence": null
+  },
+  {
+    "text": " engineered",
+    "startMs": 311754,
+    "endMs": 312391,
+    "timestampMs": 312072,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 312391,
+    "endMs": 312507,
+    "timestampMs": 312449,
+    "confidence": null
+  },
+  {
+    "text": " paradox—the",
+    "startMs": 312507,
+    "endMs": 313391,
+    "timestampMs": 312949,
+    "confidence": null
+  },
+  {
+    "text": " agency",
+    "startMs": 313391,
+    "endMs": 313797,
+    "timestampMs": 313594,
+    "confidence": null
+  },
+  {
+    "text": " could",
+    "startMs": 313797,
+    "endMs": 314144,
+    "timestampMs": 313970,
+    "confidence": null
+  },
+  {
+    "text": " neither",
+    "startMs": 314144,
+    "endMs": 314607,
+    "timestampMs": 314376,
+    "confidence": null
+  },
+  {
+    "text": " confirm",
+    "startMs": 314607,
+    "endMs": 315070,
+    "timestampMs": 314838,
+    "confidence": null
+  },
+  {
+    "text": " nor",
+    "startMs": 315070,
+    "endMs": 315302,
+    "timestampMs": 315186,
+    "confidence": null
+  },
+  {
+    "text": " deny",
+    "startMs": 315302,
+    "endMs": 315798,
+    "timestampMs": 315550,
+    "confidence": null
+  },
+  {
+    "text": " whether",
+    "startMs": 315798,
+    "endMs": 316262,
+    "timestampMs": 316030,
+    "confidence": null
+  },
+  {
+    "text": " responsive",
+    "startMs": 316262,
+    "endMs": 316898,
+    "timestampMs": 316580,
+    "confidence": null
+  },
+  {
+    "text": " records",
+    "startMs": 316898,
+    "endMs": 317612,
+    "timestampMs": 317255,
+    "confidence": null
+  },
+  {
+    "text": " existed.",
+    "startMs": 317612,
+    "endMs": 318075,
+    "timestampMs": 317844,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 318075,
+    "endMs": 318248,
+    "timestampMs": 318162,
+    "confidence": null
+  },
+  {
+    "text": " November",
+    "startMs": 318248,
+    "endMs": 318769,
+    "timestampMs": 318508,
+    "confidence": null
+  },
+  {
+    "text": " 1976,",
+    "startMs": 318769,
+    "endMs": 319059,
+    "timestampMs": 318914,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 319059,
+    "endMs": 319175,
+    "timestampMs": 319117,
+    "confidence": null
+  },
+  {
+    "text": " federal",
+    "startMs": 319175,
+    "endMs": 319886,
+    "timestampMs": 319530,
+    "confidence": null
+  },
+  {
+    "text": " appeals",
+    "startMs": 319886,
+    "endMs": 320349,
+    "timestampMs": 320118,
+    "confidence": null
+  },
+  {
+    "text": " court",
+    "startMs": 320349,
+    "endMs": 320696,
+    "timestampMs": 320522,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 320696,
+    "endMs": 320870,
+    "timestampMs": 320783,
+    "confidence": null
+  },
+  {
+    "text": " Phillippi",
+    "startMs": 320870,
+    "endMs": 321449,
+    "timestampMs": 321160,
+    "confidence": null
+  },
+  {
+    "text": " versus",
+    "startMs": 321449,
+    "endMs": 321854,
+    "timestampMs": 321652,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 321854,
+    "endMs": 322086,
+    "timestampMs": 321970,
+    "confidence": null
+  },
+  {
+    "text": " upheld",
+    "startMs": 322086,
+    "endMs": 322830,
+    "timestampMs": 322458,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 322830,
+    "endMs": 323120,
+    "timestampMs": 322975,
+    "confidence": null
+  },
+  {
+    "text": " principle",
+    "startMs": 323120,
+    "endMs": 323699,
+    "timestampMs": 323410,
+    "confidence": null
+  },
+  {
+    "text": " when",
+    "startMs": 323699,
+    "endMs": 324300,
+    "timestampMs": 324000,
+    "confidence": null
+  },
+  {
+    "text": " acknowledging",
+    "startMs": 324300,
+    "endMs": 325110,
+    "timestampMs": 324705,
+    "confidence": null
+  },
+  {
+    "text": " records",
+    "startMs": 325110,
+    "endMs": 325752,
+    "timestampMs": 325431,
+    "confidence": null
+  },
+  {
+    "text": " itself",
+    "startMs": 325752,
+    "endMs": 326157,
+    "timestampMs": 325954,
+    "confidence": null
+  },
+  {
+    "text": " threatens",
+    "startMs": 326157,
+    "endMs": 326736,
+    "timestampMs": 326446,
+    "confidence": null
+  },
+  {
+    "text": " national",
+    "startMs": 326736,
+    "endMs": 327507,
+    "timestampMs": 327122,
+    "confidence": null
+  },
+  {
+    "text": " security,",
+    "startMs": 327507,
+    "endMs": 328028,
+    "timestampMs": 327768,
+    "confidence": null
+  },
+  {
+    "text": " permanently",
+    "startMs": 328028,
+    "endMs": 328723,
+    "timestampMs": 328376,
+    "confidence": null
+  },
+  {
+    "text": " enshrining",
+    "startMs": 328723,
+    "endMs": 329360,
+    "timestampMs": 329042,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 329360,
+    "endMs": 329591,
+    "timestampMs": 329476,
+    "confidence": null
+  },
+  {
+    "text": " Glomar",
+    "startMs": 329591,
+    "endMs": 329997,
+    "timestampMs": 329794,
+    "confidence": null
+  },
+  {
+    "text": " response",
+    "startMs": 329997,
+    "endMs": 330762,
+    "timestampMs": 330380,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 330762,
+    "endMs": 330935,
+    "timestampMs": 330848,
+    "confidence": null
+  },
+  {
+    "text": " U.S.",
+    "startMs": 330935,
+    "endMs": 331109,
+    "timestampMs": 331022,
+    "confidence": null
+  },
+  {
+    "text": " law.",
+    "startMs": 331109,
+    "endMs": 331341,
+    "timestampMs": 331225,
+    "confidence": null
+  },
+  {
+    "text": " Not",
+    "startMs": 331341,
+    "endMs": 331572,
+    "timestampMs": 331456,
+    "confidence": null
+  },
+  {
+    "text": " until",
+    "startMs": 331572,
+    "endMs": 332178,
+    "timestampMs": 331875,
+    "confidence": null
+  },
+  {
+    "text": " 2010",
+    "startMs": 332178,
+    "endMs": 332468,
+    "timestampMs": 332323,
+    "confidence": null
+  },
+  {
+    "text": " did",
+    "startMs": 332468,
+    "endMs": 332699,
+    "timestampMs": 332584,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 332699,
+    "endMs": 332815,
+    "timestampMs": 332757,
+    "confidence": null
+  },
+  {
+    "text": " FOIA",
+    "startMs": 332815,
+    "endMs": 333105,
+    "timestampMs": 332960,
+    "confidence": null
+  },
+  {
+    "text": " lawsuit",
+    "startMs": 333105,
+    "endMs": 333568,
+    "timestampMs": 333336,
+    "confidence": null
+  },
+  {
+    "text": " pry",
+    "startMs": 333568,
+    "endMs": 333799,
+    "timestampMs": 333684,
+    "confidence": null
+  },
+  {
+    "text": " loose",
+    "startMs": 333799,
+    "endMs": 334147,
+    "timestampMs": 333973,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 334147,
+    "endMs": 334263,
+    "timestampMs": 334205,
+    "confidence": null
+  },
+  {
+    "text": " 50-page",
+    "startMs": 334263,
+    "endMs": 334668,
+    "timestampMs": 334466,
+    "confidence": null
+  },
+  {
+    "text": " redacted",
+    "startMs": 334668,
+    "endMs": 335189,
+    "timestampMs": 334928,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 335189,
+    "endMs": 335420,
+    "timestampMs": 335304,
+    "confidence": null
+  },
+  {
+    "text": " history",
+    "startMs": 335420,
+    "endMs": 336172,
+    "timestampMs": 335796,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 336172,
+    "endMs": 336346,
+    "timestampMs": 336259,
+    "confidence": null
+  },
+  {
+    "text": " Project",
+    "startMs": 336346,
+    "endMs": 336809,
+    "timestampMs": 336578,
+    "confidence": null
+  },
+  {
+    "text": " Azorian—still",
+    "startMs": 336809,
+    "endMs": 337812,
+    "timestampMs": 337310,
+    "confidence": null
+  },
+  {
+    "text": " blacking",
+    "startMs": 337812,
+    "endMs": 338333,
+    "timestampMs": 338072,
+    "confidence": null
+  },
+  {
+    "text": " out",
+    "startMs": 338333,
+    "endMs": 338564,
+    "timestampMs": 338448,
+    "confidence": null
+  },
+  {
+    "text": " pages",
+    "startMs": 338564,
+    "endMs": 339152,
+    "timestampMs": 338858,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 339152,
+    "endMs": 339326,
+    "timestampMs": 339239,
+    "confidence": null
+  },
+  {
+    "text": " what",
+    "startMs": 339326,
+    "endMs": 339615,
+    "timestampMs": 339470,
+    "confidence": null
+  },
+  {
+    "text": " those",
+    "startMs": 339615,
+    "endMs": 339962,
+    "timestampMs": 339788,
+    "confidence": null
+  },
+  {
+    "text": " 38",
+    "startMs": 339962,
+    "endMs": 340136,
+    "timestampMs": 340049,
+    "confidence": null
+  },
+  {
+    "text": " feet",
+    "startMs": 340136,
+    "endMs": 340426,
+    "timestampMs": 340281,
+    "confidence": null
+  },
+  {
+    "text": " held.",
+    "startMs": 340426,
+    "endMs": 340907,
+    "timestampMs": 340666,
+    "confidence": null
+  },
+  {
+    "text": " Somewhere",
+    "startMs": 340907,
+    "endMs": 341486,
+    "timestampMs": 341196,
+    "confidence": null
+  },
+  {
+    "text": " under",
+    "startMs": 341486,
+    "endMs": 341834,
+    "timestampMs": 341660,
+    "confidence": null
+  },
+  {
+    "text": " three",
+    "startMs": 341834,
+    "endMs": 342181,
+    "timestampMs": 342008,
+    "confidence": null
+  },
+  {
+    "text": " miles",
+    "startMs": 342181,
+    "endMs": 342528,
+    "timestampMs": 342354,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 342528,
+    "endMs": 342702,
+    "timestampMs": 342615,
+    "confidence": null
+  },
+  {
+    "text": " Pacific",
+    "startMs": 342702,
+    "endMs": 343415,
+    "timestampMs": 343058,
+    "confidence": null
+  },
+  {
+    "text": " water,",
+    "startMs": 343415,
+    "endMs": 343762,
+    "timestampMs": 343588,
+    "confidence": null
+  },
+  {
+    "text": " K-129",
+    "startMs": 343762,
+    "endMs": 344052,
+    "timestampMs": 343907,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 344052,
+    "endMs": 344616,
+    "timestampMs": 344334,
+    "confidence": null
+  },
+  {
+    "text": " sleeps",
+    "startMs": 344616,
+    "endMs": 345021,
+    "timestampMs": 344818,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 345021,
+    "endMs": 345195,
+    "timestampMs": 345108,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 345195,
+    "endMs": 345427,
+    "timestampMs": 345311,
+    "confidence": null
+  },
+  {
+    "text": " dark.",
+    "startMs": 345427,
+    "endMs": 345716,
+    "timestampMs": 345572,
+    "confidence": null
+  },
+  {
+    "text": " And",
+    "startMs": 345796,
+    "endMs": 345985,
+    "timestampMs": 345890,
+    "confidence": null
+  },
+  {
+    "text": " every",
+    "startMs": 345985,
+    "endMs": 346268,
+    "timestampMs": 346126,
+    "confidence": null
+  },
+  {
+    "text": " time",
+    "startMs": 346268,
+    "endMs": 346504,
+    "timestampMs": 346386,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 346504,
+    "endMs": 346598,
+    "timestampMs": 346551,
+    "confidence": null
+  },
+  {
+    "text": " government",
+    "startMs": 346598,
+    "endMs": 347117,
+    "timestampMs": 346858,
+    "confidence": null
+  },
+  {
+    "text": " tells",
+    "startMs": 347117,
+    "endMs": 347399,
+    "timestampMs": 347258,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 347399,
+    "endMs": 347588,
+    "timestampMs": 347494,
+    "confidence": null
+  },
+  {
+    "text": " world",
+    "startMs": 347588,
+    "endMs": 347871,
+    "timestampMs": 347730,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 347871,
+    "endMs": 348332,
+    "timestampMs": 348102,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 348332,
+    "endMs": 348521,
+    "timestampMs": 348426,
+    "confidence": null
+  },
+  {
+    "text": " neither",
+    "startMs": 348521,
+    "endMs": 348898,
+    "timestampMs": 348710,
+    "confidence": null
+  },
+  {
+    "text": " confirm",
+    "startMs": 348898,
+    "endMs": 349276,
+    "timestampMs": 349087,
+    "confidence": null
+  },
+  {
+    "text": " nor",
+    "startMs": 349276,
+    "endMs": 349464,
+    "timestampMs": 349370,
+    "confidence": null
+  },
+  {
+    "text": " deny,",
+    "startMs": 349464,
+    "endMs": 349700,
+    "timestampMs": 349582,
+    "confidence": null
+  },
+  {
+    "text": " you're",
+    "startMs": 349700,
+    "endMs": 350232,
+    "timestampMs": 349966,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 350232,
+    "endMs": 350515,
+    "timestampMs": 350374,
+    "confidence": null
+  },
+  {
+    "text": " hearing",
+    "startMs": 350515,
+    "endMs": 350892,
+    "timestampMs": 350704,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 350892,
+    "endMs": 351081,
+    "timestampMs": 350986,
+    "confidence": null
+  },
+  {
+    "text": " echo",
+    "startMs": 351081,
+    "endMs": 351317,
+    "timestampMs": 351199,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 351317,
+    "endMs": 351458,
+    "timestampMs": 351388,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 351458,
+    "endMs": 351647,
+    "timestampMs": 351552,
+    "confidence": null
+  },
+  {
+    "text": " ship",
+    "startMs": 351647,
+    "endMs": 351882,
+    "timestampMs": 351764,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 351882,
+    "endMs": 352335,
+    "timestampMs": 352108,
+    "confidence": null
+  },
+  {
+    "text": " tried",
+    "startMs": 352335,
+    "endMs": 352618,
+    "timestampMs": 352476,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 352618,
+    "endMs": 352760,
+    "timestampMs": 352689,
+    "confidence": null
+  },
+  {
+    "text": " steal",
+    "startMs": 352760,
+    "endMs": 353043,
+    "timestampMs": 352902,
+    "confidence": null
+  },
+  {
+    "text": " it.",
+    "startMs": 353043,
+    "endMs": 353184,
+    "timestampMs": 353114,
+    "confidence": null
+  }
+]

@@ -11,6 +11,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { getFontPairing } from "../design/fonts";
+import { AzorianSceneOverlay } from "../azorian/AzorianSceneOverlay";
 import type { ArtDirection, SceneLayerAsset, SceneSpec } from "../types/video";
 import { ThreeArtifactScene } from "./ThreeArtifactScene";
 
@@ -44,7 +45,10 @@ const LayerImage: React.FC<{
       <div
         style={{
           position: "absolute",
-          inset: 0,
+          top: 40,
+          left: 120,
+          right: 120,
+          bottom: 240,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -52,24 +56,29 @@ const LayerImage: React.FC<{
           transform: `translate3d(${translateX}px, ${translateY}px, 0) scale(${scale})`,
         }}
       >
-        <AnimatedImage src={src} width={width} height={height} fit="cover" />
+        <AnimatedImage
+          src={src}
+          width={Math.round(width * 0.65)}
+          height={Math.round((height - 280) * 0.92)}
+          fit={asset.fitMode ?? "contain"}
+        />
       </div>
     );
   }
 
   return (
-    <Img
-      src={src}
-      style={{
-        position: "absolute",
-        inset: 0,
-        width: "100%",
-        height: "100%",
-        objectFit: "cover",
-        opacity: asset.opacity ?? 1,
-        transform: `translate3d(${translateX}px, ${translateY}px, 0) scale(${scale})`,
-      }}
-    />
+      <Img
+        src={src}
+        style={{
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          objectFit: asset.fitMode ?? "cover",
+          opacity: asset.opacity ?? 1,
+          transform: `translate3d(${translateX}px, ${translateY}px, 0) scale(${scale})`,
+        }}
+      />
   );
 };
 
@@ -161,8 +170,12 @@ export const LayeredScene: React.FC<LayeredSceneProps> = ({ scene, art, isShort 
                 style={{
                   width: "100%",
                   height: "100%",
-                  objectFit: "cover",
-                  transform: `translateX(${mediaDriftX}px) scale(${mediaScale})`,
+                  objectFit: scene.fitMode ?? "cover",
+                  objectPosition: scene.objectPosition ?? "center center",
+                  transform:
+                    scene.fitMode === "contain"
+                      ? `scale(${interpolate(progress, [0, 1], [0.96, 1.02])})`
+                      : `translateX(${mediaDriftX}px) scale(${mediaScale})`,
                 }}
               />
             )}
@@ -184,7 +197,7 @@ export const LayeredScene: React.FC<LayeredSceneProps> = ({ scene, art, isShort 
             flexDirection: "column",
             alignItems: "center",
             justifyContent: "center",
-            padding: isShort ? "240px 84px 540px 84px" : "120px 140px",
+            padding: isShort ? "240px 84px 540px 84px" : "92px 140px 330px 140px",
           }}
         >
           <div
@@ -239,6 +252,8 @@ export const LayeredScene: React.FC<LayeredSceneProps> = ({ scene, art, isShort 
         </AbsoluteFill>
       ) : null}
 
+      {scene.overlayVariant ? <AzorianSceneOverlay variant={scene.overlayVariant} art={art} /> : null}
+
       {/* Layer 2: Scrim & Editorial Vignette */}
       <AbsoluteFill
         style={{
@@ -259,67 +274,71 @@ export const LayeredScene: React.FC<LayeredSceneProps> = ({ scene, art, isShort 
       />
 
       {/* Layer 4: Safe-zone-aware Editorial Typography Overlay */}
-      <div
-        style={{
-          position: "absolute",
-          left: isShort ? 84 : 112,
-          right: isShort ? 84 : 112,
-          top: isShort ? 248 : undefined,
-          bottom: isShort ? undefined : 178,
-          pointerEvents: "none",
-          transform: `translateY(${(1 - textSpring) * 18}px)`,
-          opacity: textSpring,
-        }}
-      >
-        {scene.kicker ? (
-          <div
-            style={{
-              display: "inline-block",
-              padding: "6px 14px",
-              marginBottom: 14,
-              backgroundColor: art.surface,
-              border: `1px solid ${art.hairline}`,
-              borderLeft: `3px solid ${art.accent}`,
-              fontFamily: fonts.mono,
-              fontSize: isShort ? 20 : 16,
-              letterSpacing: "0.22em",
-              color: art.accent,
-            }}
-          >
-            {scene.kicker}
-          </div>
-        ) : null}
-
+      {scene.headline || scene.kicker || scene.subline ? (
         <div
           style={{
-            fontFamily: fonts.display,
-            fontSize: isShort ? 64 : 68,
-            lineHeight: 1.06,
-            fontWeight: 700,
-            color: art.ink,
-            textShadow: "0 4px 24px rgba(0,0,0,0.65)",
-            maxWidth: isShort ? 910 : 1240,
+            position: "absolute",
+            left: isShort ? 84 : 112,
+            right: isShort ? 84 : 112,
+            top: isShort ? 248 : undefined,
+            bottom: isShort ? undefined : 178,
+            pointerEvents: "none",
+            transform: `translateY(${(1 - textSpring) * 18}px)`,
+            opacity: textSpring,
           }}
         >
-          {scene.headline}
-        </div>
+          {scene.kicker ? (
+            <div
+              style={{
+                display: "inline-block",
+                padding: "6px 14px",
+                marginBottom: 14,
+                backgroundColor: art.surface,
+                border: `1px solid ${art.hairline}`,
+                borderLeft: `3px solid ${art.accent}`,
+                fontFamily: fonts.mono,
+                fontSize: isShort ? 20 : 16,
+                letterSpacing: "0.22em",
+                color: art.accent,
+              }}
+            >
+              {scene.kicker}
+            </div>
+          ) : null}
 
-        {scene.subline ? (
-          <div
-            style={{
-              marginTop: 14,
-              fontFamily: fonts.body,
-              fontSize: isShort ? 28 : 26,
-              lineHeight: 1.32,
-              color: art.mutedInk,
-              maxWidth: isShort ? 880 : 1080,
-              textShadow: "0 2px 12px rgba(0,0,0,0.6)",
-            }}
-          >
-            {scene.subline}
-          </div>
-        ) : null}
-      </div>
+          {scene.headline ? (
+            <div
+              style={{
+                fontFamily: fonts.display,
+                fontSize: isShort ? 64 : 68,
+                lineHeight: 1.06,
+                fontWeight: 700,
+                color: art.ink,
+                textShadow: "0 4px 24px rgba(0,0,0,0.65)",
+                maxWidth: isShort ? 910 : 1240,
+              }}
+            >
+              {scene.headline}
+            </div>
+          ) : null}
+
+          {scene.subline ? (
+            <div
+              style={{
+                marginTop: 14,
+                fontFamily: fonts.body,
+                fontSize: isShort ? 28 : 26,
+                lineHeight: 1.32,
+                color: art.mutedInk,
+                maxWidth: isShort ? 880 : 1080,
+                textShadow: "0 2px 12px rgba(0,0,0,0.6)",
+              }}
+            >
+              {scene.subline}
+            </div>
+          ) : null}
+        </div>
+      ) : null}
 
       {/* Micro Source Citation Badge */}
       {scene.sourceLabel ? (
