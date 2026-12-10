@@ -22,26 +22,30 @@ export const ThreeArtifactScene: React.FC<ThreeArtifactSceneProps> = ({ mode, ar
   const rotY = frame * 0.014;
   const rotX = Math.sin(progress * Math.PI) * 0.18;
 
+  const cameraZ = width < height ? 7.6 : 5.4;
+
   return (
     <ThreeCanvas
       width={width}
       height={height}
-      camera={{ position: [0, 0.2, 5.2], fov: 40 }}
+      camera={{ position: [0, 0.15, cameraZ], fov: 40 }}
       style={{ position: "absolute", inset: 0 }}
     >
-      <ambientLight intensity={0.45} />
-      <directionalLight position={[4, 6, 5]} intensity={1.3} color={art.ink} />
-      <pointLight position={[-4, -2, 3]} intensity={1.1} color={art.accent} />
+      <ambientLight intensity={0.55} />
+      <directionalLight position={[4, 6, 5]} intensity={1.4} color={art.ink} />
+      <pointLight position={[-4, -2, 3]} intensity={1.2} color={art.accent} />
 
       {mode === "orbitalGlobe" ? (
         <group rotation={[rotX + 0.25, rotY, 0]}>
           <mesh>
             <icosahedronGeometry args={[1.45, 2]} />
             <meshStandardMaterial
-              color={art.surface}
+              color={art.mutedInk}
               wireframe
+              transparent
+              opacity={0.42}
               roughness={0.35}
-              metalness={0.6}
+              metalness={0.5}
             />
           </mesh>
           <mesh rotation={[Math.PI / 2.2, 0.2, 0]}>

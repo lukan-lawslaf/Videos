@@ -52,30 +52,31 @@ export const VenomOpeningSignature: React.FC<SignatureProps> = ({ art, isShort }
         pointerEvents: "none",
         display: "flex",
         flexDirection: "column",
-        alignItems: "center",
-        justifyContent: isShort ? "flex-start" : "flex-end",
-        paddingTop: isShort ? 175 : 0,
-        paddingBottom: isShort ? 0 : 72,
+        alignItems: isShort ? "center" : "flex-end",
+        justifyContent: "flex-start",
+        paddingTop: isShort ? 148 : 34,
+        paddingRight: isShort ? 0 : 96,
         opacity,
+        zIndex: 45,
       }}
     >
       <div
         style={{
           display: "flex",
           alignItems: "center",
-          gap: 14,
-          padding: "10px 20px",
+          gap: 12,
+          padding: isShort ? "8px 18px" : "9px 18px",
           backgroundColor: art.surface,
           border: `1px solid ${art.hairline}`,
           boxShadow: "0 18px 40px rgba(0,0,0,0.45)",
-          transform: `translateY(${(1 - enter) * 14}px)`,
+          transform: `translateY(${(1 - enter) * 10}px)`,
         }}
       >
-        <VenomMonogram color={art.ink} accent={art.accent} size={isShort ? 30 : 34} />
+        <VenomMonogram color={art.ink} accent={art.accent} size={isShort ? 26 : 30} />
         <div
           style={{
             fontFamily: fonts.mono,
-            fontSize: isShort ? 20 : 22,
+            fontSize: isShort ? 18 : 20,
             letterSpacing: "0.32em",
             fontWeight: 600,
             color: art.ink,
@@ -86,7 +87,7 @@ export const VenomOpeningSignature: React.FC<SignatureProps> = ({ art, isShort }
       </div>
       <div
         style={{
-          marginTop: 8,
+          marginTop: 6,
           height: 2,
           width: lineWidth,
           backgroundColor: art.accent,
