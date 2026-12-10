@@ -1,0 +1,112 @@
+export type ThemePresetId =
+  | "archivalNoir"
+  | "editorialPaper"
+  | "tactileTelemetry"
+  | "geopoliticalAtlas"
+  | "deepCosmos";
+
+export type FontMood = "editorial" | "technical" | "archival";
+
+export interface ArtDirection {
+  preset: ThemePresetId;
+  ground: string;
+  surface: string;
+  ink: string;
+  mutedInk: string;
+  accent: string;
+  alert: string;
+  hairline: string;
+  fontMood: FontMood;
+  grainOpacity: number;
+  vignetteStrength: number;
+}
+
+export type SceneKind =
+  | "archivalPlate"
+  | "nanoLayers"
+  | "threeStage"
+  | "kineticData"
+  | "videoClip";
+
+export type ThreeMode = "artifactMonolith" | "orbitalGlobe" | "depthPlanes";
+
+export interface SceneLayerAsset {
+  /** Path relative to public/ (passed to staticFile) or absolute URL */
+  src: string;
+  isAnimatedGif?: boolean;
+  /** Depth parallax multiplier (-1 to 1) */
+  depth?: number;
+  opacity?: number;
+}
+
+export interface SceneSpec {
+  id: string;
+  kind: SceneKind;
+  durationInSec: number;
+  /** Optional chapter label shown on 16:9 progress rail */
+  chapterTitle?: string;
+  /** Small uppercase documentary tag (e.g. "ARCHIVE // 1913") */
+  kicker?: string;
+  headline: string;
+  subline?: string;
+  /** Highlight metric / number for kineticData or archival callouts */
+  statValue?: string;
+  statLabel?: string;
+  /** Primary visual media under public/ */
+  mediaSrc?: string;
+  mediaIsGif?: boolean;
+  /** Multi-layer PNG/SVG cutout stack for nanoLayers scenes */
+  layers?: SceneLayerAsset[];
+  /** 3D stage configuration for threeStage scenes */
+  threeMode?: ThreeMode;
+  /** Embedded MP4 clip (e.g. HyperFrames render) under public/ */
+  videoSrc?: string;
+  /** Optional transition into the next scene */
+  transitionType?: "fade" | "wipe" | "slide" | "cut";
+  transitionFrames?: number;
+  /** Optional SFX file relative to public/ triggered at scene start */
+  sfxSrc?: string;
+  sfxVolume?: number;
+  /** Citation / source credit corner micro-badge */
+  sourceLabel?: string;
+}
+
+export interface CaptionEntry {
+  text: string;
+  startMs: number;
+  endMs: number;
+  timestampMs: number | null;
+  confidence: number | null;
+}
+
+export interface AudioMixSpec {
+  narrationSrc?: string;
+  narrationVolume?: number;
+  musicSrc?: string;
+  /** Base music gain before ducking (typically 0.14 - 0.22) */
+  musicBaseVolume?: number;
+  /** Ducked music gain while narration plays (typically 0.05 - 0.09) */
+  musicDuckedVolume?: number;
+  /** Intro VENOM signature audio sting under public/ */
+  stingSfxSrc?: string;
+}
+
+export interface VenomBrandConfig {
+  /** Frame delay after hook starts before showing brief VENOM opening sting */
+  introOffsetSec?: number;
+  introDurationSec?: number;
+  closingDurationSec?: number;
+  /** Shorts loop bridge line or 16:9 next-episode teaser */
+  closingSubtitle?: string;
+}
+
+export type VenomVideoProps = {
+  slug: string;
+  topic: string;
+  artDirection: ArtDirection;
+  scenes: SceneSpec[];
+  captions: CaptionEntry[];
+  audio: AudioMixSpec;
+  brand?: VenomBrandConfig;
+  showCaptions?: boolean;
+};

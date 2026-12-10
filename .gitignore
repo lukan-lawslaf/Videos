@@ -1,9 +1,11 @@
 # Dependencies & build
 node_modules
 dist
+build
 
-# Ignore the output video from Git but not videos you import into src/.
+# Ignore the output video & scratch work folders from Git.
 out
+work
 
 # OS & editor files
 .DS_Store
@@ -15,6 +17,9 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+client_secret.json
+youtube_token.json
+*.token.json
 
 # Python / local caches
 .venv/
