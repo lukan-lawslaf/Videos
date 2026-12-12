@@ -1,0 +1,114 @@
+[
+  {
+    "text": "If",
+    "startMs": 0,
+    "endMs": 164,
+    "timestampMs": 82,
+    "confidence": null
+  },
+  {
+    "text": " this",
+    "startMs": 164,
+    "endMs": 437,
+    "timestampMs": 300,
+    "confidence": null
+  },
+  {
+    "text": " film",
+    "startMs": 437,
+    "endMs": 711,
+    "timestampMs": 574,
+    "confidence": null
+  },
+  {
+    "text": " hooked",
+    "startMs": 711,
+    "endMs": 1093,
+    "timestampMs": 902,
+    "confidence": null
+  },
+  {
+    "text": " you,",
+    "startMs": 1093,
+    "endMs": 1510,
+    "timestampMs": 1301,
+    "confidence": null
+  },
+  {
+    "text": " hit",
+    "startMs": 1510,
+    "endMs": 1728,
+    "timestampMs": 1619,
+    "confidence": null
+  },
+  {
+    "text": " like",
+    "startMs": 1728,
+    "endMs": 2002,
+    "timestampMs": 1865,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 2002,
+    "endMs": 2220,
+    "timestampMs": 2111,
+    "confidence": null
+  },
+  {
+    "text": " subscribe",
+    "startMs": 2220,
+    "endMs": 2767,
+    "timestampMs": 2493,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 2767,
+    "endMs": 2931,
+    "timestampMs": 2849,
+    "confidence": null
+  },
+  {
+    "text": " VENOM",
+    "startMs": 2931,
+    "endMs": 3512,
+    "timestampMs": 3221,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 3512,
+    "endMs": 3731,
+    "timestampMs": 3621,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 3731,
+    "endMs": 3949,
+    "timestampMs": 3840,
+    "confidence": null
+  },
+  {
+    "text": " next",
+    "startMs": 3949,
+    "endMs": 4223,
+    "timestampMs": 4086,
+    "confidence": null
+  },
+  {
+    "text": " declassified",
+    "startMs": 4223,
+    "endMs": 4933,
+    "timestampMs": 4578,
+    "confidence": null
+  },
+  {
+    "text": " story.",
+    "startMs": 4933,
+    "endMs": 5261,
+    "timestampMs": 5097,
+    "confidence": null
+  }
+]

@@ -3,9 +3,18 @@ node_modules
 dist
 build
 
-# Ignore the output video & scratch work folders from Git.
+# Ignore output video, scratch work, and heavy generated binary assets
 out
 work
+public/audio/**/*.wav
+public/audio/**/*.mp3
+public/audio/**/*.ogg
+public/media/**/*.mp4
+public/media/**/*.gif
+public/media/**/*.png
+public/media/**/*.jpg
+public/media/**/*.jpeg
+public/media/**/*.webp
 
 # OS & editor files
 .DS_Store

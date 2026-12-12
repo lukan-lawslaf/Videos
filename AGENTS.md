@@ -15,11 +15,12 @@ This workspace is a 6-layer AI harness and multi-agent Swarm production studio f
 - **Finance, Psychology & Geopolitics**
 
 Read progressively before acting:
-1. `context/task_definition.md` — specs, format rules, voice presets, and Gate 1–3 human approvals.
-2. `context/youtube_rules.md` — algorithm retention, audio loudness (`-14 LUFS`), safe zones, thumbnail CTR, and CC attribution rules.
+1. `context/task_definition.md` — specs, Hindi voice presets, `VIDEO #N` / `TEAM VENOM` bookends, and Gate 1–3 approvals (including Gate 2.5 Script Gate).
+2. `context/youtube_rules.md` — algorithm retention, non-spoiler hooks, `125–140 WPM` documentary pacing, `-14 LUFS`, safe zones, CTR thumbnails, and `<= 4900` char description rules.
 3. `context/evaluation_rubric.md` — strict 1–5 scoring rubric for Pass 1 (Script/Fact-Check) and Pass 2 (Render/Audio/Thumbnail QC).
-4. `context/ideal_example.md` — structural blueprint (with strict anti-copying rules).
+4. `context/ideal_example.md` — structural Hindi documentary blueprint (with strict anti-copying rules).
 5. `memory/memory.md` and `memory/history.json` — prior topics, asset attributions, scores, and learnings.
+6. `.agents/skills/venom-harness/references/` — creator benchmarks (`@dhruvrathee`, `@Shivanshu.Agrawal`, `@zackdfilms`, `PMZJdZGr9g4`, `E1CzOcQbbXE`, `bDs10QEB9-A`), Hindi storytelling playbook, thumbnail/visual craft guide, and Run #1 post-mortem.
 
 ---
 
@@ -39,9 +40,10 @@ Read progressively before acting:
    - **ALWAYS** generate TTS via `scripts/fish_tts.py`, which reads `Fish_Audio` from `.env` and enforces HTTP header `model: s2.1-pro-free` against `https://api.fish.audio/v1/tts`.
    - **NEVER** call `migrated-settings_fish-audio` MCP generation tools (`text_to_speech`, `studio_*`, `generate_*`, etc.). Use that MCP **strictly** for read-only voice discovery (`search_voices`, `get_voice`).
 3. **Human Approval Gates:**
-   - **Gate 1 (Topic Selection):** `@topic-scout` (or single-agent scout) proposes ranked options from `templates/topic_options.md` and waits for user selection or custom topic.
+   - **Gate 1 (Topic Selection):** `@topic-scout` proposes ranked options from `templates/topic_options.md` and waits for user selection or custom topic.
    - **Gate 2 (Format & Duration):** Confirm **16:9 Video** vs **9:16 Short** and exact **target duration** before locking the full script/production brief.
-   - **Gate 3 (Pre-Upload Publish Gate):** **NEVER** run `scripts/youtube_upload.py` without explicit user approval *after* presenting `@checker`'s verified QC report, extracted frame/thumbnail previews, and proposed YouTube metadata.
+   - **Gate 2.5 (Script & Hook Review):** After `@checker` Pass 1 approves, present the Hindi narration script, hook, and thumbnail/title pair to the user for quick approval (unless the user already opted into `"Auto-render"`) before spending 10+ minutes rendering.
+   - **Gate 3 (Pre-Upload Publish Gate):** **NEVER** run `scripts/youtube_upload.py` without explicit user approval *after* presenting `@checker`'s verified QC report, extracted frame/thumbnail previews, and proposed YouTube metadata (`description <= 4900` chars).
 4. **Copyright & Monetization Compliance:**
    - Reject `CC BY-NC` and unverified copyrighted assets for monetizable productions.
    - Prefer `Public Domain`, `CC0`, and `CC BY`; handle `CC BY-SA` explicitly with description attribution + ShareAlike notice.

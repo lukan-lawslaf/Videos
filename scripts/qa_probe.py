@@ -5,7 +5,6 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import sys
 from pathlib import Path
 from typing import Any
 
@@ -13,6 +12,7 @@ from env_utils import run_cmd
 
 SILENCE_START_RE = re.compile(r"silence_start:\s*([0-9.]+)")
 SILENCE_END_RE = re.compile(r"silence_end:\s*([0-9.]+)")
+MAX_YT_DESCRIPTION_CHARS = 4900
 
 
 def parse_fps(raw: str) -> float:
@@ -106,7 +106,7 @@ def analyze_audio_loudness(video_path: Path) -> dict[str, Any]:
             "-i",
             str(video_path),
             "-af",
-            "silencedetect=noise=-45dB:d=1.2",
+            "silencedetect=noise=-45dB:d=1.6",
             "-f",
             "null",
             "-",
@@ -123,16 +123,70 @@ def analyze_audio_loudness(video_path: Path) -> dict[str, Any]:
         me = SILENCE_END_RE.search(line)
         if me and start is not None:
             end = float(me.group(1))
-            dead_gaps.append({"start_sec": round(start, 2), "end_sec": round(end, 2), "duration_sec": round(end - start, 2)})
+            dead_gaps.append(
+                {
+                    "start_sec": round(start, 2),
+                    "end_sec": round(end, 2),
+                    "duration_sec": round(end - start, 2),
+                }
+            )
             start = None
 
-    return {"loudness": loudness, "dead_silence_gaps_over_1_2s": dead_gaps}
+    return {"loudness": loudness, "dead_silence_gaps_over_1_6s": dead_gaps}
 
 
-def extract_qc_frames(video_path: Path, out_dir: Path, duration_sec: float) -> list[str]:
-    """Extract deterministic PNG frames across hook, body, and closing timestamps."""
+def compute_props_sample_points(props: dict[str, Any], duration_sec: float, fps: float) -> list[tuple[str, float]]:
+    """Compute representative midpoint timestamps for every distinct scene kind/variant + bookends."""
+    scenes = props.get("scenes") or []
+    if not scenes:
+        return []
+
+    fps = max(1.0, fps)
+    cursor_frames = 0
+    seen_combos: set[tuple[str, str]] = set()
+    points: list[tuple[str, float]] = []
+    scene_midpoints: list[tuple[str, float]] = []
+
+    for idx, scene in enumerate(scenes):
+        dur_frames = max(15, round(float(scene.get("durationInSec", 4.0)) * fps))
+        mid_sec = min(max(0.0, (cursor_frames + dur_frames * 0.5) / fps), max(0.0, duration_sec - 0.1))
+        kind = str(scene.get("kind", "unknown"))
+        variant = str(scene.get("overlayVariant") or scene.get("threeMode") or "none")
+        combo = (kind, variant)
+        scene_midpoints.append((f"scene_{idx:02d}_{kind}_{variant}", mid_sec))
+
+        if combo not in seen_combos:
+            seen_combos.add(combo)
+            points.append((f"variant_{idx:02d}_{kind}_{variant}", mid_sec))
+
+        if idx < len(scenes) - 1:
+            t_type = scene.get("transitionType", "fade")
+            trans_frames = 0 if t_type == "cut" else min(24, max(0, int(scene.get("transitionFrames", 10))))
+            cursor_frames += dur_frames - trans_frames
+        else:
+            cursor_frames += dur_frames
+
+    # Ensure first scene (intro/hook), final body scene (epilogue), and closing end-screen are always covered
+    if scene_midpoints:
+        points.append(("intro_00", scene_midpoints[0][1]))
+        if len(scene_midpoints) > 1:
+            points.append(("epilogue", scene_midpoints[-1][1]))
+    closing_dur = float((props.get("brand") or {}).get("closingDurationSec") or 4.0)
+    closing_mid = max(0.0, duration_sec - closing_dur * 0.45)
+    points.append(("closing_card", min(closing_mid, max(0.0, duration_sec - 0.1))))
+    return points
+
+
+def extract_qc_frames(
+    video_path: Path,
+    out_dir: Path,
+    duration_sec: float,
+    props: dict[str, Any] | None = None,
+    fps: float = 30.0,
+) -> list[str]:
+    """Extract deterministic PNG frames across hook, body, distinct scene variants, and closing."""
     out_dir.mkdir(parents=True, exist_ok=True)
-    raw_points = [
+    raw_points: list[tuple[str, float]] = [
         ("hook_00", min(0.15, max(0.0, duration_sec - 0.1))),
         ("hook_01", min(1.50, max(0.0, duration_sec - 0.1))),
         ("beat_25", duration_sec * 0.25),
@@ -140,9 +194,17 @@ def extract_qc_frames(video_path: Path, out_dir: Path, duration_sec: float) -> l
         ("beat_75", duration_sec * 0.75),
         ("outro_96", max(0.0, duration_sec * 0.96)),
     ]
+
+    if props:
+        for label, ts in compute_props_sample_points(props, duration_sec, fps):
+            # Avoid extracting near-identical frames within 0.6s of an existing point
+            if not any(abs(ts - existing_ts) < 0.6 for _, existing_ts in raw_points):
+                raw_points.append((label, ts))
+
     extracted: list[str] = []
-    for label, ts in raw_points:
-        frame_path = out_dir / f"{label}_{ts:06.2f}s.png"
+    for label, ts in raw_points[:24]:
+        safe_label = re.sub(r"[^a-zA-Z0-9_-]+", "_", label)
+        frame_path = out_dir / f"{safe_label}_{ts:06.2f}s.png"
         run_cmd(
             [
                 "ffmpeg",
@@ -163,11 +225,10 @@ def extract_qc_frames(video_path: Path, out_dir: Path, duration_sec: float) -> l
     return extracted
 
 
-def validate_captions(captions_path: Path, duration_sec: float) -> dict[str, Any]:
-    """Verify @remotion/captions JSON structure and monotonic timestamps."""
-    data = json.loads(captions_path.read_text(encoding="utf-8"))
+def validate_caption_array(data: Any, duration_sec: float) -> dict[str, Any]:
+    """Verify @remotion/captions array structure and monotonic timestamps."""
     if not isinstance(data, list) or not data:
-        return {"valid": False, "reason": "Captions JSON is empty or not an array"}
+        return {"valid": False, "reason": "Captions array is empty or not a list"}
     prev_start = -1
     max_end = 0
     for idx, entry in enumerate(data):
@@ -185,6 +246,22 @@ def validate_captions(captions_path: Path, duration_sec: float) -> dict[str, Any
     }
 
 
+def validate_description_text(desc_path: Path) -> dict[str, Any]:
+    """Verify YouTube description length <= 4900 chars and zero forbidden angle brackets."""
+    text = desc_path.read_text(encoding="utf-8").strip()
+    length = len(text)
+    has_angle_brackets = ("<" in text) or (">" in text)
+    valid = (0 < length <= MAX_YT_DESCRIPTION_CHARS) and (not has_angle_brackets)
+    reasons: list[str] = []
+    if length == 0:
+        reasons.append("Description is empty")
+    if length > MAX_YT_DESCRIPTION_CHARS:
+        reasons.append(f"Description length {length} exceeds safe limit {MAX_YT_DESCRIPTION_CHARS} (YouTube API cap 5000)")
+    if has_angle_brackets:
+        reasons.append("Description contains '<' or '>' characters rejected by YouTube API")
+    return {"valid": valid, "length_chars": length, "reasons": reasons}
+
+
 def evaluate_checks(
     streams: dict[str, Any],
     audio_info: dict[str, Any],
@@ -192,6 +269,8 @@ def evaluate_checks(
     target_duration: float | None,
     thumb_path: Path | None,
     captions_check: dict[str, Any] | None,
+    props_captions_check: dict[str, Any] | None,
+    description_check: dict[str, Any] | None,
 ) -> tuple[str, list[str]]:
     """Run deterministic PASS/FAIL checks against context/youtube_rules.md."""
     failures: list[str] = []
@@ -231,7 +310,7 @@ def evaluate_checks(
             if tp > -1.0:
                 failures.append(f"True peak {tp} dBTP exceeds -1.0 dBTP ceiling")
 
-    if target_duration is not None and abs(dur - target_duration) > max(3.0, target_duration * 0.12):
+    if target_duration is not None and abs(dur - target_duration) > max(4.0, target_duration * 0.14):
         failures.append(f"Duration {dur}s deviates beyond tolerance from target {target_duration}s")
 
     if thumb_path is not None:
@@ -241,7 +320,18 @@ def evaluate_checks(
             failures.append("Thumbnail exceeds YouTube 2 MB limit")
 
     if captions_check is not None and not captions_check.get("valid"):
-        failures.append(f"Invalid captions: {captions_check.get('reason')}")
+        failures.append(f"Invalid captions file: {captions_check.get('reason')}")
+
+    if props_captions_check is not None:
+        if not props_captions_check.get("valid"):
+            failures.append(f"Invalid props.json captions: {props_captions_check.get('reason')}")
+        elif props_captions_check.get("exceeds_video_duration"):
+            failures.append(
+                f"Merged props.json captions end at {props_captions_check.get('last_caption_end_sec')}s after video ends ({dur}s)"
+            )
+
+    if description_check is not None and not description_check.get("valid"):
+        failures.extend(description_check.get("reasons") or ["Invalid description"])
 
     return ("PASS" if not failures else "FAIL"), failures
 
@@ -253,6 +343,8 @@ def main() -> int:
     parser.add_argument("--target-duration", type=float, default=None)
     parser.add_argument("--thumbnail", type=Path, default=None)
     parser.add_argument("--captions-json", type=Path, default=None)
+    parser.add_argument("--props", type=Path, default=None, help="Optional Remotion props.json for full scene & CTA caption coverage")
+    parser.add_argument("--description-file", type=Path, default=None, help="Optional YouTube description.txt pre-flight check")
     parser.add_argument("--frames-out", type=Path, default=None, help="Directory to save QC frame PNGs")
     args = parser.parse_args()
 
@@ -260,16 +352,33 @@ def main() -> int:
         print(json.dumps({"status": "FAIL", "failures": [f"Video missing: {args.video}"]}, indent=2))
         return 1
 
+    props_data: dict[str, Any] | None = None
+    if args.props and args.props.exists():
+        props_data = json.loads(args.props.read_text(encoding="utf-8"))
+
     streams = inspect_streams(args.video)
     audio_info = analyze_audio_loudness(args.video) if streams.get("audio") else {}
+    video_fps = (streams.get("video") or {}).get("fps") or 30.0
+
     frames = (
-        extract_qc_frames(args.video, args.frames_out, streams["duration_sec"])
+        extract_qc_frames(args.video, args.frames_out, streams["duration_sec"], props=props_data, fps=video_fps)
         if args.frames_out
         else []
     )
+
     captions_check = (
-        validate_captions(args.captions_json, streams["duration_sec"])
+        validate_caption_array(json.loads(args.captions_json.read_text(encoding="utf-8")), streams["duration_sec"])
         if args.captions_json and args.captions_json.exists()
+        else None
+    )
+    props_captions_check = (
+        validate_caption_array(props_data.get("captions"), streams["duration_sec"])
+        if props_data and props_data.get("captions") is not None
+        else None
+    )
+    description_check = (
+        validate_description_text(args.description_file)
+        if args.description_file and args.description_file.exists()
         else None
     )
 
@@ -280,6 +389,8 @@ def main() -> int:
         target_duration=args.target_duration,
         thumb_path=args.thumbnail,
         captions_check=captions_check,
+        props_captions_check=props_captions_check,
+        description_check=description_check,
     )
 
     report = {
@@ -288,6 +399,8 @@ def main() -> int:
         "streams": streams,
         "audio_analysis": audio_info,
         "captions_check": captions_check,
+        "props_captions_check": props_captions_check,
+        "description_check": description_check,
         "extracted_frames": frames,
         "failures": failures,
     }

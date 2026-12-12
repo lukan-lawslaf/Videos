@@ -115,6 +115,12 @@ export interface AudioMixSpec {
 }
 
 export interface VenomBrandConfig {
+  /** Episode counter used for the VIDEO #N intro bumper */
+  runNumber?: number;
+  /** Optional topic-specific backdrop image under public/ for VIDEO #N intro */
+  introBackdropSrc?: string;
+  /** Optional eyebrow label on VIDEO #N intro (defaults to "VENOM // ARCHIVE") */
+  introLabel?: string;
   /** Frame delay after hook starts before showing brief VENOM opening sting */
   introOffsetSec?: number;
   introDurationSec?: number;
@@ -122,6 +128,8 @@ export interface VenomBrandConfig {
   introSkipRailSec?: number;
   closingDurationSec?: number;
   closingStyle?: "default" | "teamVenom";
+  /** Topic-specific monochrome archival backdrop under public/ for teamVenom closing */
+  closingBackdropSrc?: string;
   /** Shorts loop bridge line or 16:9 next-episode teaser */
   closingSubtitle?: string;
 }

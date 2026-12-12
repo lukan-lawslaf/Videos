@@ -4,17 +4,19 @@
 
 ---
 
-## Channel Identity & Preferences (Established 2026-12-10)
+## Channel Identity & Preferences (Upgraded 2026-12-12)
 
 - **Channel:** VENOM (`UCRquK6Xy6VqLQuX5SJ2yzRg`)
+- **Primary Narration Language:** **Dramatic Conversational Hindi / Hinglish** (modeled on `@dhruvrathee`, `@Shivanshu.Agrawal` `PMZJdZGr9g4`, `@zackdfilms`, and AI doc workflows `E1CzOcQbbXE` / `bDs10QEB9-A`). Reference library saved at `.agents/skills/venom-harness/references/`.
 - **Niche Rotation:** Rotate across Curiosity/Science/Hidden Stories, Dark History & True Mysteries, AI/Future Tech/Cyber, and Finance/Psychology/Geopolitics.
-- **Visual Direction Standard:**
-  - Topic-adaptive, bespoke, richly detailed visual craft — **strictly avoid generic "neon AI slop"**.
-  - Maintain a **consistent VENOM Opening Signature** (brief tactile emblem/sting woven into the hook) and **VENOM Closing Sign-Off** (loop bridge on Shorts, branded end-screen layout on 16:9).
-- **Default Voice & Sync:**
+- **Visual Direction & Bookends:**
+  - Topic-adaptive photorealistic Nano Banana (`image-generator`) / relit Wikimedia plates / PBR 3D — **strictly avoid generic "neon AI slop", flat cartoon SVGs, and unlit dark wireframe boxes**.
+  - Consistent **3s `VIDEO #N` Intro Bumper** (`VenomVideoIntro` driven by `runNumber = len(history.runs) + 1`) after non-spoiler cold open + **`PRODUCED BY TEAM VENOM`** closing end-screen (`closingBackdropSrc`) + **mandatory spoken Hindi Like & Subscribe CTA**.
+- **Default Voice & Pacing:**
   - Fish Audio `s2.1-pro-free` via `scripts/fish_tts.py` (never paid MCP generation).
-  - Default Narrator: **Adrian** (`bf322df2096a46f18c579d0baa36f41d`, deep measured dramatic storytelling); alternates: `guyzo`, `deep`, `slax`.
-  - Caption Sync: Chunked `ffprobe` + `ffmpeg silencedetect` proportional alignment to `@remotion/captions` JSON + `.srt`.
+  - Default Hindi Narrator: **`rajnish`** (`06134e9a49cb4a36997b75402c8a0621`); alternates `janam`, `prakash`, `dhvani`, `bilingual`.
+  - Pacing: `125–140 WPM` (`--speed 0.96–1.00`, `--pause-ms 220`) for 16:9 docs; `135–155 WPM` for Shorts.
+  - Caption Sync: Unicode-aware `fish_tts.py` + FFmpeg `silencedetect` -> `@remotion/captions` JSON + `.srt`, rendered with `NotoSansDevanagari` / `NotoSerifDevanagari`.
 
 ---
 
@@ -23,12 +25,11 @@
 ### Run #1 — `project-azorian` (*VIDEO #1*, 2026-12-10)
 - **Pillar:** Dark History & True Mysteries
 - **Title:** *How the CIA Tried to Steal a Sunken Soviet Nuclear Sub* (`16:9`, `364.7s`, `-14.04 LUFS`, `-1.15 dBTP`)
-- **YouTube:** `https://youtu.be/60G3j4I-APM` (`public`)
-- **User Review & Harness Improvements Needed for Next Run:**
-  - **Pacing & Story Arc:** First cut felt too fast (~59 rapid cuts, dense info dump in intro) — slow delivery slightly, let story beats breathe, and build mystery in the hook before explaining the whole premise.
-  - **Intro & Closing Standard:** Open with a ~3s numbered series title card (`VIDEO #1`, `#2`, etc.) and close on a textured archival `PRODUCED BY TEAM VENOM` End-Screen frame with a spoken Like & Subscribe CTA.
-  - **Realistic Metallic Assets:** Avoid pale flat vector overlays for hero machinery (use 3D PBR weathered textures or Nano Banana photorealistic renders).
-  - **No Broken `threeStage` Wireframes + Full Scene Coverage QC:** `threeStage` (`depthPlanes`/`artifactMonolith`) produced unlit dark wireframe boxes that slipped past 6-timestamp Pass 2 sampling; Pass 2 `@checker` must inspect at least one frame from every distinct scene kind/template plus Epilogue/Closing.
+- **YouTube:** `https://youtu.be/60G3j4I-APM` (`public`, ~16 views in first 48h)
+- **Root-Cause Upgrades Completed (2026-12-12):**
+  - Switched primary channel voice/script standard to **dramatic conversational Hindi (`125–140 WPM`)** with non-spoiler cold opens and **Gate 2.5** user script review.
+  - Created `.agents/skills/venom-harness/references/` (`creator_benchmarks.md`, `hindi_storytelling_playbook.md`, `visual_craft_and_thumbnails.md`, `run1_postmortem.md`).
+  - Fixed `ThreeArtifactScene.tsx` dark wireframe boxes, smoothed `AudioTrackLayer.tsx` ducking envelope, made `VenomVideoIntro` & `VenomClosingSignature` prop-driven, added `NotoSansDevanagari` / `NotoSerifDevanagari`, added `--props` & `--description-file` checks to `qa_probe.py` & `youtube_upload.py`, and created `templates/build_props_template.py`.
 
 ---
 

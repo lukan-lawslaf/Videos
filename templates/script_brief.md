@@ -1,92 +1,91 @@
 # Production Script & Visual Brief — VENOM
 
 **Run ID / Slug:** `<YYYY-MM-DD-topic-slug>`  
+**Episode Number:** `VIDEO #<len(runs) + 1 from memory/history.json>`  
 **Topic:** `<Confirmed topic>`  
 **Content Pillar:** `<Curiosity & Science | Dark History & Mysteries | AI & Cyber | Finance & Geopolitics>`  
 **Confirmed Format (Gate 2):** `<9:16 Short | 16:9 Long-Form>`  
-**Target Duration:** `<e.g. 48s | 8m 00s>` (`~<N> spoken words @ 155–165 WPM`)
+**Target Duration:** `<e.g. 45s | 6m 30s>` (`~<N> spoken words @ 125–140 WPM for 16:9 / 135–155 WPM for Shorts`)
 
 ---
 
-## 1. Topic-Driven Art Direction (No Generic AI Slop)
+## 1. Thumbnail & Title First (CTR Packaging Before Scripting)
 
-- **Theme / Preset:** `<e.g. archivalNoir | editorialPaper | tactileTelemetry | geopoliticalAtlas | deepCosmos | custom>`
+- **Primary Title (`<= 60 chars`, Hindi/Hinglish or curiosity hook matching audio):** `<Title>`
+- **Alternate Titles (2):** `<Option B>` | `<Option C>`
+- **Thumbnail Concept (`1920×1080` or `1280×720`):**
+  - Focal Subject (1 hero visual via `image-generator` / Nano Banana): `<...>`
+  - Contrast Clue (1 supporting prop/color): `<...>`
+  - Overlay Words (`0–3` bold words max, **NO words repeated from Title**): `<...>`
+  - Safe Check: Bottom-right `22% × 20%` clear; legible at `168×94`.
+- **Tags:** `<comma-separated tags>`
+- **Category ID:** `<27 Education | 28 Science & Technology | 24 Entertainment | 22 People & Blogs>`
+
+---
+
+## 2. Topic-Driven Art Direction & Channel Bookends
+
+- **Theme / Preset:** `<archivalNoir | editorialPaper | tactileTelemetry | geopoliticalAtlas | deepCosmos | custom>`
 - **Color Tokens:** Ground `#______` | Surface `#______` | Primary Ink `#______` | Accent `#______` | Alert `#______`
-- **Typography:** Display `<Font>` + Body `<Font>` + Mono Evidence Labels `<Font>`
-- **Texture & Depth Language:** `<e.g. 35mm film grain, halftone plates, brushed brass/slate 3D depth planes, crisp vector cartography>`
-- **VENOM Bookends:**
-  - **Opening Signature:** Compact `VenomOpeningSignature` (`0.8s`) woven cleanly right after the `0–2.5s` hook.
-  - **Closing Signature:** `<Shorts: seamless loop-back line + top-center emblem | 16:9: end-screen dual-card layout>`
+- **Typography:** Display + Body + Mono (auto-includes `NotoSansDevanagari` / `NotoSerifDevanagari`)
+- **Intro Bumper (`16:9`):** `VenomVideoIntro` (`VIDEO #N`, `3s`) placed cleanly after the `0–30s` non-spoiler mystery cold open, using topic `introBackdropSrc`.
+- **Closing End-Screen (`16:9`):** `VenomClosingSignature` (`closingStyle: "teamVenom"`, prop `closingBackdropSrc`) + **mandatory spoken Hindi Like & Subscribe CTA**.
+- *(For `9:16` Shorts: brief `VenomOpeningSignature` after frame-0 hook + loop-back `VenomClosingSignature`.)*
 
 ---
 
-## 2. Voice & Audio Plan
+## 3. Voice & Audio Plan (Dramatic Hindi Default)
 
-- **TTS Engine:** `scripts/fish_tts.py` (strictly `POST https://api.fish.audio/v1/tts`, header `model: s2.1-pro-free`)
-- **Voice ID:** `<adrian (bf322df2096a46f18c579d0baa36f41d) | guyzo | deep | slax | custom id>`
-- **Speed / Tone:** `<e.g. speed 1.03, measured cinematic gravitas>`
-- **Music Bed (Freesound CC0 / CC BY):** `<mood/tempo query + ducking plan -20 dB under voice>`
-- **SFX Palette (Freesound / Remotion SFX):** `<mechanical shutter, sub hit, paper turn, data tick>`
+- **TTS Engine:** `scripts/fish_tts.py` (`model: s2.1-pro-free`)
+- **Voice ID:** `<rajnish (06134e9a49cb4a36997b75402c8a0621) | janam | prakash | dhvani | bilingual>`
+- **Cadence:** `--speed <0.96–1.00 for 16:9 | 1.00–1.04 for Shorts>` `--pause-ms <220 | 120>`
+- **Music & SFX (Freesound CC0 / CC BY):** `<Atmospheric bed + smooth ramped ducking + tactile SFX cues>`
 
 ---
 
-## 3. Verified Facts & Sources Table
+## 4. Verified Facts & Sources Table
 
 | Claim # | Exact Claim Used in Script | Primary / Authoritative Source URL | Verification Status |
 | --- | --- | --- | --- |
 | 1 | `<Exact date/number/event>` | `<https://...>` | Verified |
-| 2 | `<Exact fact>` | `<https://...>` | Verified |
 
 ---
 
-## 4. Narration Script (With Fish Audio `[emotion]` Tags)
+## 5. Dramatic Hindi / Hinglish Narration Script (Non-Spoiler Cold Open + Spoken CTA)
 
-> Keep inline `[emotion]` tags natural and concise. Spoken word count excluding `[...]` tags: **`<N>` words**.
+> Spoken word count excluding `[...]` tags: **`<N>` words** (`~<WPM> WPM`).  
+> Check: `0:00–0:30` sets unresolved mystery & stakes **without spoiling the ending**; max `1–2` named human leads per chapter; includes dramatic paragraph pauses and final spoken Like & Subscribe CTA.
 
 ```text
-[measured, intense] <0–3s Hook line...>
+[tense, measured] <0–30s Non-Spoiler Mystery Hook...>
 
-<Beat 1...>
+<Chapter 1...>
 
-<Beat 2...>
-
-[quiet, haunting] <Closing line / loop bridge...>
+[warm, authoritative] <Mandatory Hindi Like & Subscribe CTA...>
 ```
 
 ---
 
-## 5. Scene-by-Scene Shot List & Asset Sourcing Plan
+## 6. Scene-by-Scene Visual Plan (Tier 1 Nano Banana / Relit Media / PBR 3D Only)
 
-| Scene | Time | Engine / Stack | Visual Layers & Camera Motion | Media / Nano Banana / 3D Assets | Audio & SFX Cue |
+> **Ban:** Zero unlit dark wireframe boxes, zero flat cartoon SVG substitutes for hero hardware/people.
+
+| Scene | Time | Engine / Kind | Visual Demonstration & Camera Motion | Assets (`image-generator` / `wikimedia_fetch` / `HyperFrames` / PBR 3D) | SFX Cue |
 | --- | --- | --- | --- | --- | --- |
-| **01 Hook** | `0.0–3.2s` | Remotion + Three.js | `<Motion on Frame 0, focal layering>` | `wikimedia_fetch` (`<query>`) + Nano Banana layer split (`--background transparent`) | Sub-hit + shutter |
-| **02 Sting** | `3.2–4.0s` | Remotion | `VenomOpeningSignature` integrated transition | Brand mark | Signature metallic hit |
-| **03..N** | `...` | Remotion / HyperFrames / 3D | `<Visual shift every 2–5s>` | `<Wikimedia / Nano Banana relit / GIF / 3D>` | `<SFX cue>` |
-| **Final** | `<end>` | Remotion | `VenomClosingSignature` + `<loop bridge / end-screen>` | `<Clean return-to-hook visual>` | Tail resolve |
+| **01 Hook** | `0:00–0:08` | `nanoLayers` / `archivalPlate` | `<Visualizes cold-open tension immediately>` | `<Nano Banana hero plate>` | Sub-hit |
+| **...** | `...` | `...` | `<Visualizes every key sentence>` | `<...>` | `<...>` |
 
 ---
 
-## 6. YouTube Packaging & Metadata
+## 7. YouTube Description (`<= 4,900` Chars, No `<` or `>`)
 
-- **Title Options (max 60 chars preferred, never duplicate thumbnail words):**
-  1. `<Title Option A>`
-  2. `<Title Option B>`
-  3. `<Title Option C>`
-- **Thumbnail Concept (`1280×720` or `1920×1080`):**
-  - Focal Subject (1 main subject): `<...>`
-  - Contrast / Clue Element (1 supporting prop): `<...>`
-  - Overlay Words (2–4 max, NOT repeating title): `<...>`
-  - Safe Check: Bottom-right duration corner completely empty; readable at `168×94`.
-- **Tags:** `<comma-separated tags>`
-- **Category ID:** `<e.g. 27 Education | 28 Science & Technology | 22 People & Blogs | 24 Entertainment>`
-- **Description Template (with CC Attributions Placeholder):**
-  ```text
-  <2-line curiosity hook matching video thesis>
+```text
+<2-line Hindi/Hinglish curiosity hook>
 
-  Chapters (16:9 only):
-  00:00 Hook
-  ...
+Chapters:
+00:00 Intro
+...
 
-  Sources & Credits:
-  <Verified source links + auto-populated CC BY / CC BY-SA attributions from attribution.json>
-  ```
+Sources & Credits:
+<Compact URLs + CC BY / CC BY-SA attributions>
+```

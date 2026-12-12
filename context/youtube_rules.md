@@ -1,65 +1,59 @@
 # YouTube Rules, Growth Mechanics & Asset Policy (`youtube_rules.md`)
 
+Reference library: `.agents/skills/venom-harness/references/creator_benchmarks.md`, `hindi_storytelling_playbook.md`, `visual_craft_and_thumbnails.md`, and `run1_postmortem.md`.
+
 ---
 
-## 1. Shorts (9:16) Algorithm & Retention Rules
+## 1. Shorts (9:16) Algorithm & Retention Rules (Zack D. Films Standard)
 
 1. **Hook Window (`0.0s – 2.5s`):**
-   - Start mid-tension with a concrete contrast, paradox, high-stakes number, or immediate visual reveal.
-   - **Never** open with channel intros, logos before the hook, or `"Did you know..."` cliché openers.
-   - Visual motion MUST start on **frame 0** (movement, scale push, layered reveal, or bold kinetic headline).
-2. **Pacing & Visual Density:**
-   - Trigger a meaningful visual shift (cut, camera move, 3D rotation, Nano Banana layer reveal, archival document zoom, or graphic callout) every **2.0–4.0 seconds**.
-   - Keep spoken cadence tight (~150–175 WPM), trimming pauses `> 350ms` unless engineered for dramatic impact.
+   - Open mid-tension with a visceral Hindi question, paradox, or visual contrast (`"क्या होगा अगर..."` / `"इस एक गलती ने..."`).
+   - **Never** open with channel intros, logos before the hook, or `"क्या आप जानते हैं..."` clichés.
+   - Visual motion MUST start on **frame 0**.
+2. **Visual-First Pacing:**
+   - Every spoken sentence is **visually demonstrated** via 3D / Nano Banana layered animation / cutaways—never flat wallpaper.
+   - Spoken cadence **`135–155 WPM`** (`--speed 1.00–1.04`) with crisp visual transitions every **2.5–4.5s**.
 3. **Loop Engineering:**
-   - Write the final 2–4 seconds so the closing clause grammatically and rhythmically resolves into the opening frame/word (`"...and that's exactly why..."` → `"...this single valve sank a flagship."`).
+   - Final 2–4s resolves grammatically/rhythmically into frame 0 for >100% average view duration.
 4. **Safe Zones (`1080 × 1920`):**
-   - Top clear zone: `y = 0..140px`
-   - Bottom clear zone: `y = 1498..1920px` (bottom 22% reserved for YouTube UI overlay)
-   - Side clear margins: `x < 70px` and `x > 1010px`
-   - Captions stay centered around `y ≈ 1160–1420px` (above the bottom UI pill, below primary subject faces/focal points).
+   - Top clear zone: `y = 0..140px`; Bottom clear zone: `y = 1498..1920px` (bottom 22% clear); Left/right `70 px` margins.
 
 ---
 
-## 2. Long-Form (16:9) Retention & Packaging Rules
+## 2. Long-Form (16:9) Retention & Packaging Rules (Dhruv Rathee / Shivanshu Agrawal Standard)
 
-1. **The 30-Second Retention Cliff:**
-   - `0:00–0:05`: Immediate visual + narrative payoff matching the title/thumbnail promise (zero fluff).
-   - `0:05–0:30`: Establish stakes, mystery, or open loop (`why this matters / what breaks next`), integrating the concise VENOM signature cleanly at the transition into Chapter 1.
-2. **Macro & Micro Pattern Interrupts:**
-   - Micro visual/SFX shift every **4–8 seconds** (never leave one static slide on screen > 8s).
-   - Macro narrative reset (chapter break, 3D spatial zoom, timeline shift, tone shift) every **45–60 seconds**.
-3. **Thumbnail CTR Engineering (`1280×720` or `1920×1080`):**
-   - **0.5-Second Readability:** Max 1 primary focal subject + 1 contrasting secondary clue/prop + max 2–4 bold words (never repeat the video title verbatim!).
-   - **Title–Thumbnail Complementarity:** Title creates the curiosity gap or claim; thumbnail visualizes the tension or evidence.
-   - **Bottom-Right Timestamp Trap:** Keep bottom-right ~20% width × ~18% height free of text or tiny faces (YouTube renders duration badges there).
-   - **Squint / Postage-Stamp Test:** Must remain legible when downscaled to `168×94 px`.
-4. **Metadata & SEO:**
-   - Title `<= 60` chars ideal (front-load core curiosity hook, max 100 chars).
-   - Description leads with a 2-line human hook, includes chapter timestamps (`00:00`), verified source citations, and complete CC asset attributions.
+1. **The Non-Spoiler Cold Open (`0:00–0:32`):**
+   - `0:00–0:06`: Vivid human/cinematic moment + scale anchor matching the thumbnail/title.
+   - `0:06–0:30`: Raise stakes and open the central mystery (**STRICT BAN on spoiling the climax or ending in the intro!**).
+   - Transition cleanly into the **3-second `VIDEO #N` Intro Bumper** (`VenomVideoIntro`).
+2. **Storytelling Pacing & Clarity (`125–140 WPM`):**
+   - Write dramatic conversational Hindi (`--speed 0.96–1.00`, `--pause-ms 220`), giving revelations `0.5s–1.2s` to breathe.
+   - Avoid bureaucratic name-stacking (`<= 1–2` key human leads per chapter); convert dry numbers into relatable scale.
+   - Micro visual/camera shift every **5–10 seconds** (never a static unmoving slide > 10s); macro chapter reset every **60–90 seconds**.
+3. **Thumbnail CTR Engineering (`1920×1080` or `1280×720`):**
+   - **0.5-Second Readability:** Max 1 primary focal subject + 1 contrasting clue + 0–3 giant bold words (**never repeat the video title verbatim**).
+   - **Movie-Poster Lighting:** Use `image-generator` (Nano Banana) hero art or relit archival composites—never flat vector cartoons.
+   - **Bottom-Right Timestamp Trap:** Keep bottom-right `22% × 20%` clear of text/faces.
+   - **Squint Test:** Readable at `168×94 px`.
+4. **Metadata & API Safety:**
+   - Title `<= 60` chars ideal (curiosity gap matching Hindi/Hinglish audience).
+   - Description MUST stay **`<= 4,900` chars** (YouTube Data API v3 rejects `> 5,000` with `400 invalidDescription`), contain zero `<` or `>` characters, lead with a 2-line hook, include `00:00` chapters, sources, and compact CC attributions.
+5. **Mandatory Spoken Closing CTA:**
+   - Final beat pairs **`PRODUCED BY TEAM VENOM`** end-screen (`closingStyle: "teamVenom"`) with a warm, authoritative **spoken Hindi Like & Subscribe CTA**.
 
 ---
 
 ## 3. Audio Mixing & Loudness Standards
 
-- **Integrated Loudness:** Target **`-14.0 LUFS`** (acceptable QC window: `-15.5` to `-12.5 LUFS`).
-- **Max True Peak:** Strictly **`<= -1.0 dBTP`** (prevents inter-sample clipping and YouTube transcoding distortion).
-- **Voiceover Prominence & Music Ducking:**
-  - Lead narration sits cleanly at `-16` to `-13 LUFS` equivalent presence.
-  - Background score sits `-18 dB` to `-24 dB` below voice (`~0.08–0.15` gain in Remotion/FFmpeg), smoothly rising slightly during non-spoken breath/transition beats and ducking immediately before speech resumes.
-- **Sound Design:** Purposeful tactile SFX (`whoosh`, `shutter`, `sub-hit`, `paper`, `tick`) synced to frame-accurate motion hits — never ear-fatiguing meme spam.
+- **Integrated Loudness:** Target **`-14.0 LUFS`** (QC pass window: `-15.5` to `-12.5 LUFS`).
+- **Max True Peak:** Strictly **`<= -1.0 dBTP`** (master via `scripts/master_loudness.py --tp -1.3`).
+- **Smooth Music Ducking:** `AudioTrackLayer.tsx` uses a smooth `280ms` attack / `460ms` release envelope (never abrupt binary gain jumps).
+- **Sound Design:** Purposeful tactile SFX (`whoosh`, `shutter`, `sub-hit`, `paper`, `tick`) synced to frame-accurate cuts.
 
 ---
 
 ## 4. Creative Commons, Wikimedia, Freesound & YouTube Monetization Policy
 
-1. **Acceptable Licenses:**
-   - **Preferred:** `Public Domain`, `PDM`, `CC0` (no attribution required legally, though logging source in `memory/` and description is encouraged).
-   - **Allowed with Attribution:** `CC BY 3.0 / 4.0` (must credit Author, Title, Source URL, and License in YouTube description).
-   - **Use With Care:** `CC BY-SA 3.0 / 4.0` (allowed commercially, must credit Author, Title, Source URL, License, **and** add ShareAlike disclosure for reused CC BY-SA assets in description). Prefer `PD/CC0/CC BY` when an equivalent asset exists.
-2. **Strictly Banned for Monetizable Channels:**
-   - `CC BY-NC`, `CC BY-NC-SA`, `CC BY-NC-ND` (Non-Commercial clauses violate YouTube monetized usage).
-   - `CC BY-ND` / `All Rights Reserved` (No-Derivatives prohibits cropping/compositing/editing inside a video).
-3. **Transformative Value (YouTube Reused Content Protection):**
-   - Never assemble a passive slideshow of Wikimedia images over ambient music.
-   - Every external image/clip MUST be transformed through original narrative commentary, Nano Banana object isolation/relighting/compositing, custom data/annotation overlays, 3D spatial staging, and purposeful sound design.
+1. **Acceptable Licenses:** `Public Domain`, `PDM`, `CC0`, `CC BY 3.0 / 4.0`, and `CC BY-SA 3.0 / 4.0` (with ShareAlike notice).
+2. **Strictly Banned:** `CC BY-NC*`, `CC BY-ND`, `All Rights Reserved` for monetized uploads.
+3. **Transformative Value:** Every external asset MUST be transformed via original Hindi narration, Nano Banana relighting/compositing, animated highlights, PBR 3D staging, and custom sound design.

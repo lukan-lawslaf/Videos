@@ -1,6 +1,6 @@
 # Independent QC Report — VENOM
 
-**Pass:** `<Pass 1: Script & Fact-Check | Pass 2: Final Render, Audio & Thumbnail>`  
+**Pass:** `<Pass 1: Script, Non-Spoiler Hook & Pacing | Pass 2: Final Render, Full-Variant Frames, Thumbnail & Upload Pre-Flight>`  
 **Run ID / Slug:** `<YYYY-MM-DD-topic-slug>`  
 **Reviewer:** `@checker` (Independent Fresh Context)  
 **Rubric:** `context/evaluation_rubric.md`
@@ -28,13 +28,17 @@
 ## 3. Deterministic Evidence Log (Pass 2)
 
 - **Video File:** `<out/<slug>.mp4>`
-- **`qa_probe.py` Result:** `<PASS | FAIL>` (`<width>x<height>`, `<fps> fps`, `<duration>s`, `<pix_fmt>`)
+- **`qa_probe.py --props ... --description-file ...` Result:** `<PASS | FAIL>` (`<width>x<height>`, `<fps> fps`, `<duration>s`, `<pix_fmt>`)
 - **Audio Mix (`loudnorm`):** `<integrated_lufs> LUFS`, `<true_peak_dbtp> dBTP`, dead gaps: `<count>`
-- **Inspected Frame PNGs (`read_file`):**
-  - `<path/frame_01.png>`: `<Observation: focal legibility, safe zone, zero clipping>`
-  - `<path/frame_02.png>`: `<Observation>`
-- **Thumbnail / Cover Check:** `<path/thumbnail.png>` — `<0.5s squint legibility + bottom-right clearance check>`
-- **License & Attribution Audit:** `<Checked attribution.json against YouTube description; zero CC BY-NC/ND assets>`
+- **Merged `props.json` Captions Check:** `<valid, token_count, last_caption_end_sec>`
+- **YouTube Description Check:** `<length_chars> chars (<= 4900), angle_brackets: false>`
+- **Inspected Frame PNGs (`read_file` — Intro, Hook, Variants, Epilogue, Closing):**
+  - `<path/intro_00.png>`: `<Observation>`
+  - `<path/variant_...png>`: `<Observation>`
+  - `<path/epilogue.png>`: `<Observation>`
+  - `<path/closing_card.png>`: `<Observation>`
+- **Thumbnail Check:** `<path/thumbnail.png>` — `<168x94 squint legibility + bottom-right clearance check>`
+- **License & Attribution Audit:** `<Checked attribution.json against description.txt; zero CC BY-NC/ND assets>`
 
 ---
 

@@ -13,6 +13,7 @@ import {
 import { ClementineClawCutout, ClementineClawGif } from "./azorian/ClementineClaw";
 import { ClementineClaw3DCutout, ClementineClaw3DGif } from "./azorian/ClementineClaw3D";
 import { SAMPLE_LONG_PROPS, SAMPLE_SHORT_PROPS } from "./design/sampleProps";
+import { VenomVideoIntro } from "./components/VenomBrand";
 import { VenomLongForm } from "./compositions/VenomLongForm";
 import { VenomShort } from "./compositions/VenomShort";
 import { buildTimelinePlan } from "./compositions/timelineUtils";
@@ -58,6 +59,15 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
         defaultProps={SAMPLE_LONG_PROPS}
         calculateMetadata={calculateLongMetadata}
+      />
+      <Composition
+        id="VenomVideoIntro"
+        component={VenomVideoIntro}
+        durationInFrames={90}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ runNumber: 2, eyebrow: "VENOM // ARCHIVE" }}
       />
       <Composition
         id="ClementineClawGif"

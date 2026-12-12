@@ -1,35 +1,33 @@
 # Ideal Production Blueprint (`ideal_example.md`)
 
-> **ANTI-COPYING RULE:** This file illustrates the **structural standard, pacing density, tagging discipline, and QC evidence format** expected across VENOM runs. **NEVER reuse this example's topic, phrasing, hook wording, historical facts, or color palette** in an actual production. Always create fresh, topic-native creative work.
+> **ANTI-COPYING RULE:** This file illustrates the **structural standard, pacing density, non-spoiler Hindi narrative rhythm, and QC evidence format** expected across VENOM runs. **NEVER reuse this example's topic, phrasing, hook wording, historical facts, or color palette** in an actual production.
 
 ---
 
-## 1. Structural Example — 48s YouTube Short (`9:16`)
+## 1. Structural Example — 6m Dramatic Hindi Documentary (`16:9`)
 
-**Confirmed Spec:** `9:16 Short` | Target `48s` | Pillar: *Dark History / Engineering Mystery*  
-**Art Direction:** *Archival Blueprint & Brass* (`#101214` slate ground, `#EDE6D6` warm parchment, `#C77D32` oxidized brass, `#B83B2B` wax-seal crimson, condensed display + mono evidence labels, subtle 35mm grain).  
-**Voice:** Fish Audio `s2.1-pro-free`, preset `adrian` (`bf322df2096a46f18c579d0baa36f41d`), speed `1.04`.
+**Confirmed Spec:** `16:9 Long-Form` | Target `~6m 00s` | Pillar: *Finance, Psychology & Geopolitics*  
+**Art Direction:** *Editorial Paper & Crimson* (`#F2EDE2` / `#161615` / `#9E2A2B` or dark *Geopolitical Atlas* `#121614` / `#C29B48` — matched to the story).  
+**Voice:** Fish Audio `s2.1-pro-free`, preset `rajnish` (`06134e9a49cb4a36997b75402c8a0621`), `--speed 0.98`, `--pause-ms 220` (`~132 WPM`, ~`780` spoken words total).
 
-### Beat-by-Beat Script & Visual Mapping (~125 spoken words = ~47s)
+### Narrative Arc & Visual Mapping
 
-| Time | Beat | Emotion-Tagged Narration (Fish Audio `s2.1-pro-free`) | Layered Visual & Sound Execution |
+| Segment | Time | Non-Spoiler Narrative Beat (Hindi / Hinglish) | Visual & Sound Craft |
 | --- | --- | --- | --- |
-| `0.0–3.2s` | **Hook (Frame 0 Motion)** | `[grave, intense] A single typo on a brass dial sent an entire submarine fleet to the wrong ocean.` | Wikimedia archival submarine schematic isolated via Nano Banana SVG layer split, animated crimson target pin snapping onto 3D wireframe globe (`ThreeArtifactScene`), heavy mechanical `shutter-click` SFX + sub-drop. |
-| `3.2–4.1s` | **VENOM Sting** | *(0.8s breath transition)* | `VenomOpeningSignature` thin slate-and-brass monolith hairline slash overlaid cleanly at lower-center transition. |
-| `4.1–16.0s` | **Escalation 1 (Evidence)** | `[measured, deliberate] In 1913, naval engineers engraved a degree scale off by just four arc-minutes...` | Multi-layer parchment blueprint (`LayeredScene`) + Nano Banana relit brass vernier close-up GIF subtle rotation + zoomed metric callout (`0° 04'`) + Freesound mechanical tick bed. |
-| `16.0–33.0s` | **Escalation 2 (Consequence)** | `[building tension] Across three thousand miles of open sea, that microscopic slip multiplied into eighty miles of blind drift...` | Three.js vector drift arc across dark bathymetric plane + archival map plates sliding via `TransitionSeries` wipe + ducked tense string pulse. |
-| `33.0–44.5s` | **Climax & Payoff** | `[authoritative] When the fog finally cleared, three dreadnoughts were staring directly at the wrong coastline.` | Nano Banana dramatic fog-lit silhouette composite + sharp crimson radar ring + crisp kinetic stat card. |
-| `44.5–48.0s` | **Loop Closing Bridge** | `[quiet, haunting] And every chart since carries a hidden rule written because...` *(cuts seamlessly into Frame 0: "...a single typo on a brass dial...")* | `VenomClosingSignature` compact top-center emblem while visual cross-dissolves back to the brass dial from frame 0; captions stay strictly inside `y = 1140..1400px`. |
+| **Cold Open (No Spoilers!)** | `0:00–0:28` | `[tense, quiet] "साल 1991... भारत के पास सिर्फ 15 दिन का विदेशी मुद्रा भंडार बचा था। अगर एक कॉल न आता, तो पूरा देश डिफ़ॉल्ट हो जाता..."` *(Sets impossible crisis & stakes without revealing the final rescue!)* | `image-generator` (Nano Banana) atmospheric 1991 airport tarmac scene + subtle red ticker pulse + `sub-bass` tension drone. |
+| **Bumper** | `0:28–0:31` | *(3s breath)* | `VenomVideoIntro` (`VIDEO #2`) with topic-matched `introBackdropSrc`. |
+| **Ch. 1–3** | `0:31–5:35` | Conversational dramatic Hindi (`125–140 WPM`), max 1–2 named human characters per chapter, `0.6s–1.0s` pauses after key twists, open loops leading into every chapter transition. | Relit Wikimedia archival plates (`archivalPlate`) + Nano Banana layered parallax (`nanoLayers`) + animated map routes + crisp `kineticData` metrics + smooth ramped music ducking. |
+| **Closing CTA** | `5:35–5:52` | `[warm, authoritative] "अगर इस अनसुनी कहानी ने आपको सोचने पर मजबूर किया, तो वीडियो को लाइक करें और VENOM को सब्सक्राइब करना न भूलें।"` | `VenomClosingSignature` (`closingStyle: "teamVenom"` + topic `closingBackdropSrc`), leaving card pockets clean. |
 
 ---
 
 ## 2. Structural Example — QA Evidence Standard (`Pass 2`)
 
-A valid Checker report cites **only directly observed values**, never vague praise:
-- `ffprobe`: `1080x1920`, `30.00 fps`, `h264 (yuv420p)`, `duration = 47.83s`, audio `aac 48000 Hz stereo`.
-- `loudnorm`: `input_i = -14.1 LUFS`, `input_tp = -1.3 dBTP`, `lra = 4.6 LU`.
-- Inspected frames (`out/qc_frames/example-slug/`):
-  - `frame_01_00s.png`: Hook typography centered at `y=520`, 3D globe crisp, no overlap in top `140px`.
-  - `frame_03_24s.png`: Captions positioned at `y=1240..1380`, well clear of bottom `420px` YouTube UI zone.
-  - `frame_06_47s.png`: Closing VENOM emblem sharp, loop transition matches frame 0 background tone.
-- Verdict: **`Confirmed / Approved`** (all 5 criteria scored `4` or `5`).
+Checker reports **only directly observed values**:
+- `qa_probe.py --props work/<slug>/props.json --description-file work/<slug>/description.txt`:
+  - `status: "PASS"`, `1920x1080`, `30.00 fps`, `yuv420p`, `duration = 354.2s`.
+  - `loudnorm`: `integrated_lufs = -14.08`, `true_peak_dbtp = -1.22`, `dead_silence_gaps_over_1_6s = []`.
+  - `props_captions_check`: `valid = true`, `exceeds_video_duration = false` (includes `closing_cta`!).
+  - `description_check`: `valid = true`, `length_chars = 3840` (`<= 4900`).
+- Inspected PNGs (`out/qc_frames/<slug>/`): `intro_00`, `variant_*`, `epilogue`, `closing_card`, and `out/<slug>_thumb.png`.
+- Verdict: **`Confirmed / Approved`**.

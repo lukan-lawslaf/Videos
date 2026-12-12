@@ -112,6 +112,7 @@ def main() -> int:
     parser.add_argument("--file", required=True, type=Path, help="Path to .mp4/.mov video file")
     parser.add_argument("--title", required=True, help="Video title (max 100 chars)")
     parser.add_argument("--description", default="", help="Video description")
+    parser.add_argument("--description-file", type=Path, default=None, help="Read description from file")
     parser.add_argument("--tags", default="", help="Comma-separated tags")
     parser.add_argument("--category-id", default="22", help="YouTube category ID (default: 22)")
     parser.add_argument(
@@ -132,9 +133,19 @@ def main() -> int:
         print(f"Video file not found: {video_path}", file=sys.stderr)
         return 1
 
-    description = args.description
+    description = args.description_file.read_text(encoding="utf-8").strip() if args.description_file else args.description
     if args.shorts and "#shorts" not in description.lower():
         description = f"{description}\n\n#Shorts".strip()
+
+    if len(description) > 4900:
+        print(
+            f"Description too long ({len(description)} chars). YouTube Data API limits descriptions to 5,000 chars (keep <= 4900).",
+            file=sys.stderr,
+        )
+        return 2
+    if "<" in args.title or ">" in args.title or "<" in description or ">" in description:
+        print("YouTube metadata cannot contain '<' or '>' characters.", file=sys.stderr)
+        return 2
 
     tags = [t.strip() for t in args.tags.split(",") if t.strip()]
     if args.shorts and not any(t.lower() == "shorts" for t in tags):

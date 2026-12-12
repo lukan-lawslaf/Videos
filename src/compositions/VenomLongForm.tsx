@@ -64,6 +64,7 @@ export const VenomLongForm: React.FC<VenomVideoProps> = (props) => {
             isShort={false}
             subtitle={props.brand?.closingSubtitle}
             closingStyle={props.brand?.closingStyle}
+            closingBackdropSrc={props.brand?.closingBackdropSrc}
           />
         </TransitionSeries.Sequence>
       </TransitionSeries>

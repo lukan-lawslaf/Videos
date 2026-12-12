@@ -30,13 +30,20 @@ FISH_TTS_URL = "https://api.fish.audio/v1/tts"
 ENFORCED_MODEL = "s2.1-pro-free"
 
 VOICE_PRESETS: dict[str, str] = {
-    "adrian": "bf322df2096a46f18c579d0baa36f41d",  # Deep, measured, serious storytelling
-    "guyzo": "8ec9973300874562962bbcb300f82213",   # Deep, authoritative, expressive narrative
-    "deep": "bb742915b1fa41b389a850b11efae0c8",    # Smooth, calm, documentary narration
-    "slax": "c5f56a6cc2ec4fa8920cb4c5889a3fb7",    # Crisp, measured educational explainer
+    # Hindi dramatic & documentary voices (primary channel voice)
+    "rajnish": "06134e9a49cb4a36997b75402c8a0621",   # Deep, calm, serious, authoritative Hindi documentary
+    "janam": "2f4654989a3147b0a775db4f9a13ae74",     # Expressive, dramatic, measured Hindi storytelling
+    "prakash": "0de8162a9e384545a0106046b57488a7",   # Clear, energetic conversational Hindi (Shorts/explainers)
+    "dhvani": "4bcf9c1ae4eb45dca3cd2a24eca87230",    # Low, smooth, measured deep Hindi narrator
+    "bilingual": "2e88923b8e4c4b49b9595397d7d6ccbc", # Smooth Hindi + English mix
+    # English documentary voices
+    "adrian": "bf322df2096a46f18c579d0baa36f41d",    # Deep, measured, serious storytelling
+    "guyzo": "8ec9973300874562962bbcb300f82213",     # Deep, authoritative, expressive narrative
+    "deep": "bb742915b1fa41b389a850b11efae0c8",      # Smooth, calm, documentary narration
+    "slax": "c5f56a6cc2ec4fa8920cb4c5889a3fb7",      # Crisp, measured educational explainer
 }
 
-SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+|\n+")
+SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?।॥])\s+|\n+")
 SILENCE_START_RE = re.compile(r"silence_start:\s*([0-9.]+)")
 SILENCE_END_RE = re.compile(r"silence_end:\s*([0-9.]+)")
 
@@ -199,7 +206,7 @@ def align_words_to_spans(
     """Distribute spoken words proportionally across active audio spans."""
     if not words:
         return []
-    weights = [max(2, len(re.sub(r"[^a-zA-Z0-9]", "", w)) + 1) for w in words]
+    weights = [max(2, sum(1 for ch in w if ch.isalnum()) + 1) for w in words]
     total_weight = sum(weights)
     total_speech = sum(end - start for start, end in spans)
     if total_speech <= 0.01:
@@ -374,7 +381,7 @@ def main() -> int:
     parser.add_argument("--out", required=True, type=Path, help="Output audio path (.wav or .mp3)")
     parser.add_argument(
         "--voice",
-        default="adrian",
+        default="rajnish",
         help=f"Voice preset ({', '.join(VOICE_PRESETS)}) or Fish Audio reference_id",
     )
     parser.add_argument(
@@ -383,11 +390,11 @@ def main() -> int:
         help="Must remain s2.1-pro-free (enforced by harness guardrail)",
     )
     parser.add_argument("--sample-rate", type=int, default=44100)
-    parser.add_argument("--speed", type=float, default=1.0, help="Prosody speed multiplier")
+    parser.add_argument("--speed", type=float, default=0.98, help="Prosody speed multiplier")
     parser.add_argument("--volume", type=float, default=0.0, help="Prosody volume offset dB")
     parser.add_argument("--chunk-length", type=int, default=200, help="API chunk_length (100-300)")
     parser.add_argument("--max-chunk-chars", type=int, default=650, help="Max text chars per API call")
-    parser.add_argument("--pause-ms", type=int, default=140, help="Inter-chunk pause in milliseconds")
+    parser.add_argument("--pause-ms", type=int, default=220, help="Inter-chunk pause in milliseconds")
     parser.add_argument("--temperature", type=float, default=0.7)
     parser.add_argument("--top-p", type=float, default=0.8)
     parser.add_argument("--no-normalize", action="store_true", help="Disable Fish text normalization")

@@ -24,6 +24,36 @@ function resolveMediaSrc(src: string): string {
   return staticFile(src);
 }
 
+function smoothstep01(t: number): number {
+  const x = Math.max(0, Math.min(1, t));
+  return x * x * (3 - 2 * x);
+}
+
+/**
+ * Compute smooth ducking factor in [0..1] (1 = full speech ducking, 0 = base music level)
+ * with gradual attack (280ms) and gentle release (460ms) so music never pumps abruptly.
+ */
+function computeDuckingEnvelope(ms: number, captions: CaptionEntry[]): number {
+  const attackMs = 280;
+  const releaseMs = 460;
+  let maxEnv = 0;
+
+  for (let i = 0; i < captions.length; i += 1) {
+    const c = captions[i];
+    if (ms >= c.startMs && ms <= c.endMs) {
+      return 1;
+    }
+    if (ms >= c.startMs - attackMs && ms < c.startMs) {
+      const env = smoothstep01((ms - (c.startMs - attackMs)) / attackMs);
+      if (env > maxEnv) maxEnv = env;
+    } else if (ms > c.endMs && ms <= c.endMs + releaseMs) {
+      const env = 1 - smoothstep01((ms - c.endMs) / releaseMs);
+      if (env > maxEnv) maxEnv = env;
+    }
+  }
+  return maxEnv;
+}
+
 export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
   audio,
   captions,
@@ -46,9 +76,9 @@ export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
     }
 
     const ms = (f / fps) * 1000;
-    // Duck music slightly ahead of speech onset and release gently after speech
-    const speechActive = captions.some((c) => ms >= c.startMs - 160 && ms <= c.endMs + 240);
-    return (speechActive ? duckedVol : baseVol) * endFade;
+    const duckAmt = computeDuckingEnvelope(ms, captions);
+    const mixed = baseVol + (duckedVol - baseVol) * duckAmt;
+    return mixed * endFade;
   };
 
   return (
